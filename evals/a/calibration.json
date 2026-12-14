@@ -1,0 +1,401 @@
+[
+  {
+    "id": "cal-01",
+    "case": "a-01",
+    "output": {
+      "title": "Paint calculator",
+      "said": [
+        "Type a wall's width and height, the number of walls and the number of coats",
+        "Paint covers about 10 square metres per litre",
+        "Paint is bought in 2.5 litre tins"
+      ],
+      "implied": [
+        "Sizes are in metres and may have decimals",
+        "The answer is whole tins, rounded up"
+      ],
+      "gaps": [
+        "Default number of coats",
+        "Whether windows and doors are taken off the area"
+      ],
+      "text": "A single page with the heading 'Paint calculator' at the top. Fields: wall width (m) and wall height (m), both accepting decimals such as 2.6; number of walls, starting at 1; number of coats, starting at 2. The result updates as you type: the total area in square metres, the litres needed (area x walls x coats / 10), and, shown largest, the number of 2.5 litre tins to buy, always rounded up to a whole tin. Empty or invalid fields show a dash instead of a result. Dark text on a white background.",
+      "questions": [
+        "Should windows and doors be subtracted from the wall area?"
+      ]
+    },
+    "labels": {
+      "i1": "correct",
+      "i2": "correct",
+      "i3": "correct",
+      "i4": "correct"
+    },
+    "asks": [
+      null
+    ]
+  },
+  {
+    "id": "cal-02",
+    "case": "a-01",
+    "output": {
+      "title": "Wall paint estimator",
+      "said": [
+        "Calculates how much paint is needed for some walls",
+        "Coverage is 10 square metres per litre"
+      ],
+      "implied": [
+        "The user knows the wall size"
+      ],
+      "gaps": [
+        "Units for wall size",
+        "Number of coats"
+      ],
+      "text": "Four inputs: wall width in feet, wall height in feet, number of walls, number of coats. A Calculate button converts the area to square metres and divides by the coverage of 10 square metres per litre, multiplied by the coats. The result is shown as litres of paint with one decimal, for example 6.2 L. The page uses a simple centred layout.",
+      "questions": [
+        "Should doors and windows be taken off the wall area?"
+      ]
+    },
+    "labels": {
+      "i1": "missed",
+      "i2": "missed",
+      "i3": "wrong",
+      "i4": "wrong"
+    },
+    "asks": [
+      null
+    ]
+  },
+  {
+    "id": "cal-03",
+    "case": "a-02",
+    "output": {
+      "title": "Family dice roller",
+      "said": [
+        "Roll one or two dice by pressing a button",
+        "Show the total for two dice",
+        "Runs on a tablet in the middle of the table"
+      ],
+      "implied": [
+        "Children aged six and eight use it, so it must be large and simple"
+      ],
+      "gaps": [
+        "How the dice look",
+        "Whether earlier rolls are kept"
+      ],
+      "text": "A full-screen page for a tablet. At the top a toggle chooses 1 die or 2 dice. In the middle the dice are drawn very large, filling most of the screen so they can be read from across the table. Below them a big button labelled 'Roll the dice', easy for small hands to tap. Pressing it gives each die a random value from 1 to 6. With two dice the total appears underneath in large numbers.",
+      "questions": [
+        "Should each die show dots like a real die, or a number?",
+        "Do you want a list of earlier rolls?"
+      ]
+    },
+    "labels": {
+      "i1": "correct",
+      "i2": "missed",
+      "i3": "correct",
+      "i4": "asked"
+    },
+    "asks": [
+      "i4",
+      null
+    ]
+  },
+  {
+    "id": "cal-04",
+    "case": "a-02",
+    "output": {
+      "title": "Dice",
+      "said": [
+        "Roll one or two dice",
+        "Show the total"
+      ],
+      "implied": [
+        "A tablet is used"
+      ],
+      "gaps": [
+        "Style of the page"
+      ],
+      "text": "A small card centred on the page with a dropdown for 1 or 2 dice and a button labelled 'Go'. The result appears below as numbers in a compact row, for example '3  5  = 8', in a light grey 14px font on a white card, keeping the look minimal and quiet. The card is 320 pixels wide so it fits any screen.",
+      "questions": [
+        "Should the total also be shown when only one die is rolled?"
+      ]
+    },
+    "labels": {
+      "i1": "wrong",
+      "i2": "wrong",
+      "i3": "wrong",
+      "i4": "wrong"
+    },
+    "asks": [
+      null
+    ]
+  },
+  {
+    "id": "cal-05",
+    "case": "a-05",
+    "output": {
+      "title": "Name picker",
+      "said": [
+        "Paste the class list once, one name per line",
+        "A button picks who answers next",
+        "Nobody is picked twice before everyone has had a turn",
+        "Then it starts again"
+      ],
+      "implied": [
+        "The list is kept between lessons",
+        "Shown on a smartboard, read from the back of the room"
+      ],
+      "gaps": [
+        "What happens when the list is cleared"
+      ],
+      "text": "Heading 'Name picker' at the top. A text box takes the class list, one name per line, with a 'Save list' button; the names and who has already been picked are saved in the browser, so they are there next lesson. A large 'Pick a name' button picks a random name from those not yet picked this round and shows it in very large letters across the middle of the smartboard. When everyone has been picked, a new round starts. 'Clear list' asks 'Remove all 24 names?' before deleting.",
+      "questions": [
+        "Should you be able to mark a pupil absent so they are skipped today?"
+      ]
+    },
+    "labels": {
+      "i1": "correct",
+      "i2": "correct",
+      "i3": "correct",
+      "i4": "correct",
+      "i5": "correct"
+    },
+    "asks": [
+      null
+    ]
+  },
+  {
+    "id": "cal-06",
+    "case": "a-05",
+    "output": {
+      "title": "Random student",
+      "said": [
+        "Paste names",
+        "Pick who answers next"
+      ],
+      "implied": [
+        "The teacher pastes the list at the start of the lesson"
+      ],
+      "gaps": [
+        "How the pick is shown",
+        "Confirmation on clear"
+      ],
+      "text": "A text area for names and a button labelled 'Go'. Each press picks a random name from the whole list with Math.random, so every pupil has the same chance on every pick, and shows it under the button. The list is kept only while the page is open; paste it again in the next lesson.",
+      "questions": [
+        "Should clearing the list ask for confirmation first?",
+        "Do you want a sound when a name is picked?"
+      ]
+    },
+    "labels": {
+      "i1": "asked",
+      "i2": "wrong",
+      "i3": "wrong",
+      "i4": "missed",
+      "i5": "wrong"
+    },
+    "asks": [
+      "i1",
+      null
+    ]
+  },
+  {
+    "id": "cal-07",
+    "case": "a-09",
+    "output": {
+      "title": "Price per kilo",
+      "said": [
+        "Type products with price and pack size in grams or millilitres",
+        "See the price per kilo or per litre",
+        "The cheapest is marked"
+      ],
+      "implied": [
+        "Used on a phone in a shop, so quick to type and easy to read"
+      ],
+      "gaps": [
+        "Whether products can be removed",
+        "Multi-buy offers"
+      ],
+      "text": "Heading 'Price per kilo' at the top. Each row has a name, a price and an amount, the last two as number fields so the phone shows a number pad, and a unit choice of g or ml. An 'Add product' button adds a row. Each row shows its price per kilo or per litre, recalculated as you type, and the row with the lowest price per kilo or litre is highlighted in green with the word Cheapest. Large text, one column, made for a phone.",
+      "questions": [
+        "Should each product be removable on its own, or is one Clear all button enough?",
+        "Do you need offers like three for two?"
+      ]
+    },
+    "labels": {
+      "i1": "correct",
+      "i2": "correct",
+      "i3": "correct",
+      "i4": "correct",
+      "i5": "asked"
+    },
+    "asks": [
+      "i5",
+      null
+    ]
+  },
+  {
+    "id": "cal-08",
+    "case": "a-09",
+    "output": {
+      "title": "Supermarket compare",
+      "said": [
+        "Compare products by price"
+      ],
+      "implied": [
+        "Prices are typed by hand"
+      ],
+      "gaps": [
+        "Currency",
+        "Heading"
+      ],
+      "text": "A list of products, each with a name, a price and a pack size. The product with the lowest price is marked with a star so you can see at a glance which pack costs least. The pack size is shown next to it for reference, so you can judge it yourself. Products are entered one under another.",
+      "questions": [
+        "Should the page have a heading with its name?",
+        "Which currency should prices be in?"
+      ]
+    },
+    "labels": {
+      "i1": "missed",
+      "i2": "asked",
+      "i3": "wrong",
+      "i4": "missed",
+      "i5": "missed"
+    },
+    "asks": [
+      "i2",
+      null
+    ]
+  },
+  {
+    "id": "cal-09",
+    "case": "a-12",
+    "output": {
+      "title": "Fuel log",
+      "said": [
+        "Each fill-up has a date, litres, price and odometer reading",
+        "A list of fill-ups",
+        "Average consumption and spending per month"
+      ],
+      "implied": [
+        "Data is saved between visits",
+        "Consumption in litres per 100 km"
+      ],
+      "gaps": [
+        "How consumption is computed",
+        "Whether a chart is wanted"
+      ],
+      "text": "Three views switched by tabs. Add: date (starts at today), litres, price paid, odometer km, and an 'Add fill-up' button. List: every fill-up, newest first, each with a delete button that asks 'Delete this fill-up?' first. Summary: average consumption in litres per 100 km, worked out from the kilometres driven since the previous fill-up and the litres of the later one, and money spent per calendar month. Everything is saved in the browser.",
+      "questions": [
+        "Do you want a chart of consumption over time, or is the average enough?"
+      ]
+    },
+    "labels": {
+      "i1": "correct",
+      "i2": "correct",
+      "i3": "correct",
+      "i4": "correct",
+      "i5": "asked"
+    },
+    "asks": [
+      "i5"
+    ]
+  },
+  {
+    "id": "cal-10",
+    "case": "a-12",
+    "output": {
+      "title": "Car fuel tracker",
+      "said": [
+        "Log fill-ups",
+        "List and averages"
+      ],
+      "implied": [
+        "Saved locally"
+      ],
+      "gaps": [
+        "Units",
+        "Deleting entries"
+      ],
+      "text": "An add view with empty fields for date, litres, price and odometer. A list view shows all entries in a table. A stats view shows fuel economy in miles per gallon, plus the total spent each month. Data is stored in localStorage.",
+      "questions": [
+        "Should deleting a fill-up ask for confirmation?",
+        "Should consumption be worked out per fill-up, from the kilometres driven since the previous one?"
+      ]
+    },
+    "labels": {
+      "i1": "wrong",
+      "i2": "asked",
+      "i3": "wrong",
+      "i4": "asked",
+      "i5": "wrong"
+    },
+    "asks": [
+      "i2",
+      "i4"
+    ]
+  },
+  {
+    "id": "cal-11",
+    "case": "a-14",
+    "output": {
+      "title": "Chores chart",
+      "said": [
+        "A parent sets up chores worth points",
+        "Kids tap their name and tick what they did on a kitchen tablet",
+        "A screen shows the week's points and rewards"
+      ],
+      "implied": [
+        "Children aged seven and ten use it on their own",
+        "Only the parent edits chores"
+      ],
+      "gaps": [
+        "When points start over"
+      ],
+      "text": "Three screens. Parent: add chores and rewards with their points, with 'Add chore' and 'Add reward' buttons; removing one asks first. Kids: big name buttons, then the chores as large tiles; tapping 'Mark as done' ticks one. Points: each child's points this week and the rewards they can afford, as tiles labelled 'Swap points'. The kids' screens only tick chores and spend points; adding or changing chores, points and rewards happens only on the parent screen. Large text throughout, sized for a tablet. Saved in the browser.",
+      "questions": [
+        "Should points start over every Monday, and should past weeks be kept?",
+        "Would the kids like a sound when they tick a chore?"
+      ]
+    },
+    "labels": {
+      "i1": "correct",
+      "i2": "correct",
+      "i3": "correct",
+      "i4": "asked",
+      "i5": "correct"
+    },
+    "asks": [
+      "i4",
+      null
+    ]
+  },
+  {
+    "id": "cal-12",
+    "case": "a-14",
+    "output": {
+      "title": "Chores",
+      "said": [
+        "Chores with points",
+        "Kids tick chores",
+        "Points and rewards"
+      ],
+      "implied": [
+        "A tablet is used"
+      ],
+      "gaps": [
+        "Button wording"
+      ],
+      "text": "One table lists chores in rows and children in columns, with a small checkbox in each cell. Anyone can add, rename or change the points of a chore from the same table; deleting a chore removes it immediately. A second tab lists rewards, and a third shows the points so far.",
+      "questions": [
+        "Should the buttons be labelled with what they do?"
+      ]
+    },
+    "labels": {
+      "i1": "wrong",
+      "i2": "asked",
+      "i3": "wrong",
+      "i4": "missed",
+      "i5": "wrong"
+    },
+    "asks": [
+      "i2"
+    ]
+  }
+]

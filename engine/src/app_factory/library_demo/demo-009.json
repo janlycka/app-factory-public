@@ -1,0 +1,36 @@
+{
+  "id": "demo-009",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Household monthly budget",
+  "request": "We want to see where our money goes each month. Enter spending by category and see the month's total against what we planned.",
+  "spec": "A single-page monthly budget for a household. The user sets planned amounts per category (rent, food, transport, children, fun, other). Spending entries have a date, a category, an amount and an optional note. For the chosen month the page shows, per category, planned, spent and what is left, with a horizontal bar that turns red when a category is over plan. A month picker moves between months; plans carry over to the next month unless changed. Entries can be exported to and imported from CSV. Everything is stored in the browser. No outside requests, no bank connection.",
+  "said": [
+    "where the money goes each month",
+    "spending by category",
+    "total against plan"
+  ],
+  "implied": [
+    "months can be compared",
+    "over-plan categories stand out",
+    "a way to back up the data"
+  ],
+  "criteria": [
+    "a planned amount can be set per category",
+    "an entry adds to its category's spent amount",
+    "a category over plan shows a red bar",
+    "entries can be exported to CSV"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": "Month picker at the top; a table of categories with planned, spent, left and a bar; an add entry form below the table.",
+  "files": [
+    "index.html",
+    "app.js",
+    "csv.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-10T20:00:00Z"
+}

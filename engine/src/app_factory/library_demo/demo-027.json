@@ -1,0 +1,34 @@
+{
+  "id": "demo-027",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Countdown to a big day",
+  "request": "We have a wedding in the family next summer. A page that shows how many days, hours and minutes are left until it.",
+  "spec": "A single-page countdown to one date and time chosen by the user, for example a wedding or a holiday. The user enters a title and the date and time once; both are kept in the browser. The page shows the title and the time left in days, hours, minutes and seconds in large digits, updated every second. Below it a line says the weekday and date of the event. When the moment passes, the page says \"Today is the day\" for the rest of that day and \"It has happened\" afterwards. The page has a clean, festive look and can be left open full screen. No outside requests.",
+  "said": [
+    "how many days, hours and minutes are left",
+    "until one date"
+  ],
+  "implied": [
+    "the date and title can be set",
+    "seconds tick too",
+    "what it shows after the day"
+  ],
+  "criteria": [
+    "after setting a date the page shows days, hours, minutes and seconds left",
+    "the title is shown above the countdown",
+    "the countdown updates every second",
+    "after the date passes the page says it has happened"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": "The event title at the top, four large number boxes (days, hours, minutes, seconds) in a row, the date line under them; a small edit link in the corner.",
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-27T20:50:00Z"
+}

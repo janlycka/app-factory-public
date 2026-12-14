@@ -1,0 +1,35 @@
+{
+  "id": "demo-025",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Password strength checker",
+  "request": "A page where you type a password and it tells you how strong it is and why, without sending it anywhere.",
+  "spec": "A single-page checker that rates a typed password. The input is a password field with a show/hide toggle. As the user types, the page rates the password as weak, fair, good or strong and lists the reasons: length, mix of character kinds, repeated characters, common sequences such as 1234 or qwerty, and whether it is on a short built-in list of very common passwords. The password is never stored, logged or sent; the page makes no outside requests and works offline. A note on the page says so.",
+  "said": [
+    "type a password",
+    "how strong and why",
+    "not sent anywhere"
+  ],
+  "implied": [
+    "show/hide toggle",
+    "checks common passwords",
+    "works offline"
+  ],
+  "criteria": [
+    "the word password rates weak",
+    "a 16 character mix of letters, numbers and symbols rates strong",
+    "the reasons list mentions length",
+    "the page makes no outside requests"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js",
+    "common.js"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-26T11:45:00Z"
+}

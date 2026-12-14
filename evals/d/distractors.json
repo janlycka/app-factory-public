@@ -1,0 +1,5169 @@
+[
+  {
+    "id": "dist-001",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Book lending list",
+    "request": "I lend books to friends and forget who has which one. A list of lent books with who has them.",
+    "spec": "A single-page list of books lent out. Each entry has the title, the friend's name and the date it was lent. Returned books are marked and move to a history section. The list is kept in the browser and can be searched by title or name.",
+    "said": [
+      "I lend books to friends and forget who has which one"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "adding a book with a friend's name shows it in the lent list",
+      "marking it returned moves it to history",
+      "the search box filters by title"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-03T09:00:00Z"
+  },
+  {
+    "id": "dist-002",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Dice roller",
+    "request": "A dice roller for board games when the dice get lost under the sofa.",
+    "spec": "A single-page dice roller. The user chooses how many dice (1 to 6) and how many sides (4, 6, 8, 10, 12 or 20). A big roll button shows each die's result and the sum. The last ten rolls are listed below. Dice faces for six-sided dice are drawn as dots.",
+    "said": [
+      "A dice roller for board games when the dice get lost under the sofa"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "rolling two six-sided dice shows two results and their sum",
+      "the last ten rolls are listed",
+      "the number of sides can be changed to 20"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-03T20:00:00Z"
+  },
+  {
+    "id": "dist-003",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Coin flip decider",
+    "request": "Flip a coin for me when we can't decide who goes first.",
+    "spec": "A single-page coin flip. A large coin shows heads or tails after a short spin animation when tapped. A small line counts heads and tails in this session and a reset link clears it. The result is chosen with the browser's random numbers.",
+    "said": [
+      "Flip a coin for me when we can't decide who goes first"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "tapping the coin shows heads or tails",
+      "the session count adds one per flip",
+      "reset sets both counts to zero"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-04T07:00:00Z"
+  },
+  {
+    "id": "dist-004",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Classroom name picker",
+    "request": "A random name picker for my class so I can call on pupils fairly.",
+    "spec": "A single-page picker that draws a pupil's name at random from a class list. The teacher pastes names one per line. Each draw shows one name in large letters; drawn names are not drawn again until all have had a turn or the teacher resets. Several class lists can be kept.",
+    "said": [
+      "A random name picker for my class so I can call on pupils fairly"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "a drawn name is shown in large letters",
+      "a name is not drawn twice before everyone has been drawn",
+      "reset makes every name drawable again"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-04T18:00:00Z"
+  },
+  {
+    "id": "dist-005",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Classroom seating chart",
+    "request": "I want to plan where the pupils sit, desks in rows, and print it.",
+    "spec": "A single-page seating chart. The teacher sets the number of rows and desks per row and drags pupils' names onto desks. A shuffle button seats everyone at random. The chart can be printed with the teacher's desk at the front. Charts are saved per class in the browser.",
+    "said": [
+      "I want to plan where the pupils sit, desks in rows, and print it"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "the grid has the chosen number of rows and desks",
+      "a name dragged onto a desk stays there",
+      "shuffle seats every pupil at a desk"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-05T05:00:00Z"
+  },
+  {
+    "id": "dist-006",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Birthday list",
+    "request": "A list of my friends' birthdays in month order so I don't miss one.",
+    "spec": "A single-page birthday list. Each person has a name and a birthday (day and month, year optional). The list is grouped by month starting with the current month, and today's birthdays are shown at the top with a cake mark. Ages are shown when a year was given.",
+    "said": [
+      "A list of my friends' birthdays in month order so I don't miss one"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "birthdays are grouped by month starting with the current month",
+      "a birthday today is shown at the top",
+      "the age is shown when the year is known"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-05T16:00:00Z"
+  },
+  {
+    "id": "dist-007",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Quote wall",
+    "request": "I collect quotes I like and want them on one page, a different one each time I open it.",
+    "spec": "A single-page collection of the user's own quotes, each with an author and an optional source line. Opening the page shows one quote at random in large type; a list view shows all of them with a filter by author. Quotes are stored in the browser.",
+    "said": [
+      "I collect quotes I like and want them on one page, a different one each time I open it"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "opening the page shows one saved quote",
+      "the list view shows every quote",
+      "filtering by author shows only that author's quotes"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-06T03:00:00Z"
+  },
+  {
+    "id": "dist-008",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Paint colour picker for walls",
+    "request": "We are repainting the bedroom; let me try colours next to each other before buying paint.",
+    "spec": "A single-page colour board for choosing wall paint. The user adds colour swatches with a colour picker and a name, places up to six side by side as large panels, and can mark favourites. A simple room outline can be filled with a chosen colour to see it on walls.",
+    "said": [
+      "We are repainting the bedroom; let me try colours next to each other before buying paint"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "a new swatch appears as a panel with its name",
+      "at most six panels are shown side by side",
+      "the room outline takes the chosen colour"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-06T07:00:00Z"
+  },
+  {
+    "id": "dist-009",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Tip calculator",
+    "request": "When we eat out I want to work out the tip quickly.",
+    "spec": "A single-page tip calculator. The user enters the bill amount and picks a tip percentage from buttons (10, 15, 20) or types one. The page shows the tip and the total with two decimals and can round the total up to a whole number.",
+    "said": [
+      "When we eat out I want to work out the tip quickly"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "a bill of 40 at 15 percent shows a tip of 6.00",
+      "the total is 46.00",
+      "round up shows the next whole number"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-06T18:00:00Z"
+  },
+  {
+    "id": "dist-010",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Loan repayment calculator",
+    "request": "How much will I pay each month for a loan, and how much interest in total?",
+    "spec": "A single-page loan calculator. The user enters the loan amount, the yearly interest rate and the term in years. The page shows the monthly payment, the total paid and the total interest, and a yearly table of remaining balance. Results update as the user types.",
+    "said": [
+      "How much will I pay each month for a loan, and how much interest in total"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "the monthly payment is shown for the entered amount, rate and term",
+      "the total interest equals total paid minus the loan",
+      "a yearly balance table is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-07T05:00:00Z"
+  },
+  {
+    "id": "dist-011",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Car service log",
+    "request": "Keep a record of what was done to my car and when: oil, tyres, brakes.",
+    "spec": "A single-page log of car services. Each entry has a date, the odometer reading, the work done and the price. Entries are listed newest first and can be filtered by kind of work. The page shows the last date each kind of work was done.",
+    "said": [
+      "Keep a record of what was done to my car and when: oil, tyres, brakes"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "a new entry appears at the top of the list",
+      "filtering by tyres shows only tyre work",
+      "the last date for each kind of work is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-07T16:00:00Z"
+  },
+  {
+    "id": "dist-012",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Reading list",
+    "request": "Books I want to read and books I have read, with a short note on each.",
+    "spec": "A single-page reading list with two columns: want to read and finished. Each book has a title, an author and an optional note. Moving a book to finished records the date and asks for a rating from one to five stars.",
+    "said": [
+      "Books I want to read and books I have read, with a short note on each"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "a new book goes to want to read",
+      "moving it to finished records today's date",
+      "the rating shows as stars"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-08T03:00:00Z"
+  },
+  {
+    "id": "dist-013",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Movie watchlist",
+    "request": "A list of films people recommend so I remember them on movie night.",
+    "spec": "A single-page watchlist of films. Each film has a title, who recommended it and a genre. Films can be marked as watched with a thumbs up or down. A pick-for-me button chooses an unwatched film at random, optionally from one genre.",
+    "said": [
+      "A list of films people recommend so I remember them on movie night"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "a recommended film appears in the unwatched list",
+      "pick for me chooses an unwatched film",
+      "marking watched removes it from the unwatched list"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-08T14:00:00Z"
+  },
+  {
+    "id": "dist-014",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Party guest list",
+    "request": "I am planning a garden party and need to track who said yes, no or maybe.",
+    "spec": "A single-page guest list. Each guest has a name, how many people they bring and an answer: yes, no, maybe or no answer yet. The page totals the expected people and lists guests by answer. Notes such as food needs can be added per guest.",
+    "said": [
+      "I am planning a garden party and need to track who said yes, no or maybe"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "the total counts people from guests who said yes",
+      "guests are grouped by answer",
+      "a note can be added to a guest"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-09T01:00:00Z"
+  },
+  {
+    "id": "dist-015",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Chore rota for flatmates",
+    "request": "Four of us share a flat; who cleans the bathroom, kitchen and hall this week?",
+    "spec": "A single-page chore rota. The user enters flatmates and chores; each week the chores rotate one person along. The page shows this week's assignments and the next three weeks. A done mark per chore is kept for the current week.",
+    "said": [
+      "Four of us share a flat; who cleans the bathroom, kitchen and hall this week"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "each chore is assigned to one flatmate this week",
+      "next week every chore moves one person along",
+      "a chore can be marked done"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-09T05:00:00Z"
+  },
+  {
+    "id": "dist-016",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Pocket money ledger",
+    "request": "My kids get pocket money and spend some of it; I want to see what each has left.",
+    "spec": "A single-page ledger of pocket money per child. Payments in and amounts spent are entered with a date and a note. Each child's balance is shown in large numbers, and the history lists entries newest first.",
+    "said": [
+      "My kids get pocket money and spend some of it; I want to see what each has left"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "adding pocket money raises the child's balance",
+      "spending lowers it",
+      "each child's history is listed newest first"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-09T16:00:00Z"
+  },
+  {
+    "id": "dist-017",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Lost property board",
+    "request": "Our school keeps finding jackets and lunch boxes; a page listing what was found.",
+    "spec": "A single-page board of lost property. Each item has a short description, where and when it was found, and an optional photo taken on the device. Items can be marked as collected. Uncollected items older than a month are flagged for donation.",
+    "said": [
+      "Our school keeps finding jackets and lunch boxes; a page listing what was found"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "a new item appears on the board",
+      "marking collected hides it",
+      "items older than a month are flagged"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-10T03:00:00Z"
+  },
+  {
+    "id": "dist-018",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Where I parked",
+    "request": "I always forget where I parked in the multi-storey. Let me note the level and spot.",
+    "spec": "A single-page note for where the car is parked. The user enters a level, a spot number and an optional note, or takes a photo. The page shows the saved spot in large letters and when it was saved. One tap clears it.",
+    "said": [
+      "I always forget where I parked in the multi-storey"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "the saved level and spot are shown in large letters",
+      "the time it was saved is shown",
+      "clear removes the note"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-10T14:00:00Z"
+  },
+  {
+    "id": "dist-019",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Morse code translator",
+    "request": "Turn text into Morse code and back, and play the sound.",
+    "spec": "A single-page Morse code translator. Text typed in one box appears as dots and dashes in the other, and the reverse. A play button sounds the code with tones made in the browser at a chosen speed. Unknown characters are shown as a question mark.",
+    "said": [
+      "Turn text into Morse code and back, and play the sound"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "typing SOS shows the matching dots and dashes",
+      "Morse typed in the other box turns into letters",
+      "play sounds the code"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-11T01:00:00Z"
+  },
+  {
+    "id": "dist-020",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Roman numeral converter",
+    "request": "Convert numbers to Roman numerals and back for my history homework.",
+    "spec": "A single-page converter between whole numbers from 1 to 3999 and Roman numerals. Typing in either box updates the other. Invalid numerals are explained in a short message, such as IIII not being the usual form.",
+    "said": [
+      "Convert numbers to Roman numerals and back for my history homework"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "2024 shows MMXXIV",
+      "MCMXC shows 1990",
+      "an invalid numeral shows a message"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-11T12:00:00Z"
+  },
+  {
+    "id": "dist-021",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Text case changer",
+    "request": "Change text to upper case, lower case or sentence case without retyping.",
+    "spec": "A single-page text tool with a large text box and buttons for UPPER CASE, lower case, Title Case and Sentence case. The changed text replaces the box's content and can be copied with one button. An undo button restores the previous text.",
+    "said": [
+      "Change text to upper case, lower case or sentence case without retyping"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "the upper case button turns the text into capitals",
+      "sentence case capitalises the first letter of each sentence",
+      "undo restores the text"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-11T23:00:00Z"
+  },
+  {
+    "id": "dist-022",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Placeholder text maker",
+    "request": "I design flyers and need filler text of a given number of paragraphs.",
+    "spec": "A single-page generator of placeholder text. The user picks the number of paragraphs and their length (short, medium, long). The text is made from a built-in word list and shown in a box with a copy button.",
+    "said": [
+      "I design flyers and need filler text of a given number of paragraphs"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "asking for three paragraphs gives three paragraphs",
+      "the copy button copies the text",
+      "length changes the paragraph size"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-12T03:00:00Z"
+  },
+  {
+    "id": "dist-023",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Body mass index calculator",
+    "request": "Work out my body mass index from height and weight.",
+    "spec": "A single-page calculator for body mass index. The user enters height in centimetres and weight in kilograms. The page shows the index to one decimal and the band it falls in, with a short note that it is only a rough guide.",
+    "said": [
+      "Work out my body mass index from height and weight"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "180 cm and 81 kg shows 25.0",
+      "the band name is shown",
+      "the guide note is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-12T14:00:00Z"
+  },
+  {
+    "id": "dist-024",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Age calculator",
+    "request": "How old am I exactly, in years, months and days?",
+    "spec": "A single-page age calculator. The user enters a birth date. The page shows the age in years, months and days, the total number of days lived and the weekday the person was born on.",
+    "said": [
+      "How old am I exactly, in years, months and days"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "a birth date shows the age in years, months and days",
+      "the weekday of birth is shown",
+      "total days lived is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-13T01:00:00Z"
+  },
+  {
+    "id": "dist-025",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Time zone meeting planner",
+    "request": "My team is in three countries; show me which hours work for everyone.",
+    "spec": "A single-page planner for meetings across time zones. The user adds places from a built-in list of time zones. A row of 24 hours per place shows working hours in green, and a slider highlights the same moment in every row.",
+    "said": [
+      "My team is in three countries; show me which hours work for everyone"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "each added place gets a row of 24 hours",
+      "working hours are green",
+      "moving the slider highlights the same moment in all rows"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-13T12:00:00Z"
+  },
+  {
+    "id": "dist-026",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Drawing pad",
+    "request": "A simple page to doodle with my finger and save the picture.",
+    "spec": "A single-page drawing pad. The user draws with the mouse or finger, picks a colour from eight and a brush size from three. Undo removes the last stroke; clear empties the pad. The picture can be saved as an image file.",
+    "said": [
+      "A simple page to doodle with my finger and save the picture"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "drawing leaves a line in the chosen colour",
+      "undo removes the last stroke",
+      "save downloads an image"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-13T23:00:00Z"
+  },
+  {
+    "id": "dist-027",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Pixel art editor",
+    "request": "Let my kids make pixel pictures on a grid.",
+    "spec": "A single-page pixel art editor with a 16 by 16 grid. Tapping a cell fills it with the chosen colour from a palette of 16; a fill tool fills a connected area. The drawing can be saved as an image at eight times size.",
+    "said": [
+      "Let my kids make pixel pictures on a grid"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "tapping a cell colours it",
+      "the fill tool colours a connected area",
+      "saving gives an image at eight times size"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-14T10:00:00Z"
+  },
+  {
+    "id": "dist-028",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Personal task board",
+    "request": "A board with to do, doing and done columns for my own tasks.",
+    "spec": "A single-page task board with three columns: to do, doing and done. Tasks are cards with a title and optional note, moved between columns by dragging or with arrow buttons. Done cards older than two weeks are archived.",
+    "said": [
+      "A board with to do, doing and done columns for my own tasks"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "a new card goes to to do",
+      "a card can move to doing and done",
+      "old done cards are archived"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-14T21:00:00Z"
+  },
+  {
+    "id": "dist-029",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Priority to-do list",
+    "request": "A to-do list where I can mark tasks as urgent and see those first.",
+    "spec": "A single-page to-do list. Each task has a title and a priority: high, normal or low. High priority tasks are listed first with a red mark. Tasks can be completed, edited and deleted; completed tasks are shown struck through at the bottom.",
+    "said": [
+      "A to-do list where I can mark tasks as urgent and see those first"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "high priority tasks are listed first",
+      "completing a task moves it to the bottom struck through",
+      "a task can be edited"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-15T01:00:00Z"
+  },
+  {
+    "id": "dist-030",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Scratch notes",
+    "request": "One page where I can jot things down and they are still there tomorrow.",
+    "spec": "A single-page notepad that saves what is typed in the browser after every change. Several notes can be kept, each with a title taken from its first line. A search box filters notes by text.",
+    "said": [
+      "One page where I can jot things down and they are still there tomorrow"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "text typed into a note is still there after reloading",
+      "the first line becomes the title",
+      "search filters the notes"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-15T12:00:00Z"
+  },
+  {
+    "id": "dist-031",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Sticky note wall",
+    "request": "Coloured sticky notes on a wall that I can move around.",
+    "spec": "A single-page wall of sticky notes. Each note has short text and one of five colours and can be dragged anywhere on the wall. Notes keep their places between visits. A note can be deleted with a small cross.",
+    "said": [
+      "Coloured sticky notes on a wall that I can move around"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "a new note appears on the wall",
+      "a dragged note keeps its place after reload",
+      "the cross deletes a note"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-15T23:00:00Z"
+  },
+  {
+    "id": "dist-032",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Typing speed test",
+    "request": "Test how fast I type, in words per minute, and how many mistakes I make.",
+    "spec": "A single-page typing test. A passage from a built-in set is shown and the user types it; mistakes are shown in red as they happen. When the passage is done the page shows words per minute and accuracy as a percentage, and keeps the best result.",
+    "said": [
+      "Test how fast I type, in words per minute, and how many mistakes I make"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "typed mistakes are shown in red",
+      "finishing shows words per minute and accuracy",
+      "the best result is kept"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-16T10:00:00Z"
+  },
+  {
+    "id": "dist-033",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Hangman word game",
+    "request": "A hangman game for my kids with simple words.",
+    "spec": "A single-page hangman game. A word is chosen from a built-in list of simple words; letters are guessed with on-screen buttons. Wrong guesses draw parts of the figure; six wrong guesses lose the game. A new game button starts again.",
+    "said": [
+      "A hangman game for my kids with simple words"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "a correct letter appears in the word",
+      "a wrong letter adds a part of the figure",
+      "six wrong guesses end the game"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-16T21:00:00Z"
+  },
+  {
+    "id": "dist-034",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Noughts and crosses",
+    "request": "Tic-tac-toe for two people on one tablet.",
+    "spec": "A single-page noughts and crosses game for two players on one device. Players take turns tapping cells; the page shows whose turn it is, highlights a winning line and announces a draw. A tally of wins for each side is kept in the session.",
+    "said": [
+      "Tic-tac-toe for two people on one tablet"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "players alternate between X and O",
+      "three in a row is highlighted",
+      "a full board without a line is a draw"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-17T08:00:00Z"
+  },
+  {
+    "id": "dist-035",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Snake game",
+    "request": "The old snake game, playable with arrow keys or swipes.",
+    "spec": "A single-page snake game. The snake moves on a grid and grows when it eats food; it ends when the snake hits a wall or itself. Arrow keys or swipes steer it. The speed rises slowly and the best length is kept in the browser.",
+    "said": [
+      "The old snake game, playable with arrow keys or swipes"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "arrow keys change the snake's direction",
+      "eating food makes the snake longer",
+      "hitting a wall ends the game"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-17T19:00:00Z"
+  },
+  {
+    "id": "dist-036",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Capital cities quiz",
+    "request": "A quiz on capital cities of Europe for geography class.",
+    "spec": "A single-page quiz on capital cities. Each question names a country and offers four capitals to choose from; a round has ten questions drawn from a built-in list. Right and wrong answers are shown with the correct capital.",
+    "said": [
+      "A quiz on capital cities of Europe for geography class"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "each question shows four choices",
+      "a wrong answer shows the right capital",
+      "a round has ten questions"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-17T23:00:00Z"
+  },
+  {
+    "id": "dist-037",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Metronome",
+    "request": "A metronome for piano practice with a beats per minute setting.",
+    "spec": "A single-page metronome. The user sets the tempo from 40 to 208 beats per minute with a slider or tap-tempo button, and the beats in a bar. Clicks are made in the browser with an accented first beat. A light flashes on every beat.",
+    "said": [
+      "A metronome for piano practice with a beats per minute setting"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "the tempo can be set from 40 to 208",
+      "the first beat of a bar sounds different",
+      "tap tempo sets the tempo from taps"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-18T10:00:00Z"
+  },
+  {
+    "id": "dist-038",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Guitar chord chart",
+    "request": "Show me finger positions for guitar chords I don't know yet.",
+    "spec": "A single-page reference of guitar chords. The user picks a root note and a chord type (major, minor, seventh); the page draws a fretboard diagram with finger positions and the notes in the chord.",
+    "said": [
+      "Show me finger positions for guitar chords I don't know yet"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "choosing C major shows its diagram",
+      "the chord's notes are listed",
+      "changing the type changes the diagram"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-18T21:00:00Z"
+  },
+  {
+    "id": "dist-039",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "On-screen piano",
+    "request": "A little piano on the screen to try out melodies.",
+    "spec": "A single-page piano keyboard of two octaves. Tapping or clicking a key plays its note with sound made in the browser; computer keys also play notes. The name of the last played note is shown.",
+    "said": [
+      "A little piano on the screen to try out melodies"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "tapping a key plays a note",
+      "the note's name is shown",
+      "computer keys play notes"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-19T08:00:00Z"
+  },
+  {
+    "id": "dist-040",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Fridge contents list",
+    "request": "What is in the fridge and when does it go off?",
+    "spec": "A single-page list of food in the fridge. Each item has a name and a use-by date. Items are sorted by date, with those past their date shown in red and those within two days in orange. Items can be removed when eaten.",
+    "said": [
+      "What is in the fridge and when does it go off"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "items are sorted by use-by date",
+      "past items are red",
+      "removing an item takes it off the list"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-19T19:00:00Z"
+  },
+  {
+    "id": "dist-041",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Wine cellar list",
+    "request": "A list of the wine bottles in our cellar, with where they are on the rack.",
+    "spec": "A single-page list of wine bottles. Each bottle has a name, a year, a colour (red, white, rosé) and a rack position. The list can be sorted by year or filtered by colour, and drinking a bottle removes it with a note.",
+    "said": [
+      "A list of the wine bottles in our cellar, with where they are on the rack"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "a bottle appears with its rack position",
+      "filtering by white shows only white wines",
+      "drinking a bottle removes it"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-20T06:00:00Z"
+  },
+  {
+    "id": "dist-042",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Stamp collection catalogue",
+    "request": "I collect stamps and want a list of what I have by country and year.",
+    "spec": "A single-page stamp catalogue. Each stamp has a country, a year, a face value, a short description and a condition. The list can be grouped by country and searched. Counts per country are shown at the top.",
+    "said": [
+      "I collect stamps and want a list of what I have by country and year"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "a stamp appears under its country",
+      "the count per country is shown",
+      "search finds stamps by description"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-20T17:00:00Z"
+  },
+  {
+    "id": "dist-043",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Coin collection list",
+    "request": "List my coins by country and year and mark the ones I still want.",
+    "spec": "A single-page coin collection list. Each coin has a country, a year, a value and whether it is owned or wanted. Owned and wanted coins are shown in two tabs. A coin can be moved from wanted to owned.",
+    "said": [
+      "List my coins by country and year and mark the ones I still want"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "owned and wanted coins are in separate tabs",
+      "a wanted coin can be moved to owned",
+      "coins can be searched by country"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-20T21:00:00Z"
+  },
+  {
+    "id": "dist-044",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Rainfall diary",
+    "request": "I have a rain gauge in the garden; I want to note the millimetres each day and see monthly totals.",
+    "spec": "A single-page rainfall diary. Each day's reading in millimetres is entered with a date. The page shows monthly totals as bars for the last twelve months and the wettest day of each month.",
+    "said": [
+      "I have a rain gauge in the garden; I want to note the millimetres each day and see monthly totals"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "a reading is stored for its date",
+      "the monthly total adds the readings",
+      "the wettest day is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-21T08:00:00Z"
+  },
+  {
+    "id": "dist-045",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Electricity meter readings",
+    "request": "Note my meter reading each month and see how much we used.",
+    "spec": "A single-page record of electricity meter readings. Each reading has a date and a value. The page shows the use between readings, the average use per day for each period and a simple bar chart by month.",
+    "said": [
+      "Note my meter reading each month and see how much we used"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "the use between two readings is their difference",
+      "the average per day is shown",
+      "a bar per month is drawn"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-21T19:00:00Z"
+  },
+  {
+    "id": "dist-046",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Neighbourhood tool library",
+    "request": "Our street shares tools; who has the ladder right now?",
+    "spec": "A single-page list of shared tools in a street. Each tool has a name, its owner and who has it now. Borrowing and returning are recorded with a date. Tools currently lent out are marked.",
+    "said": [
+      "Our street shares tools; who has the ladder right now"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "a tool shows its owner",
+      "borrowing records who has it",
+      "returning marks it available"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-22T06:00:00Z"
+  },
+  {
+    "id": "dist-047",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Volunteer shift sign-up",
+    "request": "People sign up for shifts at our charity sale.",
+    "spec": "A single-page sign-up sheet for shifts. The organiser sets the shifts with a time and the number of people needed. Volunteers add their name to a shift; full shifts are greyed out. The page can be printed.",
+    "said": [
+      "People sign up for shifts at our charity sale"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "a name added to a shift appears under it",
+      "a full shift is greyed out",
+      "the sheet prints"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-22T17:00:00Z"
+  },
+  {
+    "id": "dist-048",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Meeting notes template",
+    "request": "Every meeting I write the same headings: attendees, decisions, actions.",
+    "spec": "A single-page meeting notes form with sections for date, attendees, agenda, decisions and actions with owners. Notes are saved per meeting and listed by date. Actions from all meetings can be shown in one list.",
+    "said": [
+      "Every meeting I write the same headings: attendees, decisions, actions"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "a meeting is saved with its date",
+      "actions show their owner",
+      "all actions can be listed together"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-23T04:00:00Z"
+  },
+  {
+    "id": "dist-049",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Agenda builder",
+    "request": "Plan a meeting agenda with how long each item takes and when it starts.",
+    "spec": "A single-page agenda builder. The user sets a start time and adds items with a title and a length in minutes. The page shows each item's start time and the end of the meeting, and items can be reordered.",
+    "said": [
+      "Plan a meeting agenda with how long each item takes and when it starts"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "each item shows its start time",
+      "reordering changes the start times",
+      "the end time is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-23T15:00:00Z"
+  },
+  {
+    "id": "dist-050",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Football team line-up",
+    "request": "Pick the line-up for my kids' football team and make sure everyone plays.",
+    "spec": "A single-page line-up planner for a youth football team. The coach enters players and a formation; players are placed on a drawn pitch. A playing-time table records halves played per player so everyone gets a fair share.",
+    "said": [
+      "Pick the line-up for my kids' football team and make sure everyone plays"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "players can be placed on the pitch",
+      "the formation sets the positions",
+      "halves played are counted per player"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-23T19:00:00Z"
+  },
+  {
+    "id": "dist-051",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Tournament bracket",
+    "request": "A knockout bracket for our table tennis tournament.",
+    "spec": "A single-page knockout bracket. The organiser enters 4, 8 or 16 names; the page draws the bracket and the organiser clicks the winner of each match to move them on. Byes are added when the count is short.",
+    "said": [
+      "A knockout bracket for our table tennis tournament"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "entering eight names draws three rounds",
+      "clicking a winner moves them to the next round",
+      "byes fill a short field"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-24T06:00:00Z"
+  },
+  {
+    "id": "dist-052",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "League table",
+    "request": "Enter our five-a-side results and see the league table.",
+    "spec": "A single-page league table. Teams are entered once; each result has two teams and their goals. The table shows played, won, drawn, lost, goals for and against, and points (3 for a win, 1 for a draw), sorted by points.",
+    "said": [
+      "Enter our five-a-side results and see the league table"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "a win gives three points",
+      "the table is sorted by points",
+      "goal difference is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-24T17:00:00Z"
+  },
+  {
+    "id": "dist-053",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Bingo card maker",
+    "request": "Print bingo cards with different numbers for our club night.",
+    "spec": "A single-page bingo card maker. The user picks how many cards to make; each card is a five by five grid with numbers 1 to 75 in the usual columns and a free centre. Cards are laid out for printing, four to a page.",
+    "said": [
+      "Print bingo cards with different numbers for our club night"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "each card has a free centre",
+      "no number repeats on a card",
+      "cards print four to a page"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-25T04:00:00Z"
+  },
+  {
+    "id": "dist-054",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Raffle draw",
+    "request": "Draw raffle ticket numbers at random at the school fair.",
+    "spec": "A single-page raffle draw. The user sets the range of ticket numbers and removes unsold ranges. Each draw shows a winning number in large digits and adds it to a list; numbers are never drawn twice.",
+    "said": [
+      "Draw raffle ticket numbers at random at the school fair"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "a drawn number is in the range",
+      "the same number is never drawn twice",
+      "drawn numbers are listed"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-25T15:00:00Z"
+  },
+  {
+    "id": "dist-055",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Secret gift draw",
+    "request": "Our family draws names for gifts and nobody should get themselves.",
+    "spec": "A single-page name draw for gift giving. The user enters names and optional pairs who must not draw each other. The draw gives each person one recipient, never themselves. Each result is revealed one person at a time.",
+    "said": [
+      "Our family draws names for gifts and nobody should get themselves"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "nobody draws their own name",
+      "excluded pairs never draw each other",
+      "each person sees only their own result"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-26T02:00:00Z"
+  },
+  {
+    "id": "dist-056",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Name badge sheet",
+    "request": "Print name badges for a workshop from a list of names.",
+    "spec": "A single-page name badge maker. The user pastes names one per line and an event title. Badges are laid out eight to a page with a large name and the title below, ready for printing on card.",
+    "said": [
+      "Print name badges for a workshop from a list of names"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "each name gets one badge",
+      "eight badges fit on a page",
+      "the event title is on every badge"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-26T13:00:00Z"
+  },
+  {
+    "id": "dist-057",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Certificate maker",
+    "request": "Make certificates for the kids who finished swimming lessons.",
+    "spec": "A single-page certificate maker. The user enters a title, a line of text and a list of names; one certificate per name is laid out in landscape for printing, with a border and a signature line.",
+    "said": [
+      "Make certificates for the kids who finished swimming lessons"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "one certificate is made per name",
+      "certificates are landscape",
+      "each has a signature line"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-26T17:00:00Z"
+  },
+  {
+    "id": "dist-058",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Formal letter helper",
+    "request": "I need to write formal complaint letters and always forget the layout.",
+    "spec": "A single-page letter layout helper. The user fills in their details, the recipient's details, the date, the subject and the body. The page shows the letter in the usual formal layout for printing, with the date and addresses in the right places.",
+    "said": [
+      "I need to write formal complaint letters and always forget the layout"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "the letter shows sender and recipient details in place",
+      "the subject line is bold",
+      "the page prints as one letter"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-27T04:00:00Z"
+  },
+  {
+    "id": "dist-059",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Markdown previewer",
+    "request": "Write in Markdown and see the formatted text next to it.",
+    "spec": "A single-page Markdown editor. Text typed on the left appears formatted on the right: headings, lists, bold, italic, code and tables. The text is kept in the browser and can be copied as formatted text.",
+    "said": [
+      "Write in Markdown and see the formatted text next to it"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "a line starting with a hash becomes a heading",
+      "a dash list becomes a bullet list",
+      "the text is kept after reload"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-27T15:00:00Z"
+  },
+  {
+    "id": "dist-060",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "JSON formatter",
+    "request": "Make messy JSON readable and tell me where it is broken.",
+    "spec": "A single-page JSON formatter. Pasted JSON is checked and shown indented with two spaces; keys can be sorted. If the text is not valid, the page shows the line and column of the first error.",
+    "said": [
+      "Make messy JSON readable and tell me where it is broken"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "valid JSON is shown indented",
+      "invalid JSON shows the line of the error",
+      "sort keys orders the keys"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-28T02:00:00Z"
+  },
+  {
+    "id": "dist-061",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Text compare",
+    "request": "Show me what changed between two versions of a text.",
+    "spec": "A single-page text comparison. Two boxes take the old and the new text; the page shows the lines that were added in green and removed in red, with unchanged lines in grey. A switch compares word by word instead of line by line.",
+    "said": [
+      "Show me what changed between two versions of a text"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "added lines are green",
+      "removed lines are red",
+      "the word switch compares words"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-28T13:00:00Z"
+  },
+  {
+    "id": "dist-062",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Find and replace",
+    "request": "Replace one phrase with another all through a long text.",
+    "spec": "A single-page find and replace tool. The user pastes text, types what to find and what to put instead, and chooses whether case matters. The page shows how many matches there are and replaces all of them or one at a time.",
+    "said": [
+      "Replace one phrase with another all through a long text"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "the number of matches is shown",
+      "replace all changes every match",
+      "the case setting changes the matches"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-29T00:00:00Z"
+  },
+  {
+    "id": "dist-063",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Password generator",
+    "request": "Make me random passwords of a length I choose.",
+    "spec": "A single-page password generator. The user chooses the length and which kinds of characters to use. Each press makes a new password with the browser's secure random numbers and a copy button. Nothing is stored.",
+    "said": [
+      "Make me random passwords of a length I choose"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "the password has the chosen length",
+      "only the chosen kinds of characters appear",
+      "the copy button copies it"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-29T11:00:00Z"
+  },
+  {
+    "id": "dist-064",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Colour contrast checker",
+    "request": "Check if my text colour is readable on my background colour.",
+    "spec": "A single-page contrast checker. The user picks a text colour and a background colour; the page shows a sample, the contrast ratio and whether it passes the usual levels for normal and large text.",
+    "said": [
+      "Check if my text colour is readable on my background colour"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "the ratio is shown for two colours",
+      "black on white shows 21 to 1",
+      "pass or fail is shown for normal text"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-29T15:00:00Z"
+  },
+  {
+    "id": "dist-065",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "School holiday calendar",
+    "request": "Show the school holidays for the year so we can plan.",
+    "spec": "A single-page year calendar with school holidays marked. The user enters holiday periods with a name and dates; the calendar shows twelve small months with holidays shaded and lists them below.",
+    "said": [
+      "Show the school holidays for the year so we can plan"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "entered holidays are shaded",
+      "twelve months are shown",
+      "holidays are listed by date"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-30T02:00:00Z"
+  },
+  {
+    "id": "dist-066",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Shift pattern calendar",
+    "request": "I work a rotating shift pattern; show me which days are early, late or off.",
+    "spec": "A single-page calendar for a repeating shift pattern. The user enters the pattern (for example two early, two late, three off) and a start date; the calendar colours each day by shift for the coming months.",
+    "said": [
+      "I work a rotating shift pattern; show me which days are early, late or off"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "the pattern repeats from the start date",
+      "each shift has its own colour",
+      "months ahead are shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-30T13:00:00Z"
+  },
+  {
+    "id": "dist-067",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Hours worked sheet",
+    "request": "Note when I start and stop work each day and the hours for the week.",
+    "spec": "A single-page sheet of hours worked. Each day has a start, an end and a break in minutes; the page shows the hours for each day and the week's total, and marks days over ten hours.",
+    "said": [
+      "Note when I start and stop work each day and the hours for the week"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "the day's hours are end minus start minus break",
+      "the week's total is shown",
+      "long days are marked"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-31T00:00:00Z"
+  },
+  {
+    "id": "dist-068",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Savings goal",
+    "request": "We are saving for a new sofa; show how far we are.",
+    "spec": "A single-page savings goal. The user sets a goal amount and adds deposits with dates. A filled bar shows the share saved, and the page shows what is left and the average saved per month.",
+    "said": [
+      "We are saving for a new sofa; show how far we are"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "deposits add to the saved amount",
+      "the bar shows the share of the goal",
+      "what is left is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-31T11:00:00Z"
+  },
+  {
+    "id": "dist-069",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Subscription list",
+    "request": "Which subscriptions am I paying for and what do they cost a year?",
+    "spec": "A single-page list of subscriptions. Each has a name, a price and how often it is paid (monthly or yearly). The page shows the total per month and per year and sorts by cost.",
+    "said": [
+      "Which subscriptions am I paying for and what do they cost a year"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "a monthly price counts twelve times in the yearly total",
+      "the list sorts by cost",
+      "the monthly total is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-08-31T22:00:00Z"
+  },
+  {
+    "id": "dist-070",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Price per kilo comparer",
+    "request": "Which pack is cheaper per kilo, the big one or the small one?",
+    "spec": "A single-page price comparer. The user enters two or more products with a price and an amount in grams, kilograms, millilitres or litres. The page shows the price per kilo or litre and marks the cheapest.",
+    "said": [
+      "Which pack is cheaper per kilo, the big one or the small one"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "the price per kilo is shown",
+      "the cheapest is marked",
+      "grams and kilograms compare correctly"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-01T09:00:00Z"
+  },
+  {
+    "id": "dist-071",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Grade average calculator",
+    "request": "Work out my average grade with weights for each course.",
+    "spec": "A single-page grade average calculator. Courses have a name, a grade and a weight in credits. The page shows the weighted average to two decimals and which grade would be needed in a new course to reach a target.",
+    "said": [
+      "Work out my average grade with weights for each course"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "the weighted average is shown",
+      "a course with double weight counts twice",
+      "the needed grade is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-01T13:00:00Z"
+  },
+  {
+    "id": "dist-072",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Exam timetable",
+    "request": "All my exams in one list with rooms and what to bring.",
+    "spec": "A single-page exam timetable. Each exam has a subject, a date, a start time, a room and notes. Exams are listed in date order with past ones greyed out, and the next exam is highlighted.",
+    "said": [
+      "All my exams in one list with rooms and what to bring"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "exams are in date order",
+      "past exams are greyed",
+      "the next exam is highlighted"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-02T00:00:00Z"
+  },
+  {
+    "id": "dist-073",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Class timetable",
+    "request": "My child's school timetable on the fridge tablet, today's day highlighted.",
+    "spec": "A single-page weekly school timetable. The user enters lessons per weekday and period. Today's column is highlighted and the current lesson is marked during school hours.",
+    "said": [
+      "My child's school timetable on the fridge tablet, today's day highlighted"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "lessons appear in their day and period",
+      "today's column is highlighted",
+      "the current lesson is marked"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-02T11:00:00Z"
+  },
+  {
+    "id": "dist-074",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Homework planner",
+    "request": "Write down homework with the subject and when it is due, and tick it off.",
+    "spec": "A single-page homework planner. Each task has a subject, a description and a hand-in day. Tasks are grouped by hand-in day; finished ones are ticked and greyed. Subjects have colours.",
+    "said": [
+      "Write down homework with the subject and when it is due, and tick it off"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "tasks are grouped by hand-in day",
+      "a ticked task is greyed",
+      "each subject has its colour"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-02T22:00:00Z"
+  },
+  {
+    "id": "dist-075",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Story dice",
+    "request": "Roll picture dice to make up bedtime stories with my kids.",
+    "spec": "A single-page set of story dice. Nine dice show simple pictures drawn in the page (a key, a tree, a moon and so on). Rolling shows nine random pictures to start a story; a single die can be rerolled.",
+    "said": [
+      "Roll picture dice to make up bedtime stories with my kids"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "rolling shows nine pictures",
+      "a single die can be rolled again",
+      "pictures are drawn in the page"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-03T09:00:00Z"
+  },
+  {
+    "id": "dist-076",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Joke of the day",
+    "request": "A clean joke every day for the kids at breakfast.",
+    "spec": "A single-page joke of the day from a built-in list of child-friendly jokes. The same joke is shown all day; the punch line is hidden until tapped. Previous days' jokes can be browsed.",
+    "said": [
+      "A clean joke every day for the kids at breakfast"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "the same joke shows all day",
+      "the punch line appears on tap",
+      "earlier jokes can be browsed"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-03T20:00:00Z"
+  },
+  {
+    "id": "dist-077",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Aquarium water test log",
+    "request": "Note my fish tank's test results so I can see if nitrate is rising.",
+    "spec": "A single-page log of aquarium water tests. Each test has a date and values for pH, ammonia, nitrite and nitrate. The page shows a line chart for each value and marks values outside safe ranges.",
+    "said": [
+      "Note my fish tank's test results so I can see if nitrate is rising"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "a test is stored with its date",
+      "a line chart per value is shown",
+      "unsafe values are marked"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-04T07:00:00Z"
+  },
+  {
+    "id": "dist-078",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Paint quantity calculator",
+    "request": "How many litres of paint do I need for this room?",
+    "spec": "A single-page paint calculator. The user enters wall widths and the room height, subtracts doors and windows, and gives the number of coats and the coverage per litre. The page shows the area and the litres needed, rounded up.",
+    "said": [
+      "How many litres of paint do I need for this room"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "the area subtracts doors and windows",
+      "litres are rounded up",
+      "coats multiply the paint needed"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-04T11:00:00Z"
+  },
+  {
+    "id": "dist-079",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Tile calculator",
+    "request": "How many tiles for the bathroom floor, with some spare?",
+    "spec": "A single-page tile calculator. The user enters the floor size and the tile size; the page shows the number of tiles needed with a chosen spare percentage, and the number of boxes for a given box size.",
+    "said": [
+      "How many tiles for the bathroom floor, with some spare"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "the tile count covers the floor",
+      "the spare percentage is added",
+      "the box count is rounded up"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-04T22:00:00Z"
+  },
+  {
+    "id": "dist-080",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Coffee brew ratio",
+    "request": "How much coffee for how much water for my pour-over?",
+    "spec": "A single-page coffee ratio calculator. The user enters grams of coffee or grams of water and a ratio such as 1 to 16; the other amount is calculated. Common ratios are offered as buttons.",
+    "said": [
+      "How much coffee for how much water for my pour-over"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "20 grams at 1 to 16 gives 320 grams of water",
+      "ratio buttons set the ratio",
+      "either amount can be entered"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-05T09:00:00Z"
+  },
+  {
+    "id": "dist-081",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Weight chart",
+    "request": "Note my weight every week and see a line going down, hopefully.",
+    "spec": "A single-page weight record. Each entry has a date and a weight in kilograms. The page draws a line chart with a seven-entry moving average and shows the change since the first entry.",
+    "said": [
+      "Note my weight every week and see a line going down, hopefully"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "each entry appears on the chart",
+      "the moving average is drawn",
+      "the change since the first entry is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-05T20:00:00Z"
+  },
+  {
+    "id": "dist-082",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Idea inbox",
+    "request": "Somewhere quick to throw ideas before I forget them, sorted later.",
+    "spec": "A single-page idea inbox. A single text field adds an idea with the time it was added. Ideas can later be tagged and starred; the list can be filtered by tag.",
+    "said": [
+      "Somewhere quick to throw ideas before I forget them, sorted later"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "an idea is added with its time",
+      "a tag can be added",
+      "filtering by tag works"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-06T07:00:00Z"
+  },
+  {
+    "id": "dist-083",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Gift ideas per person",
+    "request": "When someone mentions something they'd like, I note it for their birthday.",
+    "spec": "A single-page list of gift ideas grouped by person. Each idea has a short text, a rough price and a bought mark. Bought ideas move to the bottom of the person's list.",
+    "said": [
+      "When someone mentions something they'd like, I note it for their birthday"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "ideas are grouped by person",
+      "bought ideas move down",
+      "a price can be noted"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-06T18:00:00Z"
+  },
+  {
+    "id": "dist-084",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Wish list",
+    "request": "A wish list my family can look at when they don't know what to give me.",
+    "spec": "A single-page wish list. Each wish has a name, a rough price and a priority from one to three. The list can be printed or shown full screen, sorted by priority.",
+    "said": [
+      "A wish list my family can look at when they don't know what to give me"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "wishes are sorted by priority",
+      "a price is shown",
+      "the list prints"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-07T05:00:00Z"
+  },
+  {
+    "id": "dist-085",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Home inventory",
+    "request": "List our valuables room by room for the insurance.",
+    "spec": "A single-page home inventory. Each item has a name, a room, a purchase year, a value and an optional photo taken on the device. The page totals the value per room and overall and prints a summary.",
+    "said": [
+      "List our valuables room by room for the insurance"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "items are grouped by room",
+      "the total value is shown",
+      "the summary prints"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-07T09:00:00Z"
+  },
+  {
+    "id": "dist-086",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Key holder list",
+    "request": "Who has a key to the club house? I lose track.",
+    "spec": "A single-page list of keys and who holds them. Each key has a label and its holder with the date it was handed over. Handing a key on records the change in a history.",
+    "said": [
+      "Who has a key to the club house"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "each key shows its holder",
+      "handing over records a history line",
+      "keys can be searched by holder"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-07T20:00:00Z"
+  },
+  {
+    "id": "dist-087",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Club room booking",
+    "request": "Book our club room so two groups don't turn up at the same time.",
+    "spec": "A single-page booking sheet for one room. Bookings have a date, a start and end time and a group name. Overlapping bookings are refused with a message. A week view shows the bookings.",
+    "said": [
+      "Book our club room so two groups don't turn up at the same time"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "a booking appears in the week view",
+      "an overlapping booking is refused",
+      "bookings can be cancelled"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-08T07:00:00Z"
+  },
+  {
+    "id": "dist-088",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Babysitting rota",
+    "request": "We swap babysitting with three other families; which family has given more evenings?",
+    "spec": "A single-page babysitting swap record. Each evening has a date, the family who sat and the family whose children were looked after. The page shows each family's balance of evenings given and received.",
+    "said": [
+      "We swap babysitting with three other families; which family has given more evenings"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "an evening adds to the sitter's given count",
+      "each family's balance is shown",
+      "history is listed by date"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-08T18:00:00Z"
+  },
+  {
+    "id": "dist-089",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Choir attendance register",
+    "request": "Take attendance at choir practice and see who misses often.",
+    "spec": "A single-page attendance register. The leader enters members once; each practice is a column of present marks. The page shows each member's attendance percentage and highlights those under half.",
+    "said": [
+      "Take attendance at choir practice and see who misses often"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "marks are kept per practice",
+      "the percentage is shown per member",
+      "low attendance is highlighted"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-09T05:00:00Z"
+  },
+  {
+    "id": "dist-090",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Next bus from a timetable",
+    "request": "Our village bus runs from a fixed timetable; show me the next one.",
+    "spec": "A single-page display of the next departures from a fixed timetable that the user types in. It shows the next three departures and how many minutes until each, with weekday and weekend timetables.",
+    "said": [
+      "Our village bus runs from a fixed timetable; show me the next one"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "the next three departures are shown",
+      "weekend days use the weekend timetable",
+      "minutes until departure are shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-09T16:00:00Z"
+  },
+  {
+    "id": "dist-091",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "World clock",
+    "request": "Show the time in a few cities where my family lives.",
+    "spec": "A single-page world clock. The user adds places from a built-in list of time zones with a label; each shows the local time, the day and whether it is night there.",
+    "said": [
+      "Show the time in a few cities where my family lives"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "each place shows its local time",
+      "a place where it is night is marked",
+      "places can be removed"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-10T03:00:00Z"
+  },
+  {
+    "id": "dist-092",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Number base converter",
+    "request": "Convert numbers between decimal, binary and hex for my programming class.",
+    "spec": "A single-page number base converter with boxes for decimal, binary, octal and hexadecimal. Typing in any box updates the others; invalid digits are marked.",
+    "said": [
+      "Convert numbers between decimal, binary and hex for my programming class"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "255 shows FF in hex",
+      "binary updates as decimal is typed",
+      "invalid digits are marked"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-10T07:00:00Z"
+  },
+  {
+    "id": "dist-093",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Currency converter with my own rates",
+    "request": "Convert between two currencies with a rate I type in myself, no internet.",
+    "spec": "A single-page currency converter that works offline. The user enters currency names and the rate between them; amounts convert both ways as the user types. Saved rates show the date they were entered.",
+    "said": [
+      "Convert between two currencies with a rate I type in myself, no internet"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "an amount converts at the entered rate",
+      "both directions work",
+      "the rate's date is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-10T18:00:00Z"
+  },
+  {
+    "id": "dist-094",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Shoe size converter",
+    "request": "Convert shoe sizes between European, UK and US sizes.",
+    "spec": "A single-page shoe size converter for adults and children. The user picks a system and a size; the page shows the matching sizes in the other systems and the foot length, from a built-in table.",
+    "said": [
+      "Convert shoe sizes between European, UK and US sizes"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "a European size shows its UK and US sizes",
+      "children's sizes are available",
+      "foot length is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-11T05:00:00Z"
+  },
+  {
+    "id": "dist-095",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Fabric amount calculator",
+    "request": "How much fabric do I need for curtains for this window?",
+    "spec": "A single-page fabric calculator for curtains. The user enters the window width and drop, the fullness and the fabric width; the page shows the number of widths, the length to buy and a margin for hems.",
+    "said": [
+      "How much fabric do I need for curtains for this window"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "the number of fabric widths is shown",
+      "hem margin is added",
+      "the length to buy is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-11T16:00:00Z"
+  },
+  {
+    "id": "dist-096",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Photo slideshow",
+    "request": "Show a folder of holiday photos as a slideshow on the TV laptop.",
+    "spec": "A single-page slideshow of local photos chosen from the computer; nothing is uploaded. Photos fade from one to the next at a chosen pace, with full screen and keyboard arrows.",
+    "said": [
+      "Show a folder of holiday photos as a slideshow on the TV laptop"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "chosen photos are shown one by one",
+      "arrow keys move between photos",
+      "full screen works"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-12T03:00:00Z"
+  },
+  {
+    "id": "dist-097",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Image resizer",
+    "request": "Make my photos smaller before sending them, without uploading anywhere.",
+    "spec": "A single-page image resizer. The user opens images from the computer; the page resizes them to a chosen longest side and quality and offers them for download. Nothing leaves the computer.",
+    "said": [
+      "Make my photos smaller before sending them, without uploading anywhere"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "an image is resized to the chosen longest side",
+      "quality can be chosen",
+      "the result can be downloaded"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-12T14:00:00Z"
+  },
+  {
+    "id": "dist-098",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Braille alphabet",
+    "request": "Show text as braille dots so my son can learn it.",
+    "spec": "A single-page braille display. Typed letters and digits are shown as six-dot braille cells drawn in the page, with the letter under each cell. It works offline and keeps its data in the browser.",
+    "said": [
+      "Show text as braille dots so my son can learn it"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "each letter shows its braille cell",
+      "digits use the number sign",
+      "the letter is shown under each cell"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-13T01:00:00Z"
+  },
+  {
+    "id": "dist-099",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Phonetic spelling",
+    "request": "Spell my name for phone calls with the alpha, bravo, charlie words.",
+    "spec": "A single-page phonetic spelling tool. Typed text is shown letter by letter with the matching word from the phonetic alphabet, large enough to read out. Digits are spelled as words.",
+    "said": [
+      "Spell my name for phone calls with the alpha, bravo, charlie words"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "each letter shows its phonetic word",
+      "digits are spelled",
+      "spaces are shown as gaps"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-13T05:00:00Z"
+  },
+  {
+    "id": "dist-100",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Anagram finder",
+    "request": "Find words that can be made from a set of letters for crosswords.",
+    "spec": "A single-page anagram finder. The user types letters; the page lists words from a built-in word list that use only those letters, grouped by length, longest first.",
+    "said": [
+      "Find words that can be made from a set of letters for crosswords"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "only words made from the letters are listed",
+      "longer words are listed first",
+      "results are grouped by length"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-13T16:00:00Z"
+  },
+  {
+    "id": "dist-101",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Palindrome checker",
+    "request": "Check whether a word or sentence reads the same backwards.",
+    "spec": "A single-page palindrome checker. Typed text is checked ignoring spaces, punctuation and case; the page says yes or no and shows the cleaned text forwards and backwards.",
+    "said": [
+      "Check whether a word or sentence reads the same backwards"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "a palindrome sentence is recognised",
+      "spaces and case are ignored",
+      "the cleaned text is shown reversed"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-14T03:00:00Z"
+  },
+  {
+    "id": "dist-102",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Rhyme helper",
+    "request": "I write birthday poems and need words that rhyme.",
+    "spec": "A single-page rhyme helper. The user types a word; the page lists rhyming words from a built-in list, grouped by number of syllables. It works offline and keeps its data in the browser.",
+    "said": [
+      "I write birthday poems and need words that rhyme"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "rhymes are listed for a known word",
+      "results are grouped by syllables",
+      "an unknown word shows a message"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-14T14:00:00Z"
+  },
+  {
+    "id": "dist-103",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Pet name generator",
+    "request": "Help us pick a name for our new kitten.",
+    "spec": "A single-page pet name generator. The user picks an animal and a style (cute, classic, funny); the page suggests five names from built-in lists and lets the user keep favourites.",
+    "said": [
+      "Help us pick a name for our new kitten"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "five names are suggested",
+      "the style changes the names",
+      "favourites are kept"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-15T01:00:00Z"
+  },
+  {
+    "id": "dist-104",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Lunch decider wheel",
+    "request": "We can never decide where to get lunch; spin a wheel.",
+    "spec": "A single-page spinning wheel. The user enters options; the wheel is drawn with equal slices and spins to a random stop when tapped, then announces the choice. Options can be weighted.",
+    "said": [
+      "We can never decide where to get lunch; spin a wheel"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "each option gets a slice",
+      "a spin stops on one option",
+      "weighted options get bigger slices"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-15T12:00:00Z"
+  },
+  {
+    "id": "dist-105",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Restaurant shortlist",
+    "request": "Places we liked or want to try, with a note on each.",
+    "spec": "A single-page shortlist of restaurants. Each has a name, a kind of food, a price level and a rating from the user's visits. The list can be filtered by kind of food and sorted by rating.",
+    "said": [
+      "Places we liked or want to try, with a note on each"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "filtering by kind of food works",
+      "sorting by rating works",
+      "a visit's rating is stored"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-15T23:00:00Z"
+  },
+  {
+    "id": "dist-106",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Wine tasting notes",
+    "request": "Notes on wines I tasted so I remember the ones I liked.",
+    "spec": "A single-page set of tasting notes. Each note has the wine's name, the year, a colour, scores for smell and taste, and a comment. Notes can be searched and sorted by score.",
+    "said": [
+      "Notes on wines I tasted so I remember the ones I liked"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "a note is stored with its scores",
+      "notes sort by score",
+      "search finds a wine by name"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-16T03:00:00Z"
+  },
+  {
+    "id": "dist-107",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Fishing catch record",
+    "request": "Keep a record of what I caught, where and with which bait.",
+    "spec": "A single-page fishing record. Each catch has a date, a place, a kind of fish, a length and the bait used. The page shows the best bait per kind of fish and the biggest catch.",
+    "said": [
+      "Keep a record of what I caught, where and with which bait"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "a catch is stored",
+      "the biggest catch is shown",
+      "the best bait per kind is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-16T14:00:00Z"
+  },
+  {
+    "id": "dist-108",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Two-player chessboard",
+    "request": "A chessboard on the tablet for two people, moving pieces by tapping.",
+    "spec": "A single-page chessboard for two players on one device. Pieces move by tapping the piece and the target square; only legal moves are allowed, and check and checkmate are announced.",
+    "said": [
+      "A chessboard on the tablet for two people, moving pieces by tapping"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "only legal moves are allowed",
+      "check is announced",
+      "the board can be flipped"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-17T01:00:00Z"
+  },
+  {
+    "id": "dist-109",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Sudoku solver",
+    "request": "Solve a sudoku from the newspaper when I'm stuck.",
+    "spec": "A single-page sudoku solver. The user types the given digits into a nine by nine grid; the page checks for clashes and fills in the solution, or says there is none. A hint button fills one cell.",
+    "said": [
+      "Solve a sudoku from the newspaper when I'm stuck"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "clashing digits are marked",
+      "solve fills the grid",
+      "hint fills one cell"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-17T12:00:00Z"
+  },
+  {
+    "id": "dist-110",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Word search maker",
+    "request": "Make word search puzzles for my class from a word list.",
+    "spec": "A single-page word search maker. The user enters words and a grid size; the page places words across, down and diagonally, fills the rest with random letters and lays out the puzzle and the word list for printing.",
+    "said": [
+      "Make word search puzzles for my class from a word list"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "every word is placed in the grid",
+      "empty cells get random letters",
+      "the puzzle prints with the word list"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-17T23:00:00Z"
+  },
+  {
+    "id": "dist-111",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Maze generator",
+    "request": "Print mazes for my kids, easy or hard.",
+    "spec": "A single-page maze generator. The user picks a size; the page draws a random maze with one path from start to end, and can show the solution. Mazes print on one page.",
+    "said": [
+      "Print mazes for my kids, easy or hard"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "the maze has a path from start to end",
+      "the solution can be shown",
+      "the size changes the maze"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-18T10:00:00Z"
+  },
+  {
+    "id": "dist-112",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Spirograph",
+    "request": "A spirograph toy on the screen.",
+    "spec": "A single-page spirograph. The user picks ring and wheel sizes and a pen position; the page draws the curve with a short animation in a chosen colour, and layers several curves.",
+    "said": [
+      "A spirograph toy on the screen"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "the curve is drawn for the chosen sizes",
+      "colours can be changed",
+      "several curves can be layered"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-18T21:00:00Z"
+  },
+  {
+    "id": "dist-113",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "On-screen ruler",
+    "request": "A ruler on my phone screen to measure small things.",
+    "spec": "A single-page ruler drawn at real size after a one-time calibration with a bank card's width. Millimetre and inch scales are shown along the screen's edge.",
+    "said": [
+      "A ruler on my phone screen to measure small things"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "after calibration the marks are a millimetre apart",
+      "inches can be shown",
+      "the calibration is kept"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-19T01:00:00Z"
+  },
+  {
+    "id": "dist-114",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Spirit level",
+    "request": "Use the phone as a spirit level to hang pictures straight.",
+    "spec": "A single-page spirit level that reads the device's tilt sensor. A bubble moves with the tilt and the angle is shown; the screen turns green when level within half a degree.",
+    "said": [
+      "Use the phone as a spirit level to hang pictures straight"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "the angle is shown",
+      "the screen turns green when level",
+      "the bubble moves with tilt"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-19T12:00:00Z"
+  },
+  {
+    "id": "dist-115",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Noise meter",
+    "request": "How loud is it in the classroom? Show a meter that goes red when it's too loud.",
+    "spec": "A single-page noise meter using the microphone after asking permission. A bar shows the loudness; above a chosen level it turns red. Nothing is recorded or stored.",
+    "said": [
+      "How loud is it in the classroom"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "the bar moves with sound",
+      "above the level it turns red",
+      "nothing is recorded"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-19T23:00:00Z"
+  },
+  {
+    "id": "dist-116",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Fraction calculator",
+    "request": "Add and multiply fractions and show the steps.",
+    "spec": "A single-page fraction calculator. The user enters two fractions or mixed numbers and an operation; the page shows the result in lowest terms and as a mixed number, with the steps.",
+    "said": [
+      "Add and multiply fractions and show the steps"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "one half plus one third shows five sixths",
+      "results are in lowest terms",
+      "steps are shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-20T10:00:00Z"
+  },
+  {
+    "id": "dist-117",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Percentage calculator",
+    "request": "What is 15 percent of 80, and what percent is 12 of 60?",
+    "spec": "A single-page percentage calculator with three forms: X percent of Y, X is what percent of Y, and percent change from X to Y. Each answers as the user types.",
+    "said": [
+      "What is 15 percent of 80, and what percent is 12 of 60"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "15 percent of 80 shows 12",
+      "12 of 60 shows 20 percent",
+      "change from 50 to 60 shows 20 percent"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-20T21:00:00Z"
+  },
+  {
+    "id": "dist-118",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Sale discount calculator",
+    "request": "In the sales, what is the price after 30 percent off, and then another 10?",
+    "spec": "A single-page discount calculator. The user enters a price and one or more discounts applied in turn; the page shows the final price and the total saving.",
+    "said": [
+      "In the sales, what is the price after 30 percent off, and then another 10"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "100 with 30 then 10 percent off shows 63",
+      "the saving is shown",
+      "discounts apply one after the other"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-21T08:00:00Z"
+  },
+  {
+    "id": "dist-119",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Sales tax calculator",
+    "request": "Add or remove sales tax from a price.",
+    "spec": "A single-page sales tax calculator. The user enters a price and a tax rate and chooses whether the price includes tax; the page shows the net, the tax and the gross amount.",
+    "said": [
+      "Add or remove sales tax from a price"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "adding 20 percent to 100 shows 120",
+      "removing it from 120 shows 100",
+      "the tax amount is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-21T19:00:00Z"
+  },
+  {
+    "id": "dist-120",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Compound interest calculator",
+    "request": "How much will my savings grow in ten years with interest?",
+    "spec": "A single-page compound interest calculator. The user enters a starting amount, a monthly deposit, a yearly rate and a number of years; the page shows the final amount and a yearly table.",
+    "said": [
+      "How much will my savings grow in ten years with interest"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "the final amount is shown",
+      "a yearly table is shown",
+      "monthly deposits are added"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-21T23:00:00Z"
+  },
+  {
+    "id": "dist-121",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Appliance running cost",
+    "request": "How much does it cost to run the old freezer for a year?",
+    "spec": "A single-page calculator of an appliance's running cost. The user enters its power in watts, hours of use per day and the price per kilowatt hour; the page shows the cost per day, month and year.",
+    "said": [
+      "How much does it cost to run the old freezer for a year"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "the yearly cost is shown",
+      "doubling the hours doubles the cost",
+      "the price can be changed"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-22T10:00:00Z"
+  },
+  {
+    "id": "dist-122",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Emergency numbers card",
+    "request": "The important phone numbers for the babysitter in one place.",
+    "spec": "A single-page card of important numbers: doctors, neighbours, parents' phones and notes such as allergies. The page is laid out for printing or showing full screen, and numbers can be tapped to call on a phone.",
+    "said": [
+      "The important phone numbers for the babysitter in one place"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "each entry shows a name and number",
+      "the card prints",
+      "notes are shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-22T21:00:00Z"
+  },
+  {
+    "id": "dist-123",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Bin day helper",
+    "request": "Which bin goes out this week: paper, plastic or general?",
+    "spec": "A single-page bin day helper. The user enters each bin's collection pattern (weekly or every second week) and a start date; the page shows which bins go out next and on which day.",
+    "said": [
+      "Which bin goes out this week: paper, plastic or general"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "the next collection is shown",
+      "fortnightly bins alternate",
+      "the day is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-23T08:00:00Z"
+  },
+  {
+    "id": "dist-124",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Laundry symbols guide",
+    "request": "What do the symbols on clothes labels mean?",
+    "spec": "A single-page guide to care label symbols for washing, drying, ironing and bleaching, drawn in the page. Tapping a symbol shows its meaning; a search box finds symbols by word.",
+    "said": [
+      "What do the symbols on clothes labels mean"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "each symbol shows its meaning",
+      "search finds a symbol",
+      "groups are shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-23T19:00:00Z"
+  },
+  {
+    "id": "dist-125",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Stain removal guide",
+    "request": "How do I get red wine out of a carpet?",
+    "spec": "A single-page guide to removing stains. The user picks a stain and a material; the page shows the steps in order and what to avoid, from a built-in table.",
+    "said": [
+      "How do I get red wine out of a carpet"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "choosing a stain shows the steps",
+      "the material changes the advice",
+      "what to avoid is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-24T06:00:00Z"
+  },
+  {
+    "id": "dist-126",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Warranty list",
+    "request": "Keep the warranty end dates of our appliances so I know if a repair is free.",
+    "spec": "A single-page warranty list. Each item has a name, a purchase date, a warranty length in months and where the receipt is kept. The page shows each end date and marks items still covered.",
+    "said": [
+      "Keep the warranty end dates of our appliances so I know if a repair is free"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "the end date is purchase plus months",
+      "covered items are marked",
+      "items are listed by end date"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-24T17:00:00Z"
+  },
+  {
+    "id": "dist-127",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Band set list",
+    "request": "Plan the songs for our band's gig and how long the set runs.",
+    "spec": "A single-page set list builder. Songs have a title, a key and a length; the user orders them by dragging and the page shows the total running time. The list prints in large type for the stage.",
+    "said": [
+      "Plan the songs for our band's gig and how long the set runs"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "the total running time is shown",
+      "songs can be reordered",
+      "the list prints in large type"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-24T21:00:00Z"
+  },
+  {
+    "id": "dist-128",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Karaoke queue",
+    "request": "Who sings next at our party?",
+    "spec": "A single-page karaoke queue. Guests add their name and a song; the queue shows who is singing now and who is next, and a done button moves the queue on.",
+    "said": [
+      "Who sings next at our party"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "a new entry joins the end of the queue",
+      "done moves to the next singer",
+      "the next singer is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-25T08:00:00Z"
+  },
+  {
+    "id": "dist-129",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Classroom reward points",
+    "request": "Give points to groups in my class for good work.",
+    "spec": "A single-page points board for class groups. Each group has a name and a colour; tapping a group adds a point with a sound and a small animation. Points can be removed and reset weekly.",
+    "said": [
+      "Give points to groups in my class for good work"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "tapping a group adds a point",
+      "a point can be removed",
+      "reset sets all to zero"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-25T19:00:00Z"
+  },
+  {
+    "id": "dist-130",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Periodic table",
+    "request": "An interactive periodic table for chemistry homework.",
+    "spec": "A single-page periodic table drawn from a built-in data set. Tapping an element shows its number, symbol, mass and group; elements can be coloured by kind.",
+    "said": [
+      "An interactive periodic table for chemistry homework"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "tapping an element shows its details",
+      "colouring by kind works",
+      "all elements are shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-26T06:00:00Z"
+  },
+  {
+    "id": "dist-131",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Clock reading practice",
+    "request": "My daughter is learning to read the clock.",
+    "spec": "A single-page clock face for learning the time. The page shows an analogue clock at a random time and asks the child to choose the right time from four options; the hands can also be dragged.",
+    "said": [
+      "My daughter is learning to read the clock"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "the clock shows a random time",
+      "choosing the right option is praised",
+      "hands can be dragged"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-26T17:00:00Z"
+  },
+  {
+    "id": "dist-132",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Colouring pages",
+    "request": "Simple pictures my toddler can colour on the tablet.",
+    "spec": "A single-page colouring book with six outline pictures drawn in the page. Tapping an area fills it with the chosen colour; the picture can be cleared or saved.",
+    "said": [
+      "Simple pictures my toddler can colour on the tablet"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "tapping an area fills it",
+      "the colour can be chosen",
+      "the picture can be cleared"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-27T04:00:00Z"
+  },
+  {
+    "id": "dist-133",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Letter tracing",
+    "request": "Help my son practise writing letters by tracing them.",
+    "spec": "A single-page letter tracing practice. A large dotted letter is shown; the child traces it with a finger and the page shows how closely the line followed it. Next and previous move through the alphabet.",
+    "said": [
+      "Help my son practise writing letters by tracing them"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "a dotted letter is shown",
+      "tracing leaves a line",
+      "next moves to the next letter"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-27T15:00:00Z"
+  },
+  {
+    "id": "dist-134",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Font preview",
+    "request": "See my text in all the fonts on my computer at once.",
+    "spec": "A single-page font preview. The user types sample text and a list of font names; each font shows the text at a chosen size. Fonts can be starred and compared side by side.",
+    "said": [
+      "See my text in all the fonts on my computer at once"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "each font shows the sample",
+      "the size can be changed",
+      "starred fonts are compared"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-27T19:00:00Z"
+  },
+  {
+    "id": "dist-135",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Printable month calendar",
+    "request": "Print a blank month calendar for the fridge.",
+    "spec": "A single-page printable calendar. The user picks a month and year and whether weeks start on Monday; the page lays out a large grid with space to write in each day.",
+    "said": [
+      "Print a blank month calendar for the fridge"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "the chosen month is laid out",
+      "weeks start on the chosen day",
+      "the page prints"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-28T06:00:00Z"
+  },
+  {
+    "id": "dist-136",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Jar label maker",
+    "request": "Labels for my jam jars with the fruit and the date.",
+    "spec": "A single-page jar label maker. The user enters a title, a date and a short line; round or square labels are laid out for printing, many to a page. It works offline and keeps its data in the browser.",
+    "said": [
+      "Labels for my jam jars with the fruit and the date"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "labels show the title and date",
+      "round and square shapes are available",
+      "many labels fit on a page"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-28T17:00:00Z"
+  },
+  {
+    "id": "dist-137",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Dinner party menu card",
+    "request": "A nice printed menu for each guest at our dinner party.",
+    "spec": "A single-page menu card maker. The user enters the courses and an occasion line; the page lays out a folded card with a decorative border for printing, one per guest with their name.",
+    "said": [
+      "A nice printed menu for each guest at our dinner party"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "the courses are shown",
+      "each guest gets a card with their name",
+      "the card prints"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-29T04:00:00Z"
+  },
+  {
+    "id": "dist-138",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Event flyer maker",
+    "request": "A simple flyer for our street party.",
+    "spec": "A single-page flyer maker. The user enters a title, a date, a place and a few lines, and picks one of four layouts and a colour; the flyer is laid out on an A4 page for printing.",
+    "said": [
+      "A simple flyer for our street party"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "the flyer shows title, date and place",
+      "layouts can be switched",
+      "it prints on A4"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-29T15:00:00Z"
+  },
+  {
+    "id": "dist-139",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Rock paper scissors",
+    "request": "Play rock paper scissors against the computer.",
+    "spec": "A single-page rock paper scissors game. The player taps a choice; the computer picks at random; the page shows both choices and the winner, and keeps the session's wins and losses.",
+    "said": [
+      "Play rock paper scissors against the computer"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "the computer picks at random",
+      "the winner is shown",
+      "session wins are kept"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-30T02:00:00Z"
+  },
+  {
+    "id": "dist-140",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Caesar cipher",
+    "request": "Secret messages for my kids' spy game.",
+    "spec": "A single-page Caesar cipher. The user types text and a shift; the page shows the coded text, and decoding with the same shift returns the original. It works offline and keeps its data in the browser.",
+    "said": [
+      "Secret messages for my kids' spy game"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "a shift of 3 turns A into D",
+      "decoding returns the text",
+      "non-letters are kept"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-30T13:00:00Z"
+  },
+  {
+    "id": "dist-141",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Teleprompter",
+    "request": "Scroll my speech text slowly while I read it to the camera.",
+    "spec": "A single-page teleprompter. Pasted text scrolls up at an adjustable speed in large type; space pauses and resumes; the text can be mirrored for a glass prompter.",
+    "said": [
+      "Scroll my speech text slowly while I read it to the camera"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "the text scrolls",
+      "space pauses it",
+      "mirroring flips it"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-09-30T17:00:00Z"
+  },
+  {
+    "id": "dist-142",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Gradient maker",
+    "request": "Make a colour gradient for a website background and copy the style.",
+    "spec": "A single-page gradient maker. The user adds colour stops and an angle; the page previews the gradient and shows the style rule to copy. It works offline and keeps its data in the browser.",
+    "said": [
+      "Make a colour gradient for a website background and copy the style"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "stops can be added",
+      "the angle changes the gradient",
+      "the style rule is shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-01T04:00:00Z"
+  },
+  {
+    "id": "dist-143",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Pattern tester",
+    "request": "Test my search patterns against some sample text.",
+    "spec": "A single-page tester for text patterns. The user types a pattern and sample text; matches are highlighted and groups listed; an invalid pattern shows the error.",
+    "said": [
+      "Test my search patterns against some sample text"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "matches are highlighted",
+      "groups are listed",
+      "an invalid pattern shows an error"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-01T15:00:00Z"
+  },
+  {
+    "id": "dist-144",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Timestamp converter",
+    "request": "Turn those long number timestamps from logs into dates.",
+    "spec": "A single-page converter between numeric timestamps and dates. A timestamp in seconds or milliseconds shows the date in local time and in universal time, and a date converts back.",
+    "said": [
+      "Turn those long number timestamps from logs into dates"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "a timestamp shows its date",
+      "milliseconds are detected",
+      "a date converts back"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-02T02:00:00Z"
+  },
+  {
+    "id": "dist-145",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Unique ID generator",
+    "request": "Make random unique identifiers for test data.",
+    "spec": "A single-page generator of random identifiers in the standard format. The user picks how many; the list can be copied at once, in upper or lower case.",
+    "said": [
+      "Make random unique identifiers for test data"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "the chosen number of identifiers is made",
+      "they can be copied",
+      "case can be changed"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-02T13:00:00Z"
+  },
+  {
+    "id": "dist-146",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Base64 tool",
+    "request": "Encode and decode text as Base64.",
+    "spec": "A single-page Base64 encoder and decoder for text and small local files. Typed text encodes as the user types; pasted Base64 decodes, with a message for invalid input.",
+    "said": [
+      "Encode and decode text as Base64"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "text encodes to Base64",
+      "Base64 decodes to text",
+      "invalid input shows a message"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-03T00:00:00Z"
+  },
+  {
+    "id": "dist-147",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Choir seating",
+    "request": "Arrange the choir by voice in rows for the concert.",
+    "spec": "A single-page seating plan for a choir. Singers have a name and a voice part; the page places them in rows grouped by part, and singers can be swapped by tapping two names.",
+    "said": [
+      "Arrange the choir by voice in rows for the concert"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "singers are grouped by voice part",
+      "two singers can be swapped",
+      "rows can be added"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-03T11:00:00Z"
+  },
+  {
+    "id": "dist-148",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Plot of land area",
+    "request": "Work out the area of an odd-shaped garden plot from its corners.",
+    "spec": "A single-page area calculator for a polygon. The user enters corner points as distances on a grid or draws them; the page shows the area and perimeter and draws the shape.",
+    "said": [
+      "Work out the area of an odd-shaped garden plot from its corners"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "the area of a square is correct",
+      "the perimeter is shown",
+      "the shape is drawn"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-03T15:00:00Z"
+  },
+  {
+    "id": "dist-149",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Bike gear table",
+    "request": "Which gear ratio do I get with my chainrings and sprockets?",
+    "spec": "A single-page gear table for a bicycle. The user enters chainring and sprocket tooth counts and the wheel size; the page shows each gear's ratio and the distance per pedal turn in a table.",
+    "said": [
+      "Which gear ratio do I get with my chainrings and sprockets"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "each combination shows its ratio",
+      "the distance per turn is shown",
+      "wheel size changes the table"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-04T02:00:00Z"
+  },
+  {
+    "id": "dist-150",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Tyre pressure reference",
+    "request": "What pressure should my tyres have for my weight?",
+    "spec": "A single-page tyre pressure helper. The user enters rider weight and tyre width; the page suggests front and rear pressures from a built-in table, in bar and psi.",
+    "said": [
+      "What pressure should my tyres have for my weight"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "front and rear pressures are shown",
+      "bar and psi are both shown",
+      "width changes the pressure"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-04T13:00:00Z"
+  },
+  {
+    "id": "dist-151",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Sign language alphabet",
+    "request": "Show the hand shapes for spelling words in sign language.",
+    "spec": "A single-page finger-spelling helper. Typed letters are shown as simple hand-shape drawings made in the page, one after another, with the letter under each.",
+    "said": [
+      "Show the hand shapes for spelling words in sign language"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "each letter shows a hand shape",
+      "the letter is under each shape",
+      "the sequence can be replayed"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-05T00:00:00Z"
+  },
+  {
+    "id": "dist-152",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Thank-you card list",
+    "request": "Track who gave us wedding presents and whether we sent a thank-you card.",
+    "spec": "A single-page list of gifts received with the giver's name, the gift and a card-sent mark. The page shows how many cards are still to write and sorts unsent first.",
+    "said": [
+      "Track who gave us wedding presents and whether we sent a thank-you card"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "unsent cards are listed first",
+      "marking sent updates the count",
+      "gifts can be edited"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-05T11:00:00Z"
+  },
+  {
+    "id": "dist-153",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Lucky draw for chores",
+    "request": "Let the kids draw a chore from a hat each Saturday.",
+    "spec": "A single-page chore draw. Parents enter chores with a weight for how hard they are; each child taps to draw one, and the same chore is not given twice on the same day.",
+    "said": [
+      "Let the kids draw a chore from a hat each Saturday"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "each tap draws a chore",
+      "a chore is not drawn twice in a day",
+      "harder chores are drawn less often"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-05T22:00:00Z"
+  },
+  {
+    "id": "dist-154",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Board game shelf",
+    "request": "Which of our board games suit how many players tonight?",
+    "spec": "A single-page list of board games owned. Each game has a name, the player range and a length. Filtering by the number of players tonight shows the games that fit.",
+    "said": [
+      "Which of our board games suit how many players tonight"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "filtering by player count works",
+      "each game shows its length",
+      "games can be added"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-06T09:00:00Z"
+  },
+  {
+    "id": "dist-155",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Jigsaw puzzle shelf",
+    "request": "Keep the pieces of jigsaws I own and whether they are complete.",
+    "spec": "A single-page list of jigsaw puzzles. Each puzzle has a name, a piece count and whether pieces are missing. Puzzles can be lent and marked returned. It works offline and keeps its data in the browser.",
+    "said": [
+      "Keep the pieces of jigsaws I own and whether they are complete"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "each puzzle shows its piece count",
+      "missing pieces can be noted",
+      "lending is recorded"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-06T13:00:00Z"
+  },
+  {
+    "id": "dist-156",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Dinner idea picker",
+    "request": "Give me a random dinner idea from the dishes we like.",
+    "spec": "A single-page dinner idea picker. The user keeps a list of dishes the family likes, tagged quick or slow; a button suggests one, avoiding dishes suggested in the last week.",
+    "said": [
+      "Give me a random dinner idea from the dishes we like"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "a button suggests a dish",
+      "recent dishes are avoided",
+      "quick dishes can be chosen only"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-07T00:00:00Z"
+  },
+  {
+    "id": "dist-157",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Neighbour contacts",
+    "request": "A list of neighbours' names and flat numbers for our building.",
+    "spec": "A single-page list of neighbours in a building. Each has a name, a flat number and optional phone; the list is sorted by flat and can be printed for the hall.",
+    "said": [
+      "A list of neighbours' names and flat numbers for our building"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "neighbours are sorted by flat",
+      "the list prints",
+      "a phone number is optional"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-07T11:00:00Z"
+  },
+  {
+    "id": "dist-158",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Garage sale signs",
+    "request": "Big printable arrows and text for signs to our garage sale.",
+    "spec": "A single-page sign maker. The user types a short text and picks an arrow direction; the page lays it out in the largest type that fits an A4 page for printing.",
+    "said": [
+      "Big printable arrows and text for signs to our garage sale"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "the text fills the page",
+      "the arrow direction can be chosen",
+      "the sign prints"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-07T22:00:00Z"
+  },
+  {
+    "id": "dist-159",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Photo booth frame",
+    "request": "Take a photo with a fun frame at the kids' party.",
+    "spec": "A single-page photo booth using the device camera after asking permission. The user picks one of four frames drawn in the page; tapping takes a photo with the frame, which can be saved.",
+    "said": [
+      "Take a photo with a fun frame at the kids' party"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "the camera preview shows the frame",
+      "a photo can be taken",
+      "it can be saved"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-08T09:00:00Z"
+  },
+  {
+    "id": "dist-160",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Visitor sign-in sheet",
+    "request": "Visitors to our workshop sign in and out on a tablet at the door.",
+    "spec": "A single-page visitor sign-in. A visitor enters a name and who they are visiting; signing out records the time. The page lists who is in the building now.",
+    "said": [
+      "Visitors to our workshop sign in and out on a tablet at the door"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "signing in adds the visitor to the list",
+      "signing out removes them",
+      "times are recorded"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-08T20:00:00Z"
+  },
+  {
+    "id": "dist-161",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Library return slips",
+    "request": "Print return slips for books our small school library lends.",
+    "spec": "A single-page slip printer for a small library. The librarian enters the pupil's name, the book and the return date; slips are laid out four to a page.",
+    "said": [
+      "Print return slips for books our small school library lends"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "slips show the name, book and date",
+      "four fit on a page",
+      "they print"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-09T07:00:00Z"
+  },
+  {
+    "id": "dist-162",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Team picker",
+    "request": "Split the kids into fair teams for games at the party.",
+    "spec": "A single-page team picker. The user enters names and the number of teams; the page splits them at random into teams of equal size, with an option to keep chosen pairs apart.",
+    "said": [
+      "Split the kids into fair teams for games at the party"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "teams have equal size",
+      "chosen pairs are kept apart",
+      "a new draw changes the teams"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-09T11:00:00Z"
+  },
+  {
+    "id": "dist-163",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Name the colour game",
+    "request": "A game for my son to learn colour names.",
+    "spec": "A single-page colour game for young children. A large patch of colour is shown with three names to pick from; correct answers get a star and the round ends after ten.",
+    "said": [
+      "A game for my son to learn colour names"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "a colour patch is shown",
+      "a right answer gives a star",
+      "a round has ten patches"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": "One column: the main control at the top, the results below it.",
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-09T22:00:00Z"
+  },
+  {
+    "id": "dist-164",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Animal sounds board",
+    "request": "Tap an animal picture and hear its sound, for my toddler.",
+    "spec": "A single-page board of twelve animal pictures drawn in the page. Tapping one plays a short sound made in the browser and shows its name in large letters.",
+    "said": [
+      "Tap an animal picture and hear its sound, for my toddler"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "tapping an animal shows its name",
+      "a sound is played",
+      "twelve animals are shown"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-10T09:00:00Z"
+  },
+  {
+    "id": "dist-165",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Two cars compared",
+    "request": "Compare two cars' running costs per year.",
+    "spec": "A single-page comparison of two cars' yearly running costs. For each car the user enters the purchase price, insurance and repair costs per year; the page shows the yearly and five-year totals side by side.",
+    "said": [
+      "Compare two cars' running costs per year"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "yearly totals are shown for each car",
+      "five-year totals are shown",
+      "the cheaper car is marked"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-10T20:00:00Z"
+  },
+  {
+    "id": "dist-166",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Room temperature notes",
+    "request": "Note the temperature in each room to find the cold spots.",
+    "spec": "A single-page record of room temperatures. Each reading has a room, a time and a temperature; the page shows the latest per room and the coldest room.",
+    "said": [
+      "Note the temperature in each room to find the cold spots"
+    ],
+    "implied": [
+      "works without a network",
+      "data stays in the browser"
+    ],
+    "criteria": [
+      "the latest reading per room is shown",
+      "the coldest room is marked",
+      "readings are listed by time"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-11T07:00:00Z"
+  },
+  {
+    "id": "dist-167",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Club newsletter layout",
+    "request": "Lay out our club's newsletter in two columns for printing.",
+    "spec": "A single-page newsletter layout. The user enters a title, a date and several articles with headings; the page lays them out in two columns on A4 with page breaks.",
+    "said": [
+      "Lay out our club's newsletter in two columns for printing"
+    ],
+    "implied": [
+      "readable on a phone"
+    ],
+    "criteria": [
+      "articles appear in two columns",
+      "headings are bold",
+      "the newsletter prints on A4"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "data.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-11T18:00:00Z"
+  },
+  {
+    "id": "dist-168",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Chess tournament pairings",
+    "request": "Pair players for each round of our club's chess evening.",
+    "spec": "A single-page pairing helper. Players are entered with a rating; each round pairs players with similar scores who have not met, and results are entered to update the scores.",
+    "said": [
+      "Pair players for each round of our club's chess evening"
+    ],
+    "implied": [
+      "kept between visits"
+    ],
+    "criteria": [
+      "players with similar scores are paired",
+      "players do not meet twice",
+      "results update scores"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "main.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-12T05:00:00Z"
+  },
+  {
+    "id": "dist-169",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Bridge contract helper",
+    "request": "Score a bridge hand from the contract and tricks taken.",
+    "spec": "A single-page bridge hand helper. The user enters the contract, whether doubled, vulnerability and tricks taken; the page shows the points for the hand.",
+    "said": [
+      "Score a bridge hand from the contract and tricks taken"
+    ],
+    "implied": [
+      "nothing is sent anywhere",
+      "large enough to tap"
+    ],
+    "criteria": [
+      "a made contract shows its points",
+      "a failed contract shows the penalty",
+      "vulnerability changes the points"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js",
+      "style.css"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-12T09:00:00Z"
+  },
+  {
+    "id": "dist-170",
+    "app_id": null,
+    "kind": "new",
+    "source": "demo",
+    "title": "Pantry list",
+    "request": "What tins and jars do we have in the cupboard?",
+    "spec": "A single-page list of pantry items. Each has a name, a count and a shelf. Counts go up and down with plus and minus buttons; items at zero are greyed.",
+    "said": [
+      "What tins and jars do we have in the cupboard"
+    ],
+    "implied": [
+      "prints cleanly"
+    ],
+    "criteria": [
+      "plus raises the count",
+      "minus lowers it",
+      "zero items are greyed"
+    ],
+    "corrections": [],
+    "rule_id": null,
+    "wireframe": null,
+    "files": [
+      "index.html",
+      "app.js"
+    ],
+    "commit": null,
+    "delivered_at": "2026-10-12T20:00:00Z"
+  }
+]

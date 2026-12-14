@@ -1,0 +1,35 @@
+{
+  "id": "demo-028",
+  "app_id": null,
+  "kind": "feature",
+  "source": "demo",
+  "title": "Tea steeping timer: own tea presets",
+  "request": "Add to the tea timer: let me save my own teas with their own times, like my oolong at three minutes, next to the three built-in ones.",
+  "spec": "A change to the existing tea steeping timer. Besides the three built-in teas, the user can add their own tea with a name and a steeping time in minutes and seconds. Own teas appear as buttons after the built-in ones, in the order they were added, and work exactly like them. Each own tea can be edited or deleted from a small settings list; the built-in teas cannot be deleted. Own teas are stored in the browser. At most 9 own teas, so the buttons still fit on a phone screen. Everything else about the timer stays as it is.",
+  "said": [
+    "save own teas with own times",
+    "next to the built-in ones"
+  ],
+  "implied": [
+    "own teas can be removed",
+    "built-in ones stay",
+    "still fits a phone"
+  ],
+  "criteria": [
+    "an own tea can be added with a name and a time",
+    "its button starts a countdown from that time",
+    "an own tea can be deleted, a built-in one cannot",
+    "own teas survive a reload"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": "The existing tea buttons, then own teas in the same style; a small gear button opens the list to add, edit or delete own teas.",
+  "files": [
+    "index.html",
+    "app.js",
+    "presets.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-28T17:00:00Z"
+}

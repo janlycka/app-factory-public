@@ -1,0 +1,36 @@
+{
+  "id": "demo-017",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Vocabulary flashcards",
+  "request": "I am learning Spanish. I want to type in word pairs and then practise them as flashcards, with the ones I get wrong coming back more often.",
+  "spec": "A single-page flashcard tool for learning vocabulary. The user adds cards as pairs: a word and its translation, optionally grouped into decks. In practice mode the page shows one side of a card; the user flips it and marks it as known or not known. Cards marked not known come back sooner, using three boxes: new and missed cards are in box 1 and shown most often, a card moves up a box when known and back to box 1 when missed. The user can choose which side is shown first. Cards can be imported from a two-column CSV. Everything is stored in the browser. No outside requests.",
+  "said": [
+    "type in word pairs",
+    "practise as flashcards",
+    "wrong ones come back more often"
+  ],
+  "implied": [
+    "decks of cards",
+    "choose the direction",
+    "bulk import"
+  ],
+  "criteria": [
+    "a card can be added with a word and translation",
+    "flipping shows the other side",
+    "a missed card goes back to box 1",
+    "cards can be imported from a two-column CSV"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js",
+    "boxes.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-18T19:00:00Z"
+}

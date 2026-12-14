@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #1a1a1a;
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2rem;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 1.25rem 0 0.5rem;
+}
+
+p {
+  margin: 0 0 0.75rem;
+}
+
+.muted {
+  color: #555555;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0 0.25rem;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  color: #1a1a1a;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  box-sizing: border-box;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid #767676;
+  border-radius: 4px;
+  background: #ffffff;
+}
+
+button {
+  padding: 0.35rem 0.85rem;
+  border: 1px solid #1a1a1a;
+  border-radius: 4px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+button.primary {
+  background: #1a1a1a;
+  color: #ffffff;
+}
+
+button.danger {
+  border-color: #a40000;
+  background: #a40000;
+  color: #ffffff;
+}
+
+button:disabled {
+  border-color: #767676;
+  color: #555555;
+  cursor: default;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+ul.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+ul.list > li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #d0d0d0;
+}
+
+.grow {
+  flex: 1 1 12rem;
+}
+
+form.log {
+  display: grid;
+  grid-template-columns: 12rem 12rem;
+  gap: 0 1rem;
+}
+
+form.log .full {
+  grid-column: 1 / -1;
+}
+
+form.log textarea {
+  width: 100%;
+  min-height: 3rem;
+}
+
+form.log button {
+  justify-self: start;
+  margin-top: 0.75rem;
+}
+
+.entry-note {
+  margin: 0.15rem 0 0;
+}
+
+li.confirm {
+  background: #fff4e5;
+}
+
+fieldset {
+  margin: 0.5rem 0 0;
+  padding: 0.25rem 0.75rem 0.5rem;
+  border: 1px solid #767676;
+  border-radius: 4px;
+}
+
+legend {
+  font-weight: 600;
+}
+
+fieldset label {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin: 0.25rem 0.75rem 0 0;
+  font-weight: 400;
+}

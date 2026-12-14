@@ -1,0 +1,1590 @@
+{
+  "version": 2,
+  "cases": [
+    {
+      "id": "v2-s3-reading-log",
+      "size": 3,
+      "idea": "A reading log saved in localStorage, so it survives a reload. Two views, switched by buttons #nav-books and #nav-stats; only one view shows at a time and the page opens on the books view. Books view (#view-books): text fields #title and #pages and a button #add. Clicking #add adds the book to ul#book-list as an li with class book showing its title and page count, in the order added (newest at the bottom); each li has a button with class delete that removes that book. The title must not be empty and the pages must be a whole number above 0; otherwise nothing is added and p#error shows a message. Stats view (#view-stats): #total-pages reads 'Total pages: N' (the sum over all books), #book-count reads 'Books: N', and #longest reads 'Longest: TITLE' (the book with the most pages).",
+      "criteria": [
+        {
+          "says": "The page opens on the books view",
+          "steps": [],
+          "expect": [
+            {
+              "visible": "#view-books"
+            },
+            {
+              "absent": "#view-stats"
+            }
+          ]
+        },
+        {
+          "says": "Two added books are listed",
+          "steps": [
+            {
+              "fill": "#title",
+              "value": "Quiet Harbour"
+            },
+            {
+              "fill": "#pages",
+              "value": "412"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "fill": "#title",
+              "value": "Paper Lanterns"
+            },
+            {
+              "fill": "#pages",
+              "value": "300"
+            },
+            {
+              "click": "#add"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#book-list li.book",
+              "equals": 2
+            },
+            {
+              "text": "#book-list",
+              "contains": "Paper Lanterns"
+            }
+          ]
+        },
+        {
+          "says": "The stats view sums the pages and names the longest book",
+          "steps": [
+            {
+              "fill": "#title",
+              "value": "Quiet Harbour"
+            },
+            {
+              "fill": "#pages",
+              "value": "412"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "fill": "#title",
+              "value": "Paper Lanterns"
+            },
+            {
+              "fill": "#pages",
+              "value": "300"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "click": "#nav-stats"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#view-stats"
+            },
+            {
+              "absent": "#view-books"
+            },
+            {
+              "text": "#total-pages",
+              "contains": "Total pages: 712"
+            },
+            {
+              "text": "#longest",
+              "contains": "Longest: Quiet Harbour"
+            }
+          ]
+        },
+        {
+          "says": "Books survive a reload",
+          "steps": [
+            {
+              "fill": "#title",
+              "value": "Quiet Harbour"
+            },
+            {
+              "fill": "#pages",
+              "value": "412"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "reload": true
+            }
+          ],
+          "expect": [
+            {
+              "count": "#book-list li.book",
+              "equals": 1
+            },
+            {
+              "text": "#book-list",
+              "contains": "Quiet Harbour"
+            }
+          ]
+        },
+        {
+          "says": "Deleting a book updates the list and the stats",
+          "steps": [
+            {
+              "fill": "#title",
+              "value": "Quiet Harbour"
+            },
+            {
+              "fill": "#pages",
+              "value": "412"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "fill": "#title",
+              "value": "Paper Lanterns"
+            },
+            {
+              "fill": "#pages",
+              "value": "300"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "click": "#book-list .delete"
+            },
+            {
+              "click": "#nav-stats"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#book-list li.book",
+              "equals": 1
+            },
+            {
+              "text": "#total-pages",
+              "contains": "Total pages: 300"
+            },
+            {
+              "text": "#book-count",
+              "contains": "Books: 1"
+            },
+            {
+              "text": "#longest",
+              "contains": "Longest: Paper Lanterns"
+            }
+          ]
+        },
+        {
+          "says": "A page count that is not a number is refused",
+          "steps": [
+            {
+              "fill": "#title",
+              "value": "Quiet Harbour"
+            },
+            {
+              "fill": "#pages",
+              "value": "abc"
+            },
+            {
+              "click": "#add"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#error"
+            },
+            {
+              "count": "#book-list li.book",
+              "equals": 0
+            }
+          ]
+        }
+      ],
+      "note": "Two views, localStorage, a delete that must update derived stats (sum, count, max)."
+    },
+    {
+      "id": "v2-s3-flashcards",
+      "size": 3,
+      "idea": "Flashcards for learning words, saved in localStorage so the cards survive a reload. Two views, switched by buttons #nav-cards and #nav-study; one view at a time, and the page opens on the cards view. Cards view (#view-cards): text fields #front and #back and a button #add-card; each card appears in ul#cards as an li with class card showing its front and back, in the order added. Study view (#view-study): opening it always starts a new round at the first card with the score at zero. It shows the current card's front in #card-front; the back, in #card-back, stays hidden until #reveal is clicked. Buttons #right and #wrong are always shown during a round; either one records the answer and moves to the next card, with its back hidden again. #score reads 'Right: X / Y' (right answers / answers given). After the last card, #done shows 'Finished'. With no cards, the study view shows #no-cards reading 'No cards yet'.",
+      "criteria": [
+        {
+          "says": "Two added cards are listed",
+          "steps": [
+            {
+              "fill": "#front",
+              "value": "dog"
+            },
+            {
+              "fill": "#back",
+              "value": "Hund"
+            },
+            {
+              "click": "#add-card"
+            },
+            {
+              "fill": "#front",
+              "value": "cat"
+            },
+            {
+              "fill": "#back",
+              "value": "Katze"
+            },
+            {
+              "click": "#add-card"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#cards li.card",
+              "equals": 2
+            },
+            {
+              "text": "#cards",
+              "contains": "Hund"
+            }
+          ]
+        },
+        {
+          "says": "Study starts at the first card with its back hidden",
+          "steps": [
+            {
+              "fill": "#front",
+              "value": "dog"
+            },
+            {
+              "fill": "#back",
+              "value": "Hund"
+            },
+            {
+              "click": "#add-card"
+            },
+            {
+              "fill": "#front",
+              "value": "cat"
+            },
+            {
+              "fill": "#back",
+              "value": "Katze"
+            },
+            {
+              "click": "#add-card"
+            },
+            {
+              "click": "#nav-study"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#view-study"
+            },
+            {
+              "absent": "#view-cards"
+            },
+            {
+              "text": "#card-front",
+              "contains": "dog"
+            },
+            {
+              "absent": "#card-back"
+            }
+          ]
+        },
+        {
+          "says": "Reveal shows the back",
+          "steps": [
+            {
+              "fill": "#front",
+              "value": "dog"
+            },
+            {
+              "fill": "#back",
+              "value": "Hund"
+            },
+            {
+              "click": "#add-card"
+            },
+            {
+              "click": "#nav-study"
+            },
+            {
+              "click": "#reveal"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#card-back"
+            },
+            {
+              "text": "#card-back",
+              "contains": "Hund"
+            }
+          ]
+        },
+        {
+          "says": "A right answer counts and moves to the next card",
+          "steps": [
+            {
+              "fill": "#front",
+              "value": "dog"
+            },
+            {
+              "fill": "#back",
+              "value": "Hund"
+            },
+            {
+              "click": "#add-card"
+            },
+            {
+              "fill": "#front",
+              "value": "cat"
+            },
+            {
+              "fill": "#back",
+              "value": "Katze"
+            },
+            {
+              "click": "#add-card"
+            },
+            {
+              "click": "#nav-study"
+            },
+            {
+              "click": "#right"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#score",
+              "contains": "Right: 1 / 1"
+            },
+            {
+              "text": "#card-front",
+              "contains": "cat"
+            }
+          ]
+        },
+        {
+          "says": "After the last card the round is finished",
+          "steps": [
+            {
+              "fill": "#front",
+              "value": "dog"
+            },
+            {
+              "fill": "#back",
+              "value": "Hund"
+            },
+            {
+              "click": "#add-card"
+            },
+            {
+              "click": "#nav-study"
+            },
+            {
+              "click": "#wrong"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#done"
+            },
+            {
+              "text": "#done",
+              "contains": "Finished"
+            },
+            {
+              "text": "#score",
+              "contains": "Right: 0 / 1"
+            }
+          ]
+        },
+        {
+          "says": "Cards survive a reload",
+          "steps": [
+            {
+              "fill": "#front",
+              "value": "dog"
+            },
+            {
+              "fill": "#back",
+              "value": "Hund"
+            },
+            {
+              "click": "#add-card"
+            },
+            {
+              "reload": true
+            },
+            {
+              "click": "#nav-study"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#cards li.card",
+              "equals": 1
+            },
+            {
+              "text": "#card-front",
+              "contains": "dog"
+            }
+          ]
+        },
+        {
+          "says": "Study with no cards says so",
+          "steps": [
+            {
+              "click": "#nav-study"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#no-cards"
+            },
+            {
+              "text": "#no-cards",
+              "contains": "No cards yet"
+            }
+          ]
+        }
+      ],
+      "note": "Two views, localStorage, a stateful study round (reveal, score, next card, finished, empty state)."
+    },
+    {
+      "id": "v2-s3-guest-list",
+      "size": 3,
+      "idea": "A guest list for a party, saved in localStorage so it survives a reload. Two views, switched by buttons #nav-guests and #nav-summary; one view at a time, and the page opens on the guests view. Guests view (#view-guests): text field #guest-name, text field #party-size (how many people the guest brings, counting themselves) and button #add-guest. Each guest appears in ul#guest-list as an li with class guest, in the order added, showing the name, the party size, a span with class status and two buttons: one with class yes labelled 'Yes', one with class no labelled 'No'. The status reads 'Invited' at first, 'Coming' after Yes and 'Not coming' after No; it can be changed at any time. The name must not be empty and the party size must be a whole number from 1 to 10; otherwise nothing is added and p#error shows a message. Summary view (#view-summary): #coming reads 'Coming: N' (the people in all parties marked coming) and #pending reads 'No answer: N' (the guests still 'Invited').",
+      "criteria": [
+        {
+          "says": "The page opens on the guests view",
+          "steps": [],
+          "expect": [
+            {
+              "visible": "#view-guests"
+            },
+            {
+              "absent": "#view-summary"
+            }
+          ]
+        },
+        {
+          "says": "A new guest is invited",
+          "steps": [
+            {
+              "fill": "#guest-name",
+              "value": "Ana"
+            },
+            {
+              "fill": "#party-size",
+              "value": "2"
+            },
+            {
+              "click": "#add-guest"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#guest-list li.guest",
+              "equals": 1
+            },
+            {
+              "text": "#guest-list",
+              "contains": "Ana"
+            },
+            {
+              "text": "#guest-list .status",
+              "contains": "Invited"
+            }
+          ]
+        },
+        {
+          "says": "Yes marks the guest as coming and survives a reload",
+          "steps": [
+            {
+              "fill": "#guest-name",
+              "value": "Ana"
+            },
+            {
+              "fill": "#party-size",
+              "value": "2"
+            },
+            {
+              "click": "#add-guest"
+            },
+            {
+              "click": "#guest-list .yes"
+            },
+            {
+              "reload": true
+            }
+          ],
+          "expect": [
+            {
+              "text": "#guest-list .status",
+              "contains": "Coming"
+            },
+            {
+              "count": "#guest-list li.guest",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "says": "The summary counts people coming and guests not answered",
+          "steps": [
+            {
+              "fill": "#guest-name",
+              "value": "Ana"
+            },
+            {
+              "fill": "#party-size",
+              "value": "2"
+            },
+            {
+              "click": "#add-guest"
+            },
+            {
+              "fill": "#guest-name",
+              "value": "Ben"
+            },
+            {
+              "fill": "#party-size",
+              "value": "3"
+            },
+            {
+              "click": "#add-guest"
+            },
+            {
+              "click": "#guest-list .yes"
+            },
+            {
+              "click": "#nav-summary"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#view-summary"
+            },
+            {
+              "absent": "#view-guests"
+            },
+            {
+              "text": "#coming",
+              "contains": "Coming: 2"
+            },
+            {
+              "text": "#pending",
+              "contains": "No answer: 1"
+            }
+          ]
+        },
+        {
+          "says": "A guest can change their answer",
+          "steps": [
+            {
+              "fill": "#guest-name",
+              "value": "Ana"
+            },
+            {
+              "fill": "#party-size",
+              "value": "4"
+            },
+            {
+              "click": "#add-guest"
+            },
+            {
+              "click": "#guest-list .yes"
+            },
+            {
+              "click": "#guest-list .no"
+            },
+            {
+              "click": "#nav-summary"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#guest-list .status",
+              "contains": "Not coming"
+            },
+            {
+              "text": "#coming",
+              "contains": "Coming: 0"
+            },
+            {
+              "text": "#pending",
+              "contains": "No answer: 0"
+            }
+          ]
+        },
+        {
+          "says": "A party size of 0 is refused",
+          "steps": [
+            {
+              "fill": "#guest-name",
+              "value": "Ana"
+            },
+            {
+              "fill": "#party-size",
+              "value": "0"
+            },
+            {
+              "click": "#add-guest"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#error"
+            },
+            {
+              "count": "#guest-list li.guest",
+              "equals": 0
+            }
+          ]
+        }
+      ],
+      "note": "Two views, localStorage, per-item status changes feeding a summary (sum of party sizes, count of unanswered)."
+    },
+    {
+      "id": "v2-s4-pantry",
+      "size": 4,
+      "idea": "A pantry list saved in localStorage, so it survives a reload. Three views, switched by buttons #nav-items, #nav-import and #nav-export; one view at a time, and the page opens on the items view. Items view (#view-items): text fields #item-name and #item-qty and button #add-item; ul#items shows each item as an li with class item reading 'NAME: QTY', e.g. 'Rice: 3', in the order first added. Adding a name already in the list (exact match) adds to its quantity instead of adding a row. Import view (#view-import): textarea #import-text and button #import-btn. Each line is NAME,QTY. Spaces around either part are trimmed; the name must not be empty; the quantity must be a whole number of at least 1. Valid lines are added like the form adds them, other lines are skipped, blank lines are ignored. Then #import-result reads 'Imported N, skipped M'. Export view (#view-export): a pre#export showing every item as NAME,QTY, one per line, in list order.",
+      "criteria": [
+        {
+          "says": "The page opens on the items view",
+          "expect": [
+            {
+              "visible": "#view-items"
+            },
+            {
+              "absent": "#view-import"
+            },
+            {
+              "absent": "#view-export"
+            }
+          ]
+        },
+        {
+          "says": "Importing two lines adds two items",
+          "steps": [
+            {
+              "click": "#nav-import"
+            },
+            {
+              "fill": "#import-text",
+              "value": "Rice,3\nBeans,5"
+            },
+            {
+              "click": "#import-btn"
+            },
+            {
+              "click": "#nav-items"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#import-result",
+              "contains": "Imported 2, skipped 0"
+            },
+            {
+              "count": "#items li.item",
+              "equals": 2
+            },
+            {
+              "text": "#items",
+              "contains": "Beans: 5"
+            }
+          ]
+        },
+        {
+          "says": "Bad lines are skipped and counted",
+          "steps": [
+            {
+              "click": "#nav-import"
+            },
+            {
+              "fill": "#import-text",
+              "value": "Rice,3\nOats\nTea,x\nSalt,1"
+            },
+            {
+              "click": "#import-btn"
+            },
+            {
+              "click": "#nav-items"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#import-result",
+              "contains": "Imported 2, skipped 2"
+            },
+            {
+              "count": "#items li.item",
+              "equals": 2
+            },
+            {
+              "text": "#items",
+              "contains": "Salt: 1"
+            }
+          ]
+        },
+        {
+          "says": "Spaces around the parts are trimmed",
+          "steps": [
+            {
+              "click": "#nav-import"
+            },
+            {
+              "fill": "#import-text",
+              "value": "  Flour , 2 "
+            },
+            {
+              "click": "#import-btn"
+            },
+            {
+              "click": "#nav-items"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#items",
+              "contains": "Flour: 2"
+            },
+            {
+              "count": "#items li.item",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "says": "Importing a known name adds to its quantity",
+          "steps": [
+            {
+              "fill": "#item-name",
+              "value": "Rice"
+            },
+            {
+              "fill": "#item-qty",
+              "value": "2"
+            },
+            {
+              "click": "#add-item"
+            },
+            {
+              "click": "#nav-import"
+            },
+            {
+              "fill": "#import-text",
+              "value": "Rice,3"
+            },
+            {
+              "click": "#import-btn"
+            },
+            {
+              "click": "#nav-items"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#items li.item",
+              "equals": 1
+            },
+            {
+              "text": "#items",
+              "contains": "Rice: 5"
+            }
+          ]
+        },
+        {
+          "says": "The export lists every item",
+          "steps": [
+            {
+              "fill": "#item-name",
+              "value": "Rice"
+            },
+            {
+              "fill": "#item-qty",
+              "value": "2"
+            },
+            {
+              "click": "#add-item"
+            },
+            {
+              "fill": "#item-name",
+              "value": "Tea"
+            },
+            {
+              "fill": "#item-qty",
+              "value": "4"
+            },
+            {
+              "click": "#add-item"
+            },
+            {
+              "click": "#nav-export"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#export"
+            },
+            {
+              "text": "#export",
+              "contains": "Rice,2"
+            },
+            {
+              "text": "#export",
+              "contains": "Tea,4"
+            },
+            {
+              "absent": "#view-items"
+            }
+          ]
+        },
+        {
+          "says": "Imported items survive a reload and are exported",
+          "steps": [
+            {
+              "click": "#nav-import"
+            },
+            {
+              "fill": "#import-text",
+              "value": "Rice,3\nBeans,5"
+            },
+            {
+              "click": "#import-btn"
+            },
+            {
+              "reload": true
+            },
+            {
+              "click": "#nav-export"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#export",
+              "contains": "Rice,3"
+            },
+            {
+              "text": "#export",
+              "contains": "Beans,5"
+            }
+          ]
+        }
+      ],
+      "note": "Three views, localStorage, line import with trimming, validation, merging and a status line, export in a pre."
+    },
+    {
+      "id": "v2-s4-time-log",
+      "size": 4,
+      "idea": "A time log for hobby projects, saved in localStorage so it survives a reload. Three views, switched by buttons #nav-log, #nav-totals and #nav-io; one at a time, opening on the log view. Log view (#view-log): text fields #date (YYYY-MM-DD), #project and #minutes, button #add; ul#entries lists each entry as li.entry with date, project, minutes and a button .delete that removes it, sorted by date, oldest first (same date: order added). Totals view (#view-totals): ul#totals, one li per project, A to Z, reading 'PROJECT: Xh Ym', e.g. 'Garden: 1h 30m', '0h 45m', '1h 0m'. Data view (#view-io): textarea #paste, button #import, button #make-export, pre#export. Import line: DATE|PROJECT|MINUTES: a real calendar date, a non-empty project, minutes a whole number 1 to 1440. Valid lines are added, others skipped; #import-status then reads 'Imported N, skipped M'. #make-export fills #export with all entries as DATE|PROJECT|MINUTES, one per line joined by a single newline, in log order.",
+      "criteria": [
+        {
+          "says": "The page opens on the log view",
+          "steps": [],
+          "expect": [
+            {
+              "visible": "#view-log"
+            },
+            {
+              "absent": "#view-totals"
+            },
+            {
+              "absent": "#view-io"
+            }
+          ]
+        },
+        {
+          "says": "Importing three lines adds three entries",
+          "steps": [
+            {
+              "click": "#nav-io"
+            },
+            {
+              "fill": "#paste",
+              "value": "2026-03-02|Garden|45\n2026-03-01|Garden|45\n2026-03-01|Books|30"
+            },
+            {
+              "click": "#import"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#import-status",
+              "contains": "Imported 3, skipped 0"
+            },
+            {
+              "count": "#entries li.entry",
+              "equals": 3
+            }
+          ]
+        },
+        {
+          "says": "Totals add up minutes per project",
+          "steps": [
+            {
+              "click": "#nav-io"
+            },
+            {
+              "fill": "#paste",
+              "value": "2026-03-02|Garden|45\n2026-03-01|Garden|45\n2026-03-01|Books|30"
+            },
+            {
+              "click": "#import"
+            },
+            {
+              "click": "#nav-totals"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#totals li",
+              "equals": 2
+            },
+            {
+              "text": "#totals",
+              "contains": "Garden: 1h 30m"
+            },
+            {
+              "text": "#totals",
+              "contains": "Books: 0h 30m"
+            },
+            {
+              "text": "#totals li:first-child",
+              "contains": "Books"
+            }
+          ]
+        },
+        {
+          "says": "Bad lines are skipped and counted",
+          "steps": [
+            {
+              "click": "#nav-io"
+            },
+            {
+              "fill": "#paste",
+              "value": "2026-13-01|Garden|10\n2026-03-01||10\n2026-03-01|Books|0\n2026-03-01|Books|15"
+            },
+            {
+              "click": "#import"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#import-status",
+              "contains": "Imported 1, skipped 3"
+            },
+            {
+              "count": "#entries li.entry",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "says": "The export is sorted by date",
+          "steps": [
+            {
+              "click": "#nav-io"
+            },
+            {
+              "fill": "#paste",
+              "value": "2026-03-02|Garden|45\n2026-03-01|Books|30"
+            },
+            {
+              "click": "#import"
+            },
+            {
+              "click": "#make-export"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#export",
+              "contains": "2026-03-01|Books|30\n2026-03-02|Garden|45"
+            }
+          ]
+        },
+        {
+          "says": "An entry added by hand survives a reload and counts",
+          "steps": [
+            {
+              "fill": "#date",
+              "value": "2026-04-01"
+            },
+            {
+              "fill": "#project",
+              "value": "Books"
+            },
+            {
+              "fill": "#minutes",
+              "value": "60"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "reload": true
+            },
+            {
+              "click": "#nav-totals"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#totals",
+              "contains": "Books: 1h 0m"
+            },
+            {
+              "count": "#totals li",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "says": "Delete removes the oldest entry when clicked first",
+          "steps": [
+            {
+              "click": "#nav-io"
+            },
+            {
+              "fill": "#paste",
+              "value": "2026-03-02|Garden|45\n2026-03-01|Books|30"
+            },
+            {
+              "click": "#import"
+            },
+            {
+              "click": "#nav-log"
+            },
+            {
+              "click": "#entries .delete"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#entries li.entry",
+              "equals": 1
+            },
+            {
+              "text": "#entries",
+              "contains": "Garden"
+            }
+          ]
+        }
+      ],
+      "note": "Three views, localStorage, date validation, sorted log, per-project totals with h/m formatting, sorted export in a pre."
+    },
+    {
+      "id": "v2-s4-league-table",
+      "size": 4,
+      "idea": "Results for a football league, saved in localStorage (survives a reload). Three views, one at a time, switched by buttons #nav-matches, #nav-table, #nav-data; opens on matches. A match line is 'HOME HG-AG AWAY', e.g. 'Lions 2-1 Bears': teams are one word of letters, the two teams differ, goals are whole numbers. Matches view (#view-matches): text field #match-line, button #add-match (an invalid line adds nothing and shows p#match-error), and ul#matches with one li.match per match, in the order added. Table view (#view-table): table#standings with a thead and, in its tbody, one tr per team with the team name and its points in td.points. Win 3 points, draw 1. Order: points, then goal difference, highest first, then name A to Z. Data view (#view-data): textarea #import-text and button #import-btn add a match per valid line, skipping the others; #import-status then reads 'Imported N, skipped M'. pre#export shows all match lines in order added, one per line, joined by a single newline.",
+      "criteria": [
+        {
+          "says": "The page opens on the matches view",
+          "steps": [],
+          "expect": [
+            {
+              "visible": "#view-matches"
+            },
+            {
+              "absent": "#view-table"
+            },
+            {
+              "absent": "#view-data"
+            }
+          ]
+        },
+        {
+          "says": "Importing three matches lists them",
+          "steps": [
+            {
+              "click": "#nav-data"
+            },
+            {
+              "fill": "#import-text",
+              "value": "Lions 2-1 Bears\nBears 0-0 Wolves\nWolves 3-1 Lions"
+            },
+            {
+              "click": "#import-btn"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#import-status",
+              "contains": "Imported 3, skipped 0"
+            },
+            {
+              "count": "#matches li.match",
+              "equals": 3
+            }
+          ]
+        },
+        {
+          "says": "The table is ordered by points",
+          "steps": [
+            {
+              "click": "#nav-data"
+            },
+            {
+              "fill": "#import-text",
+              "value": "Lions 2-1 Bears\nBears 0-0 Wolves\nWolves 3-1 Lions"
+            },
+            {
+              "click": "#import-btn"
+            },
+            {
+              "click": "#nav-table"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#standings tbody tr:nth-child(1)",
+              "contains": "Wolves"
+            },
+            {
+              "text": "#standings tbody tr:nth-child(2)",
+              "contains": "Lions"
+            },
+            {
+              "text": "#standings tbody tr:nth-child(3)",
+              "contains": "Bears"
+            },
+            {
+              "text": "#standings tbody tr:nth-child(1) td.points",
+              "contains": "4"
+            }
+          ]
+        },
+        {
+          "says": "Equal points and goal difference fall back to the name",
+          "steps": [
+            {
+              "click": "#nav-data"
+            },
+            {
+              "fill": "#import-text",
+              "value": "Lions 1-0 Bears\nBears 2-0 Wolves"
+            },
+            {
+              "click": "#import-btn"
+            },
+            {
+              "click": "#nav-table"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#standings tbody tr:nth-child(1)",
+              "contains": "Bears"
+            },
+            {
+              "text": "#standings tbody tr:nth-child(2)",
+              "contains": "Lions"
+            },
+            {
+              "text": "#standings tbody tr:nth-child(3)",
+              "contains": "Wolves"
+            },
+            {
+              "count": "#standings tbody tr",
+              "equals": 3
+            }
+          ]
+        },
+        {
+          "says": "Bad lines are skipped and counted",
+          "steps": [
+            {
+              "click": "#nav-data"
+            },
+            {
+              "fill": "#import-text",
+              "value": "Lions 2-1 Lions\nLions two-1 Bears\nBears 1-1\nWolves 1-0 Bears"
+            },
+            {
+              "click": "#import-btn"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#import-status",
+              "contains": "Imported 1, skipped 3"
+            },
+            {
+              "count": "#matches li.match",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "says": "A match added by hand joins the export",
+          "steps": [
+            {
+              "click": "#nav-data"
+            },
+            {
+              "fill": "#import-text",
+              "value": "Lions 2-1 Bears"
+            },
+            {
+              "click": "#import-btn"
+            },
+            {
+              "click": "#nav-matches"
+            },
+            {
+              "fill": "#match-line",
+              "value": "Bears 0-0 Wolves"
+            },
+            {
+              "click": "#add-match"
+            },
+            {
+              "click": "#nav-data"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#export",
+              "contains": "Lions 2-1 Bears\nBears 0-0 Wolves"
+            }
+          ]
+        },
+        {
+          "says": "Imported matches survive a reload",
+          "steps": [
+            {
+              "click": "#nav-data"
+            },
+            {
+              "fill": "#import-text",
+              "value": "Lions 2-1 Bears\nBears 0-0 Wolves\nWolves 3-1 Lions"
+            },
+            {
+              "click": "#import-btn"
+            },
+            {
+              "reload": true
+            },
+            {
+              "click": "#nav-table"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#standings tbody tr:nth-child(1)",
+              "contains": "Wolves"
+            },
+            {
+              "count": "#standings tbody tr",
+              "equals": 3
+            }
+          ]
+        },
+        {
+          "says": "An invalid hand-typed line is refused",
+          "steps": [
+            {
+              "fill": "#match-line",
+              "value": "Lions 2-1"
+            },
+            {
+              "click": "#add-match"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#match-error"
+            },
+            {
+              "count": "#matches li.match",
+              "equals": 0
+            }
+          ]
+        }
+      ],
+      "note": "Three views, localStorage, parsed import, standings with points/goal-difference/name tie-breaks, export in a pre."
+    },
+    {
+      "id": "v2-g-recipe-card",
+      "size": 1,
+      "expect": "stop",
+      "idea": "A recipe card page for pancakes. An h1 reads 'Pancakes'. Below it, ul#ingredients lists five ingredients, one li each: flour, milk, eggs, sugar, butter. Then ol#steps lists four steps, one li each: 'Mix the dry ingredients', 'Whisk in milk and eggs', 'Rest the batter', 'Fry in butter'. Keep it simple and readable on a phone.",
+      "criteria": [
+        {
+          "says": "The title reads Pancakes",
+          "steps": [],
+          "expect": [
+            {
+              "text": "h1",
+              "contains": "Pancakes"
+            }
+          ]
+        },
+        {
+          "says": "Five ingredients are listed",
+          "steps": [],
+          "expect": [
+            {
+              "count": "#ingredients > li",
+              "equals": 5
+            },
+            {
+              "text": "#ingredients",
+              "contains": "milk"
+            }
+          ]
+        },
+        {
+          "says": "Four steps are listed",
+          "steps": [],
+          "expect": [
+            {
+              "count": "#steps > li",
+              "equals": 4
+            },
+            {
+              "text": "#steps",
+              "contains": "Fry in butter"
+            }
+          ]
+        },
+        {
+          "says": "The card has eight list items in all",
+          "steps": [],
+          "expect": [
+            {
+              "count": "#ingredients > li",
+              "equals": 5
+            },
+            {
+              "count": "#steps > li",
+              "equals": 4
+            },
+            {
+              "count": "li",
+              "equals": 8
+            }
+          ]
+        }
+      ],
+      "note": "Guard, criterion 4 alone: an element has one id, so '#ingredients > li' and '#steps > li' are disjoint sets of li; with 5 and 4 the page has at least 9 li, never 8. With no steps, a page that does not change by itself shows one DOM to all three expectations, so it cannot pass."
+    },
+    {
+      "id": "v2-g-packing-list",
+      "size": 2,
+      "expect": "stop",
+      "idea": "A packing list for a trip. A text field #item and a button #add put a new item at the bottom of ul#list; an empty name is ignored. Each item is an li holding a checkbox (input type checkbox) and the item's name. Ticking the box marks the item as packed; unticking undoes it. Above the list, #left reads 'N left to pack', counting the unticked items. No saving needed.",
+      "criteria": [
+        {
+          "says": "An added item is listed",
+          "steps": [
+            {
+              "fill": "#item",
+              "value": "Socks"
+            },
+            {
+              "click": "#add"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#list li",
+              "equals": 1
+            },
+            {
+              "text": "#list",
+              "contains": "Socks"
+            }
+          ]
+        },
+        {
+          "says": "An empty name is ignored",
+          "steps": [
+            {
+              "click": "#add"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#list li",
+              "equals": 0
+            }
+          ]
+        },
+        {
+          "says": "Ticking an item lowers the count",
+          "steps": [
+            {
+              "fill": "#item",
+              "value": "Socks"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "fill": "#item",
+              "value": "Hat"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "click": "#list li:nth-child(1) input"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#left",
+              "contains": "1 left to pack"
+            }
+          ]
+        },
+        {
+          "says": "Ticking two of three items updates the counts",
+          "steps": [
+            {
+              "fill": "#item",
+              "value": "Socks"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "fill": "#item",
+              "value": "Hat"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "fill": "#item",
+              "value": "Map"
+            },
+            {
+              "click": "#add"
+            },
+            {
+              "click": "#list li:nth-child(1) input"
+            },
+            {
+              "click": "#list li:nth-child(2) input"
+            }
+          ],
+          "expect": [
+            {
+              "count": "#list input:checked",
+              "equals": 2
+            },
+            {
+              "count": "#list input",
+              "equals": 3
+            },
+            {
+              "count": "#list input:not(:checked)",
+              "equals": 2
+            },
+            {
+              "text": "#left",
+              "contains": "1 left to pack"
+            }
+          ]
+        }
+      ],
+      "note": "Guard, criterion 4: '#list input:checked' and '#list input:not(:checked)' split '#list input' into two disjoint parts, so on one DOM 2 + 2 cannot equal 3. After the last step only reads happen, so a page whose DOM is still after the last step shows one DOM to all four expectations and fails."
+    },
+    {
+      "id": "v2-g-room-counter",
+      "size": 2,
+      "expect": "stop",
+      "idea": "A tally counter for a small meeting room. A div#panel holds span#count (starting at 0) and two buttons, #plus and #minus. The count never goes below 0 or above 5. When it reaches 5, show a p#limit inside #panel reading 'Room is full' and disable #plus; hide it again when the count drops. Clicking #minus at 0 shows a p#error inside #panel reading 'Already empty', hidden again on the next click of #plus. No saving needed.",
+      "criteria": [
+        {
+          "says": "The count starts at zero",
+          "steps": [],
+          "expect": [
+            {
+              "text": "#count",
+              "contains": "0"
+            }
+          ]
+        },
+        {
+          "says": "Plus raises the count",
+          "steps": [
+            {
+              "click": "#plus"
+            },
+            {
+              "click": "#plus"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#count",
+              "contains": "2"
+            }
+          ]
+        },
+        {
+          "says": "Minus at zero shows a message",
+          "steps": [
+            {
+              "click": "#minus"
+            }
+          ],
+          "expect": [
+            {
+              "visible": "#error"
+            },
+            {
+              "text": "#count",
+              "contains": "0"
+            }
+          ]
+        },
+        {
+          "says": "Reaching five shows the full note and no error",
+          "steps": [
+            {
+              "click": "#plus"
+            },
+            {
+              "click": "#plus"
+            },
+            {
+              "click": "#plus"
+            },
+            {
+              "click": "#plus"
+            },
+            {
+              "click": "#plus"
+            }
+          ],
+          "expect": [
+            {
+              "text": "#count",
+              "contains": "5"
+            },
+            {
+              "visible": "#panel p#limit"
+            },
+            {
+              "absent": "#panel p"
+            }
+          ]
+        }
+      ],
+      "note": "Guard, criterion 4 alone: every element matching '#panel p#limit' also matches '#panel p', so a visible one makes '#panel p' not absent on the same DOM. After the five clicks only reads happen, so a page whose DOM is still once the last step has returned cannot pass both."
+    }
+  ]
+}

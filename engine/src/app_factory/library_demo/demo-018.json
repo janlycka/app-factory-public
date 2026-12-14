@@ -1,0 +1,35 @@
+{
+  "id": "demo-018",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Card game score sheet",
+  "request": "We play a card game with several rounds and always lose the paper with the scores. I want a score sheet on the tablet that adds up the totals.",
+  "spec": "A single-page score sheet for games played in rounds. The user enters the players' names (2 to 8). Each round adds a row where a score is entered for each player; negative scores are allowed. Totals per player are shown at the bottom and the current leader is highlighted. A round can be edited or deleted. A setting chooses whether the highest or the lowest total wins. The game in progress is kept in the browser so closing the tablet does not lose it; a new game button starts over after a confirmation. Large touch-friendly inputs. No outside requests.",
+  "said": [
+    "several rounds",
+    "on the tablet",
+    "adds up the totals"
+  ],
+  "implied": [
+    "negative scores",
+    "lowest may win in some games",
+    "the game is not lost if the page closes"
+  ],
+  "criteria": [
+    "players can be entered by name",
+    "a round's scores add to each player's total",
+    "the leader is highlighted",
+    "with lowest wins set the lowest total is highlighted"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": "Player names as column headers; one row per round; totals row fixed at the bottom; add round button under the table.",
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-19T20:45:00Z"
+}

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1188 840" font-family="Noto Sans">
+<rect width="1188" height="840" fill="#ffffff"/>
+<text x="40" y="58" font-size="32" font-weight="700" fill="#1F2937" text-anchor="start" >App Factory at a glance</text>
+<text x="40" y="86" font-size="16" font-weight="400" fill="#5B6472" text-anchor="start" >Say an idea into your phone. Get a built app on your computer, approved by you twice.</text>
+<rect x="36" y="114" width="978" height="456" rx="30" fill="#F7F9FE" stroke="#2563EB" stroke-width="2.5" />
+<rect x="62" y="99" width="156" height="32" rx="16" fill="#2563EB" stroke="#2563EB" stroke-width="0" />
+<text x="140" y="121" font-size="17" font-weight="700" fill="#fff" text-anchor="middle" >App Factory</text>
+<rect x="52" y="158" width="196" height="62" rx="16" fill="#fff" stroke="#CBD5E1" stroke-width="1.5" />
+<polygon points="128,219 150,219 140,244" fill="#fff" stroke="none"/>
+<polyline points="128,219.5 140,244 150,219.5" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="150" y="184" font-size="13.5" font-weight="400" fill="#1F2937" text-anchor="middle" font-style="italic" >“A tool that splits a</text>
+<text x="150" y="204" font-size="13.5" font-weight="400" fill="#1F2937" text-anchor="middle" font-style="italic" >bill between friends”</text>
+<rect x="80" y="252" width="120" height="232" rx="20" fill="#1F2937" stroke="#1F2937" stroke-width="0" />
+<rect x="88" y="274" width="104" height="188" rx="6" fill="#fff" stroke="none" stroke-width="0" />
+<rect x="124" y="261" width="32" height="5" rx="2.5" fill="#4B5563" stroke="none" stroke-width="0" />
+<circle cx="140.0" cy="473" r="5" fill="#4B5563"/>
+<rect x="88" y="274" width="104" height="24" rx="6" fill="#2563EB" stroke="none" stroke-width="0" />
+<rect x="88" y="288" width="104" height="10" fill="#2563EB"/>
+<text x="140.0" y="291" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" >New idea</text>
+<rect x="100" y="312" width="80" height="6" rx="3" fill="#E5E7EB" stroke="none" stroke-width="0" />
+<rect x="100" y="325" width="64" height="6" rx="3" fill="#E5E7EB" stroke="none" stroke-width="0" />
+<rect x="100" y="338" width="72" height="6" rx="3" fill="#E5E7EB" stroke="none" stroke-width="0" />
+<circle cx="140.0" cy="402" r="27" fill="#C26A06"/>
+<rect x="134.0" y="387" width="12" height="20" rx="6" fill="#fff" stroke="none" stroke-width="0" />
+<path d="M129.0,400 a11,11 0 0 0 22,0 M140.0,411 V417 M134.0,417 H146.0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M114.8,376.8 a36,36 0 0 0 0,50.4" fill="none" stroke="#C26A06" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+<path d="M165.2,376.8 a36,36 0 0 1 0,50.4" fill="none" stroke="#C26A06" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+<path d="M109.2,371.2 a44,44 0 0 0 0,61.6" fill="none" stroke="#C26A06" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+<path d="M170.8,371.2 a44,44 0 0 1 0,61.6" fill="none" stroke="#C26A06" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+<text x="140.0" y="512" font-size="15" font-weight="700" fill="#1F2937" text-anchor="middle" >Phone app</text>
+<text x="140.0" y="531" font-size="13" font-weight="400" fill="#5B6472" text-anchor="middle" >speak an idea</text>
+<rect x="318" y="262" width="172" height="168" rx="14" fill="#fff" stroke="#6B7280" stroke-width="1.8" />
+<g transform="translate(404.0,304) scale(0.95)"><rect x="-18" y="-24" width="36" height="44" rx="4" fill="#fff" stroke="#1F2937" stroke-width="2.6"/><path d="M-10,-24 V20" stroke="#1F2937" stroke-width="2.6"/><path d="M-4,-12 H10 M-4,-4 H10 M-4,4 H6" stroke="#1F2937" stroke-width="2.2" stroke-linecap="round"/><path d="M-14,18 V30 L-10,26 L-6,30 V18" fill="#1F2937"/></g>
+<text x="404.0" y="362" font-size="16" font-weight="700" fill="#1F2937" text-anchor="middle" >GitHub</text>
+<text x="404.0" y="381" font-size="13" font-weight="400" fill="#1F2937" text-anchor="middle" >(ideas repository)</text>
+<rect x="340" y="394" width="128" height="22" rx="5" fill="#F3F4F6" stroke="none" stroke-width="0" />
+<text x="404.0" y="409" font-size="11.5" font-weight="400" fill="#5B6472" text-anchor="middle" >ideas/split-bill.md</text>
+<text x="404.0" y="454" font-size="13" font-weight="400" fill="#5B6472" text-anchor="middle" font-style="italic" >only the mailbox</text>
+<polyline points="204.0,346.0 309.0,346.0" fill="none" stroke="#1F2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><polygon points="314.0,346.0 305.2,350.7 308.5,346.0 305.2,341.3" fill="#1F2937"/>
+<text x="259.0" y="334" font-size="13" font-weight="700" fill="#1F2937" text-anchor="middle" >idea committed</text>
+<rect x="610" y="174" width="186" height="362" rx="14" fill="#DCE5F7" stroke="none" stroke-width="0" />
+<rect x="606" y="168" width="186" height="362" rx="14" fill="#fff" stroke="#1E3A8A" stroke-width="2" />
+<path d="M606,182 a14,14 0 0 1 14,-14 h158 a14,14 0 0 1 14,14 v44 h-186 z" fill="#1E3A8A"/>
+<rect x="631.8" y="184.2" width="4.4" height="5.0" rx="1.5" fill="#fff" transform="rotate(0 634 197)"/><rect x="631.8" y="184.2" width="4.4" height="5.0" rx="1.5" fill="#fff" transform="rotate(45 634 197)"/><rect x="631.8" y="184.2" width="4.4" height="5.0" rx="1.5" fill="#fff" transform="rotate(90 634 197)"/><rect x="631.8" y="184.2" width="4.4" height="5.0" rx="1.5" fill="#fff" transform="rotate(135 634 197)"/><rect x="631.8" y="184.2" width="4.4" height="5.0" rx="1.5" fill="#fff" transform="rotate(180 634 197)"/><rect x="631.8" y="184.2" width="4.4" height="5.0" rx="1.5" fill="#fff" transform="rotate(225 634 197)"/><rect x="631.8" y="184.2" width="4.4" height="5.0" rx="1.5" fill="#fff" transform="rotate(270 634 197)"/><rect x="631.8" y="184.2" width="4.4" height="5.0" rx="1.5" fill="#fff" transform="rotate(315 634 197)"/><circle cx="634" cy="197" r="10" fill="#fff"/><circle cx="634" cy="197" r="4.2" fill="#1E3A8A"/>
+<text x="656" y="194" font-size="17" font-weight="700" fill="#fff" text-anchor="start" >Engine</text>
+<text x="656" y="213" font-size="12" font-weight="400" fill="#C7D5F5" text-anchor="start" >on your computer</text>
+<rect x="624" y="240" width="136" height="21" rx="10.5" fill="#EEF3FE" stroke="#B8C9F0" stroke-width="1.2" />
+<text x="692.0" y="255" font-size="11.5" font-weight="400" fill="#1E3A8A" text-anchor="middle" >Intake</text>
+<rect x="624" y="267" width="136" height="21" rx="10.5" fill="#EEF3FE" stroke="#B8C9F0" stroke-width="1.2" />
+<text x="692.0" y="282" font-size="11.5" font-weight="400" fill="#1E3A8A" text-anchor="middle" >Shape</text>
+<line x1="692.0" y1="261" x2="692.0" y2="267" stroke="#9DB2E6" stroke-width="1.5"/>
+<rect x="624" y="294" width="136" height="21" rx="10.5" fill="#FDF1DC" stroke="#C26A06" stroke-width="1.2" />
+<text x="692.0" y="309" font-size="11.5" font-weight="700" fill="#C26A06" text-anchor="middle" >Approve spec</text>
+<line x1="692.0" y1="288" x2="692.0" y2="294" stroke="#9DB2E6" stroke-width="1.5"/>
+<rect x="624" y="321" width="136" height="21" rx="10.5" fill="#EEF3FE" stroke="#B8C9F0" stroke-width="1.2" />
+<text x="692.0" y="336" font-size="11.5" font-weight="400" fill="#1E3A8A" text-anchor="middle" >Plan</text>
+<line x1="692.0" y1="315" x2="692.0" y2="321" stroke="#9DB2E6" stroke-width="1.5"/>
+<rect x="624" y="348" width="136" height="21" rx="10.5" fill="#EEF3FE" stroke="#B8C9F0" stroke-width="1.2" />
+<text x="692.0" y="363" font-size="11.5" font-weight="400" fill="#1E3A8A" text-anchor="middle" >Build</text>
+<line x1="692.0" y1="342" x2="692.0" y2="348" stroke="#9DB2E6" stroke-width="1.5"/>
+<rect x="624" y="375" width="136" height="21" rx="10.5" fill="#EEF3FE" stroke="#B8C9F0" stroke-width="1.2" />
+<text x="692.0" y="390" font-size="11.5" font-weight="400" fill="#1E3A8A" text-anchor="middle" >Checks</text>
+<line x1="692.0" y1="369" x2="692.0" y2="375" stroke="#9DB2E6" stroke-width="1.5"/>
+<rect x="624" y="402" width="136" height="21" rx="10.5" fill="#EEF3FE" stroke="#B8C9F0" stroke-width="1.2" />
+<text x="692.0" y="417" font-size="11.5" font-weight="400" fill="#1E3A8A" text-anchor="middle" >Taste review</text>
+<line x1="692.0" y1="396" x2="692.0" y2="402" stroke="#9DB2E6" stroke-width="1.5"/>
+<rect x="624" y="429" width="136" height="21" rx="10.5" fill="#FDF1DC" stroke="#C26A06" stroke-width="1.2" />
+<text x="692.0" y="444" font-size="11.5" font-weight="700" fill="#C26A06" text-anchor="middle" >Approve result</text>
+<line x1="692.0" y1="423" x2="692.0" y2="429" stroke="#9DB2E6" stroke-width="1.5"/>
+<rect x="624" y="456" width="136" height="21" rx="10.5" fill="#EEF3FE" stroke="#B8C9F0" stroke-width="1.2" />
+<text x="692.0" y="471" font-size="11.5" font-weight="400" fill="#1E3A8A" text-anchor="middle" >Learn / Deliver</text>
+<line x1="692.0" y1="450" x2="692.0" y2="456" stroke="#9DB2E6" stroke-width="1.5"/>
+<path d="M762,412.5 C784,412.5 784,358.5 765,358.5" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"/><polygon points="762.0,358.5 769.1,354.7 766.4,358.5 769.1,362.3" fill="#2563EB"/>
+<path d="M628,490.6 v18.8 a10.0,3.5999999999999996 0 0 0 20,0 v-18.8" fill="#EEF3FE" stroke="#1E3A8A" stroke-width="1.5"/><ellipse cx="638.0" cy="490.6" rx="10.0" ry="3.5999999999999996" fill="#EEF3FE" stroke="#1E3A8A" stroke-width="1.5"/><path d="M628,500.0 a10.0,3.5999999999999996 0 0 0 20,0" fill="none" stroke="#1E3A8A" stroke-width="1.2"/>
+<text x="658" y="498" font-size="11.5" font-weight="400" fill="#5B6472" text-anchor="start" >progress saved</text>
+<text x="658" y="513" font-size="11.5" font-weight="400" fill="#5B6472" text-anchor="start" >after every stage</text>
+<polyline points="494.0,346.0 597.0,346.0" fill="none" stroke="#1F2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><polygon points="602.0,346.0 593.2,350.7 596.5,346.0 593.2,341.3" fill="#1F2937"/>
+<text x="548.0" y="316" font-size="13" font-weight="700" fill="#1F2937" text-anchor="middle" >engine pulls</text>
+<text x="548.0" y="334" font-size="13" font-weight="700" fill="#1F2937" text-anchor="middle" >new ideas</text>
+<rect x="872" y="208" width="136" height="110" rx="8" fill="#1F2937" stroke="none" stroke-width="0" />
+<rect x="878" y="214" width="124" height="98" rx="3" fill="#fff" stroke="none" stroke-width="0" />
+<path d="M929.0,318 h22 l5,20 h-32 z" fill="#4B5563"/>
+<rect x="910.0" y="337" width="60" height="6" rx="3" fill="#4B5563" stroke="none" stroke-width="0" />
+<rect x="878" y="214" width="124" height="13" fill="#E5E7EB"/>
+<circle cx="887" cy="220.5" r="2.8" fill="#EF8A7A"/>
+<circle cx="896" cy="220.5" r="2.8" fill="#F2C46B"/>
+<circle cx="905" cy="220.5" r="2.8" fill="#7FCB9A"/>
+<rect x="878" y="227" width="22" height="85" fill="#EEF3FE"/>
+<rect x="883" y="236" width="12" height="5" rx="2.5" fill="#B8C9F0" stroke="none" stroke-width="0" />
+<rect x="883" y="250" width="12" height="5" rx="2.5" fill="#B8C9F0" stroke="none" stroke-width="0" />
+<rect x="883" y="264" width="12" height="5" rx="2.5" fill="#B8C9F0" stroke="none" stroke-width="0" />
+<rect x="883" y="278" width="12" height="5" rx="2.5" fill="#B8C9F0" stroke="none" stroke-width="0" />
+<polyline points="916,248 940,248 964,248 988,248" fill="none" stroke="#9DB2E6" stroke-width="2"/>
+<circle cx="916" cy="248" r="6" fill="#2563EB"/>
+<circle cx="940" cy="248" r="6" fill="#2563EB"/>
+<circle cx="964" cy="248" r="6" fill="#C26A06"/>
+<circle cx="988" cy="248" r="6" fill="#D1D5DB"/>
+<rect x="908" y="266" width="86" height="6" rx="3" fill="#E5E7EB" stroke="none" stroke-width="0" />
+<rect x="908" y="277" width="60" height="6" rx="3" fill="#E5E7EB" stroke="none" stroke-width="0" />
+<rect x="936" y="289" width="58" height="16" rx="8" fill="#C26A06" stroke="none" stroke-width="0" />
+<text x="965" y="301" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" >Approve</text>
+<text x="940.0" y="380" font-size="15" font-weight="700" fill="#1F2937" text-anchor="middle" >Desktop app</text>
+<text x="940.0" y="399" font-size="12.5" font-weight="400" fill="#5B6472" text-anchor="middle" >runs, approvals, rules</text>
+<polyline points="803.0,270.0 863.0,270.0" fill="none" stroke="#C26A06" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><polygon points="868.0,270.0 859.2,274.7 862.5,270.0 859.2,265.3" fill="#C26A06"/><polygon points="798.0,270.0 806.8,265.3 803.5,270.0 806.8,274.7" fill="#C26A06"/>
+<text x="835.0" y="240" font-size="12.5" font-weight="700" fill="#C26A06" text-anchor="middle" >live events,</text>
+<text x="835.0" y="257" font-size="12.5" font-weight="700" fill="#C26A06" text-anchor="middle" >approvals</text>
+<path d="M1052,440 a6,6 0 0 1 6,-6 h28 l8,9 h52 a6,6 0 0 1 6,6 v62 a6,6 0 0 1 -6,6 h-88 a6,6 0 0 1 -6,-6 z" fill="#047857"/>
+<path d="M1052,454 h100 v52 a6,6 0 0 1 -6,6 h-88 a6,6 0 0 1 -6,-6 z" fill="#0B9A70"/>
+<g transform="translate(1096,482) scale(0.95)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M0,-12 V12"/><path d="M14,-6 C14,4 0,2 0,10"/><circle cx="0" cy="-14" r="3.6" fill="#fff"/><circle cx="0" cy="14" r="3.6" fill="#fff"/><circle cx="14" cy="-8" r="3.6" fill="#fff"/></g>
+<text x="1102" y="538" font-size="15" font-weight="700" fill="#1F2937" text-anchor="middle" >Built app</text>
+<text x="1102" y="557" font-size="12.5" font-weight="400" fill="#5B6472" text-anchor="middle" >a git repository</text>
+<text x="1102" y="574" font-size="12.5" font-weight="400" fill="#5B6472" text-anchor="middle" >in its workspace</text>
+<polyline points="798.0,478.0 1039.0,478.0" fill="none" stroke="#047857" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><polygon points="1044.0,478.0 1035.2,482.7 1038.5,478.0 1035.2,473.3" fill="#047857"/>
+<text x="930" y="467" font-size="13" font-weight="700" fill="#047857" text-anchor="middle" >the result</text>
+<line x1="40" y1="608" x2="1148" y2="608" stroke="#CBD5E1" stroke-width="1.2"/>
+<circle cx="53" cy="641" r="13" fill="#2563EB"/>
+<text x="53" y="646" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="78" y="646" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >Speak an idea into the phone app. It is saved as a short note in your</text><text x="78" y="667" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >ideas repository.</text>
+<circle cx="53" cy="703" r="13" fill="#2563EB"/>
+<text x="53" y="708" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="78" y="708" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >GitHub is only the mailbox. The engine on your computer pulls new</text><text x="78" y="729" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >ideas from it.</text>
+<circle cx="53" cy="765" r="13" fill="#2563EB"/>
+<text x="53" y="770" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="78" y="770" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >The engine shapes the idea into a spec and asks at most three</text><text x="78" y="791" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >questions. Nothing is built until you approve the spec.</text>
+<circle cx="629" cy="641" r="13" fill="#2563EB"/>
+<text x="629" y="646" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >4</text>
+<text x="654" y="646" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >A coding agent builds the app. Checks run, and a reviewer compares</text><text x="654" y="667" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >the result with your approved taste rules.</text>
+<circle cx="629" cy="703" r="13" fill="#2563EB"/>
+<text x="629" y="708" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >5</text>
+<text x="654" y="708" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >You accept the result, or correct it and say why. The correction</text><text x="654" y="729" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >becomes a proposed rule, used only after you approve it.</text>
+<circle cx="629" cy="765" r="13" fill="#2563EB"/>
+<text x="629" y="770" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >6</text>
+<text x="654" y="770" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >Everything runs on your computer. Keys never leave the engine, and</text><text x="654" y="791" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start" >nothing is pushed without your approval.</text>
+</svg>

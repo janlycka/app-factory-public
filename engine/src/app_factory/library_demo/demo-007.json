@@ -1,0 +1,36 @@
+{
+  "id": "demo-007",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Trip packing checklist",
+  "request": "Before every trip I make the same packing list. I want a checklist from a template, beach or city or hiking, that I can tick while packing.",
+  "spec": "A single-page packing checklist built from templates. The user picks a trip type: beach, city or hiking. Each type starts from a fixed list of items grouped into clothes, toiletries, documents and gear, and the user can add or remove items for this trip. Items are ticked while packing; a counter shows packed out of total. The user can save the current list as their own version of the template so the next trip of that type starts from it. Templates and the current trip are kept in the browser. A reset button unticks everything for the next trip. No outside requests.",
+  "said": [
+    "the same list every trip",
+    "templates: beach, city, hiking",
+    "tick while packing"
+  ],
+  "implied": [
+    "items can be added or removed",
+    "a count of what is packed",
+    "changes to a template are kept"
+  ],
+  "criteria": [
+    "choosing hiking loads the hiking items",
+    "an item can be added to the current trip",
+    "the counter shows packed out of total",
+    "reset unticks every item"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js",
+    "templates.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-08T08:45:00Z"
+}

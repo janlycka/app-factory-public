@@ -1,0 +1,40 @@
+{
+  "id": "demo-016",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Times tables practice",
+  "request": "My daughter is learning times tables. A game that asks her random multiplication questions and shows her score, maybe only the tables she picks.",
+  "spec": "A single-page practice game for multiplication tables, for a primary school child. The child picks which tables to practise (1 to 10, any combination). A round has 20 questions such as \"7 × 8 = ?\" with a large number input and a big check button. A correct answer shows a green tick and moves on; a wrong one shows the right answer for two seconds. At the end the page shows the score out of 20 and lists the questions answered wrongly so they can be practised again. Large friendly text, no timer pressure by default, optional timer. No outside requests.",
+  "said": [
+    "random multiplication questions",
+    "show the score",
+    "choose which tables"
+  ],
+  "implied": [
+    "for a young child",
+    "show the right answer when wrong",
+    "practise the mistakes again"
+  ],
+  "criteria": [
+    "only the chosen tables appear in questions",
+    "a round has 20 questions",
+    "a wrong answer shows the right answer",
+    "the end screen lists the wrong questions"
+  ],
+  "corrections": [
+    {
+      "correction": "Turn the timer off by default.",
+      "reason": "The timer made her anxious and she stopped playing."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": "Table picker as a row of numbered toggle buttons; a big question in the middle with the answer box under it; score in the top corner.",
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-17T16:15:00Z"
+}

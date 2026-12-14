@@ -1,0 +1,33 @@
+{
+  "id": "demo-010",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Essay word counter",
+  "request": "I need to keep my essays under a word limit. A box to paste text into that shows words, and goes red when I'm over the limit I set.",
+  "spec": "A single-page word counter for essays. A large text area takes pasted or typed text. Above it the page shows the word count, the character count with and without spaces, and the number of paragraphs, all updated as the user types. The user can set a word limit; the word count turns red when it is over the limit and shows how many words to cut. Words are counted by splitting on whitespace; hyphenated words count as one. The text is kept in the browser so a reload does not lose it. No outside requests.",
+  "said": [
+    "paste text and see words",
+    "a limit that turns red when over"
+  ],
+  "implied": [
+    "counts update while typing",
+    "the text is not lost on reload",
+    "how many words to cut"
+  ],
+  "criteria": [
+    "typing three words shows a word count of 3",
+    "the count turns red above the set limit",
+    "the page shows how many words are over",
+    "the text survives a reload"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-11T13:25:00Z"
+}

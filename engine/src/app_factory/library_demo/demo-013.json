@@ -1,0 +1,43 @@
+{
+  "id": "demo-013",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "CSV column cleaner",
+  "request": "Our member list CSV is a mess: extra spaces, names in capitals, duplicate rows. I want to load it, clean it and save a tidy CSV.",
+  "spec": "A single-page tool that cleans a CSV file and saves a new one. The user opens a local CSV; nothing leaves the computer. The page lists the columns with a set of cleaning steps for each: trim spaces, fix capitalisation (Title Case, lower case, upper case), remove empty rows and remove duplicate rows (all columns or chosen ones). A preview shows the first 20 rows before and after. A summary says how many cells were changed and how many rows removed. A save button downloads the cleaned file with the same separator. No outside requests.",
+  "said": [
+    "extra spaces",
+    "names in capitals",
+    "duplicate rows",
+    "save a tidy CSV"
+  ],
+  "implied": [
+    "see the result before saving",
+    "the file stays local",
+    "choose which columns to clean"
+  ],
+  "criteria": [
+    "trim removes spaces at the start and end of cells",
+    "Title Case turns ANNA NOVAK into Anna Novak",
+    "duplicate rows are removed and counted",
+    "the saved file has the same separator as the input"
+  ],
+  "corrections": [
+    {
+      "correction": "Duplicates should be judged on chosen columns, not only on whole rows.",
+      "reason": "The same person appeared twice with a different joining date."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": "File picker at the top; a list of columns with cleaning options on the left; before and after previews side by side on the right; save button under the previews.",
+  "files": [
+    "index.html",
+    "app.js",
+    "clean.js",
+    "csv.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-14T15:30:00Z"
+}

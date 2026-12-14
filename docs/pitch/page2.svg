@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1123" height="794" viewBox="0 0 1123 794" font-family="Noto Sans">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#14213D"/>
+    </marker>
+    <marker id="ahTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2F7D74"/>
+    </marker>
+    <marker id="ahBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2D6CDF"/>
+    </marker>
+  </defs>
+
+  <!-- page and header -->
+  <rect width="1123" height="794" fill="#F4F6FA"/>
+  <rect width="1123" height="80" fill="#14213D"/>
+  <text x="40" y="46" font-size="28" font-weight="bold" fill="#FFFFFF">App Factory: architecture</text>
+  <text x="40" y="68" font-size="13" fill="#C5CEDF">One engine on your computer runs each idea through a fixed graph of stages. The apps are its clients; GitHub and the model provider are the only outside services.</text>
+
+  <!-- ===== outside: phone, GitHub, model provider ===== -->
+  <rect x="40" y="92" width="196" height="86" rx="10" fill="#FFFFFF" stroke="#8C96AA" stroke-width="1.2"/>
+  <rect x="52" y="102" width="12" height="20" rx="3" fill="none" stroke="#14213D" stroke-width="1.8"/>
+  <text x="72" y="117" font-size="13" font-weight="bold" fill="#14213D">Phone app</text>
+  <text x="52" y="137" font-size="11" fill="#18202F">speech to text on the phone</text>
+  <text x="52" y="152" font-size="11" fill="#18202F">a model writes a name and pitch</text>
+  <text x="52" y="167" font-size="11" fill="#555E70">Flutter, Android</text>
+
+  <line x1="238" y1="134" x2="326" y2="134" stroke="#14213D" stroke-width="1.8" marker-end="url(#ah)"/>
+  <text x="282" y="126" font-size="11" fill="#18202F" text-anchor="middle">one commit</text>
+  <text x="282" y="150" font-size="11" fill="#18202F" text-anchor="middle">per idea</text>
+
+  <rect x="330" y="92" width="248" height="86" rx="10" fill="#E9ECF2" stroke="#8C96AA" stroke-width="1.2"/>
+  <text x="346" y="117" font-size="13" font-weight="bold" fill="#14213D">GitHub</text>
+  <text x="404" y="117" font-size="11" fill="#555E70">your ideas repo, REST API</text>
+  <text x="346" y="137" font-size="11" fill="#18202F">ideas.db: one row per idea</text>
+  <text x="346" y="152" font-size="11" fill="#18202F">one spec file per idea</text>
+  <text x="346" y="167" font-size="11" fill="#18202F">icons of delivered apps</text>
+
+  <path d="M668 178 H852 C884 178 886 136 858 130 C858 106 822 94 800 106 C788 88 744 88 730 108 C706 98 676 110 680 130 C650 134 642 178 668 178 Z" fill="#E9ECF2" stroke="#8C96AA" stroke-width="1.2"/>
+  <text x="764" y="132" font-size="13" font-weight="bold" fill="#14213D" text-anchor="middle">Model provider</text>
+  <text x="764" y="150" font-size="11" fill="#18202F" text-anchor="middle">OpenRouter, Anthropic, OpenAI</text>
+  <text x="764" y="165" font-size="11" fill="#18202F" text-anchor="middle">or an OpenAI-compatible server</text>
+
+  <text x="904" y="112" font-size="12" font-weight="bold" fill="#14213D">GitHub is the mailbox.</text>
+  <text x="904" y="130" font-size="11" fill="#555E70">The phone and the computer</text>
+  <text x="904" y="145" font-size="11" fill="#555E70">never talk directly, and no</text>
+  <text x="904" y="160" font-size="11" fill="#555E70">server is rented.</text>
+
+  <!-- ===== your computer ===== -->
+  <rect x="30" y="192" width="1063" height="522" rx="18" fill="none" stroke="#14213D" stroke-width="1.6" stroke-dasharray="9 5"/>
+  <rect x="46" y="181" width="176" height="22" rx="11" fill="#14213D"/>
+  <text x="134" y="196" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Your computer: all local</text>
+
+  <!-- desktop app -->
+  <rect x="46" y="262" width="150" height="206" rx="10" fill="#FFFFFF" stroke="#8C96AA" stroke-width="1.2"/>
+  <rect x="58" y="274" width="22" height="16" rx="2" fill="none" stroke="#14213D" stroke-width="1.6"/>
+  <line x1="58" y1="279" x2="80" y2="279" stroke="#14213D" stroke-width="1.6"/>
+  <text x="88" y="287" font-size="13" font-weight="bold" fill="#14213D">Desktop app</text>
+  <text x="58" y="306" font-size="11" fill="#555E70">Flutter, Linux</text>
+  <text x="58" y="330" font-size="11" fill="#18202F">approve spec and result</text>
+  <text x="58" y="348" font-size="11" fill="#18202F">Inbox: proposed rules</text>
+  <text x="58" y="366" font-size="11" fill="#18202F">Rulebook and Apps</text>
+  <text x="58" y="384" font-size="11" fill="#18202F">runs, live diagram, trace</text>
+  <text x="58" y="402" font-size="11" fill="#18202F">setup checklist, settings</text>
+  <text x="58" y="426" font-size="11" fill="#555E70">runs no agent itself;</text>
+  <text x="58" y="441" font-size="11" fill="#555E70">only talks to the engine</text>
+
+  <!-- approvals after delivery -->
+  <rect x="46" y="484" width="150" height="214" rx="10" fill="#F2F9F8" stroke="#2F7D74" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="58" y="507" font-size="13" font-weight="bold" fill="#14213D">After delivery</text>
+  <text x="58" y="525" font-size="11" fill="#2F7D74">each step needs its</text>
+  <text x="58" y="540" font-size="11" fill="#2F7D74">own approval:</text>
+  <circle cx="62" cy="561" r="3" fill="#2F7D74"/>
+  <text x="70" y="565" font-size="11" fill="#18202F">mark the idea done</text>
+  <text x="70" y="580" font-size="11" fill="#555E70">one commit to GitHub</text>
+  <circle cx="62" cy="601" r="3" fill="#2F7D74"/>
+  <text x="70" y="605" font-size="11" fill="#18202F">install a phone app</text>
+  <text x="70" y="620" font-size="11" fill="#555E70">on your phone</text>
+  <circle cx="62" cy="641" r="3" fill="#2F7D74"/>
+  <text x="70" y="645" font-size="11" fill="#18202F">push or publish it</text>
+  <text x="58" y="676" font-size="11" font-weight="bold" fill="#14213D">Nothing leaves by itself.</text>
+
+  <!-- ===== engine ===== -->
+  <rect x="228" y="210" width="850" height="494" rx="14" fill="#FFFFFF" fill-opacity="0.6" stroke="#14213D" stroke-width="2"/>
+  <rect x="244" y="199" width="190" height="22" rx="11" fill="#14213D"/>
+  <text x="339" y="214" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Engine · Python, one process</text>
+
+  <!-- desktop to API -->
+  <line x1="198" y1="290" x2="242" y2="290" stroke="#14213D" stroke-width="1.8" marker-end="url(#ah)"/>
+  <line x1="242" y1="322" x2="198" y2="322" stroke="#14213D" stroke-width="1.8" marker-end="url(#ah)"/>
+
+  <!-- arrows from outside into the engine -->
+  <line x1="462" y1="180" x2="462" y2="258" stroke="#14213D" stroke-width="1.8" marker-end="url(#ah)"/>
+  <text x="454" y="242" font-size="11" fill="#18202F" text-anchor="end">new ideas</text>
+  <line x1="500" y1="260" x2="500" y2="182" stroke="#2F7D74" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ahTeal)"/>
+  <text x="508" y="242" font-size="11" fill="#18202F">marked done, if approved</text>
+  <line x1="656" y1="182" x2="656" y2="258" stroke="#14213D" stroke-width="1.8" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <text x="664" y="242" font-size="11" fill="#18202F">each key only to its own host</text>
+
+  <!-- keys zone -->
+  <rect x="402" y="254" width="472" height="92" rx="12" fill="#F7F8FB" stroke="#8C96AA" stroke-width="1.3" stroke-dasharray="5 4"/>
+
+  <!-- interfaces row -->
+  <rect x="244" y="262" width="150" height="74" rx="8" fill="#FFFFFF" stroke="#8C96AA" stroke-width="1.2"/>
+  <text x="256" y="281" font-size="12" font-weight="bold" fill="#14213D">Local HTTP API</text>
+  <text x="256" y="297" font-size="11" fill="#18202F">FastAPI, 127.0.0.1 only</text>
+  <text x="256" y="312" font-size="11" fill="#18202F">a token on every call</text>
+  <text x="256" y="327" font-size="11" fill="#18202F">live events (SSE)</text>
+
+  <rect x="410" y="262" width="150" height="74" rx="8" fill="#FFFFFF" stroke="#8C96AA" stroke-width="1.2"/>
+  <text x="422" y="281" font-size="12" font-weight="bold" fill="#14213D">Ideas intake</text>
+  <text x="422" y="297" font-size="11" fill="#18202F">reads ideas.db, specs</text>
+  <text x="422" y="312" font-size="11" fill="#18202F">GET only; marks an</text>
+  <text x="422" y="327" font-size="11" fill="#18202F">idea done, if approved</text>
+
+  <rect x="576" y="262" width="160" height="74" rx="8" fill="#FFFFFF" stroke="#8C96AA" stroke-width="1.2"/>
+  <text x="588" y="281" font-size="12" font-weight="bold" fill="#14213D">Model entry point</text>
+  <text x="588" y="297" font-size="11" fill="#18202F">every model call: one door</text>
+  <text x="588" y="312" font-size="11" fill="#18202F">a deadline, its cost booked</text>
+  <text x="588" y="327" font-size="11" fill="#18202F">unknown cost = worst case</text>
+
+  <path d="M752 266 h106 a4 4 0 0 1 4 4 v62 a4 4 0 0 1 -4 4 h-106 a4 4 0 0 1 -4 -4 v-62 a4 4 0 0 1 4 -4 z" fill="#FFFFFF" stroke="#8C96AA" stroke-width="1.2"/>
+  <text x="760" y="284" font-size="12" font-weight="bold" fill="#14213D">Keys (.env)</text>
+  <text x="760" y="300" font-size="11" fill="#18202F">never in git,</text>
+  <text x="760" y="314" font-size="11" fill="#18202F">unreadable from</text>
+  <text x="760" y="328" font-size="11" fill="#18202F">any workspace</text>
+  <rect x="764" y="338" width="104" height="17" rx="8.5" fill="#555E70"/>
+  <rect x="772" y="344" width="7" height="6" rx="1" fill="#FFFFFF"/>
+  <path d="M773.5 344 v-2 a2 2 0 0 1 4 0 v2" fill="none" stroke="#FFFFFF" stroke-width="1.1"/>
+  <text x="784" y="350" font-size="11" fill="#FFFFFF">keys stay here</text>
+
+  <rect x="882" y="262" width="184" height="74" rx="8" fill="#E9ECF2" stroke="#8C96AA" stroke-width="1.2"/>
+  <text x="894" y="281" font-size="12" font-weight="bold" fill="#14213D">Outside builder (optional)</text>
+  <text x="894" y="297" font-size="11" fill="#18202F">OpenCode or Claude Code:</text>
+  <text x="894" y="312" font-size="11" fill="#18202F">own process, own models,</text>
+  <text x="894" y="327" font-size="11" fill="#18202F">no engine keys</text>
+
+  <!-- interface to inside -->
+  <line x1="319" y1="338" x2="319" y2="354" stroke="#14213D" stroke-width="1.8" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <line x1="485" y1="338" x2="485" y2="354" stroke="#14213D" stroke-width="1.8" marker-end="url(#ah)"/>
+  <line x1="640" y1="338" x2="640" y2="354" stroke="#14213D" stroke-width="1.8" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <line x1="1040" y1="338" x2="1040" y2="354" stroke="#14213D" stroke-width="1.8" marker-end="url(#ah)"/>
+
+  <!-- ===== stage graph ===== -->
+  <rect x="240" y="356" width="426" height="260" rx="12" fill="#FFFFFF" stroke="#B9C1D0" stroke-width="1.2"/>
+  <text x="254" y="374" font-size="12" font-weight="bold" fill="#14213D">Stage graph (LangGraph)</text>
+
+  <!-- adjust loop -->
+  <path d="M535 405 C535 388 466 388 466 406" fill="none" stroke="#2D6CDF" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ahBlue)"/>
+  <text x="500" y="387" font-size="11" fill="#2D6CDF" text-anchor="middle">adjust</text>
+
+  <g font-size="11" text-anchor="middle">
+    <!-- row 1 -->
+    <rect x="258" y="408" width="68" height="28" rx="7" fill="#EEF1F6" stroke="#B9C1D0"/><text x="292" y="426" fill="#18202F">Intake</text>
+    <rect x="341" y="408" width="68" height="28" rx="7" fill="#EEF1F6" stroke="#B9C1D0"/><text x="375" y="426" fill="#18202F">Shape</text>
+    <rect x="424" y="408" width="68" height="28" rx="7" fill="#EEF1F6" stroke="#B9C1D0"/><text x="458" y="426" fill="#18202F">Layouts</text>
+    <path d="M515 405 H567 L575 422 L567 439 H515 L507 422 Z" fill="#2F7D74"/>
+    <text x="541" y="419" fill="#FFFFFF" font-weight="bold">Approve</text><text x="541" y="432" fill="#FFFFFF" font-weight="bold">spec</text>
+    <rect x="590" y="408" width="68" height="28" rx="7" fill="#EEF1F6" stroke="#B9C1D0"/><text x="624" y="426" fill="#18202F">Plan</text>
+    <!-- row 2, right to left -->
+    <rect x="590" y="492" width="68" height="28" rx="7" fill="#FFFFFF" stroke="#8C96AA" stroke-dasharray="4 3"/><text x="624" y="510" fill="#18202F">Tests</text>
+    <rect x="507" y="492" width="68" height="28" rx="7" fill="#E4ECFB" stroke="#2D6CDF" stroke-width="1.4"/><text x="541" y="510" fill="#14213D" font-weight="bold">Build</text>
+    <rect x="424" y="492" width="68" height="28" rx="7" fill="#EEF1F6" stroke="#B9C1D0"/><text x="458" y="510" fill="#18202F">Checks</text>
+    <rect x="341" y="492" width="68" height="28" rx="7" fill="#FFFFFF" stroke="#8C96AA" stroke-dasharray="4 3"/><text x="375" y="510" fill="#18202F">Icon</text>
+    <rect x="258" y="492" width="68" height="28" rx="7" fill="#EEF1F6" stroke="#B9C1D0"/><text x="292" y="510" fill="#18202F">Review</text>
+    <!-- row 3 -->
+    <path d="M266 557 H318 L326 574 L318 591 H266 L258 574 Z" fill="#2F7D74"/>
+    <text x="292" y="571" fill="#FFFFFF" font-weight="bold">Approve</text><text x="292" y="584" fill="#FFFFFF" font-weight="bold">result</text>
+    <rect x="341" y="560" width="68" height="28" rx="7" fill="#EEF1F6" stroke="#B9C1D0"/><text x="375" y="578" fill="#18202F">Learn</text>
+    <rect x="424" y="560" width="68" height="28" rx="7" fill="#EEF1F6" stroke="#B9C1D0"/><text x="458" y="578" fill="#18202F">Deliver</text>
+    <rect x="590" y="560" width="68" height="28" rx="14" fill="#E9ECF2" stroke="#8C96AA"/><text x="624" y="578" fill="#555E70">Stopped</text>
+  </g>
+  <!-- stage arrows -->
+  <g stroke="#14213D" stroke-width="1.4" fill="none" marker-end="url(#ah)">
+    <line x1="326" y1="422" x2="339" y2="422"/>
+    <line x1="409" y1="422" x2="422" y2="422"/>
+    <line x1="492" y1="422" x2="505" y2="422"/>
+    <line x1="575" y1="422" x2="588" y2="422"/>
+    <line x1="624" y1="436" x2="624" y2="490"/>
+    <line x1="590" y1="506" x2="577" y2="506"/>
+    <line x1="507" y1="506" x2="494" y2="506"/>
+    <line x1="424" y1="506" x2="411" y2="506"/>
+    <line x1="341" y1="506" x2="328" y2="506"/>
+    <line x1="292" y1="520" x2="292" y2="555"/>
+    <line x1="326" y1="574" x2="339" y2="574"/>
+    <line x1="409" y1="574" x2="422" y2="574"/>
+  </g>
+  <!-- fix round loop -->
+  <path d="M300 492 C300 466 535 466 535 490" fill="none" stroke="#2D6CDF" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ahBlue)"/>
+  <text x="418" y="464" font-size="11" fill="#2D6CDF" text-anchor="middle">fix round, at most 2</text>
+  <!-- accept -->
+  <path d="M318 560 C330 540 450 540 458 558" fill="none" stroke="#14213D" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="388" y="538" font-size="11" fill="#18202F" text-anchor="middle">accept</text>
+  <text x="333" y="604" font-size="11" fill="#18202F" text-anchor="middle">correct</text>
+  <text x="624" y="550" font-size="11" fill="#555E70" text-anchor="middle">reject or cap</text>
+
+  <!-- build to the builder -->
+  <path d="M560 520 V626 H880" fill="none" stroke="#14213D" stroke-width="1.8" marker-end="url(#ah)"/>
+  <!-- learn loop -->
+  <line x1="375" y1="588" x2="375" y2="636" stroke="#2D6CDF" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ahBlue)"/>
+  <path d="M250 646 V506 H256" fill="none" stroke="#2D6CDF" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ahBlue)"/>
+  <line x1="458" y1="588" x2="458" y2="636" stroke="#14213D" stroke-width="1.4" marker-end="url(#ah)"/>
+
+  <!-- stores under the graph -->
+  <g>
+    <path d="M240 646 V692 A85 8 0 0 0 410 692 V646" fill="#E4ECFB" stroke="#2D6CDF" stroke-width="1.2"/>
+    <ellipse cx="325" cy="646" rx="85" ry="8" fill="#F4F8FF" stroke="#2D6CDF" stroke-width="1.2"/>
+    <text x="325" y="670" font-size="12" font-weight="bold" fill="#14213D" text-anchor="middle">Rulebook</text>
+    <text x="325" y="685" font-size="11" fill="#18202F" text-anchor="middle">only approved rules count</text>
+
+    <path d="M424 646 V692 A62 8 0 0 0 548 692 V646" fill="#E4ECFB" stroke="#2D6CDF" stroke-width="1.2"/>
+    <ellipse cx="486" cy="646" rx="62" ry="8" fill="#F4F8FF" stroke="#2D6CDF" stroke-width="1.2"/>
+    <text x="486" y="670" font-size="12" font-weight="bold" fill="#14213D" text-anchor="middle">Library</text>
+    <text x="486" y="685" font-size="11" fill="#18202F" text-anchor="middle">past builds</text>
+
+    <path d="M680 646 V692 A44 8 0 0 0 768 692 V646" fill="#E4ECFB" stroke="#2D6CDF" stroke-width="1.2"/>
+    <ellipse cx="724" cy="646" rx="44" ry="8" fill="#F4F8FF" stroke="#2D6CDF" stroke-width="1.2"/>
+    <text x="724" y="670" font-size="12" font-weight="bold" fill="#14213D" text-anchor="middle">Run record</text>
+    <text x="724" y="685" font-size="11" fill="#18202F" text-anchor="middle">events, costs</text>
+
+    <path d="M778 646 V692 A44 8 0 0 0 866 692 V646" fill="#E4ECFB" stroke="#2D6CDF" stroke-width="1.2"/>
+    <ellipse cx="822" cy="646" rx="44" ry="8" fill="#F4F8FF" stroke="#2D6CDF" stroke-width="1.2"/>
+    <text x="822" y="670" font-size="12" font-weight="bold" fill="#14213D" text-anchor="middle">Checkpoints</text>
+    <text x="822" y="685" font-size="11" fill="#18202F" text-anchor="middle">after each step</text>
+  </g>
+
+  <!-- guards -->
+  <rect x="680" y="356" width="186" height="256" rx="10" fill="#FFFFFF" stroke="#B9C1D0" stroke-width="1.2"/>
+  <text x="692" y="376" font-size="12" font-weight="bold" fill="#14213D">Guards: code, not a model</text>
+  <g font-size="11" fill="#18202F">
+    <text x="692" y="400" font-weight="bold" fill="#14213D">Caps</text>
+    <text x="692" y="414">steps, time, cost, retries;</text>
+    <text x="692" y="428">a cap stops the run, saved</text>
+    <text x="692" y="456" font-weight="bold" fill="#14213D">Loop and stall guard</text>
+    <text x="692" y="470">repeats, the same failure,</text>
+    <text x="692" y="484">no new criterion passing</text>
+    <text x="692" y="512" font-weight="bold" fill="#14213D">Done check</text>
+    <text x="692" y="526">the criteria decide, not</text>
+    <text x="692" y="540">the builder’s word</text>
+    <text x="692" y="568" font-weight="bold" fill="#14213D">Data, not orders</text>
+    <text x="692" y="582">idea, spec and file text</text>
+    <text x="692" y="596">cannot change the rules</text>
+  </g>
+
+  <!-- builder sandbox -->
+  <rect x="882" y="356" width="184" height="338" rx="12" fill="#F6F9FF" stroke="#2D6CDF" stroke-width="1.5" stroke-dasharray="7 4"/>
+  <text x="894" y="376" font-size="12" font-weight="bold" fill="#2D6CDF">Builder sandbox</text>
+  <text x="894" y="391" font-size="11" fill="#18202F">its own folder; no keys</text>
+
+  <rect x="894" y="402" width="160" height="66" rx="8" fill="#FFFFFF" stroke="#8C96AA" stroke-width="1.2"/>
+  <path d="M904 414 h10 l3 3 h13 v16 h-26 z" fill="#E4ECFB" stroke="#2D6CDF"/>
+  <text x="938" y="428" font-size="12" font-weight="bold" fill="#14213D">Workspace</text>
+  <text x="904" y="447" font-size="11" fill="#18202F">one git folder per app,</text>
+  <text x="904" y="461" font-size="11" fill="#18202F">delivered with a README</text>
+
+  <rect x="894" y="480" width="160" height="78" rx="8" fill="#FFFFFF" stroke="#8C96AA" stroke-width="1.2"/>
+  <text x="904" y="499" font-size="12" font-weight="bold" fill="#14213D">Checks (fixed list)</text>
+  <text x="904" y="516" font-size="11" fill="#18202F">web: headless browser</text>
+  <text x="904" y="531" font-size="11" fill="#18202F">phone: Flutter tools in</text>
+  <text x="904" y="546" font-size="11" fill="#18202F">a sandbox, an emulator</text>
+
+  <rect x="894" y="570" width="160" height="112" rx="8" fill="#FFFFFF" stroke="#2D6CDF" stroke-width="1.4"/>
+  <text x="904" y="589" font-size="12" font-weight="bold" fill="#14213D">Builder (a plug)</text>
+  <text x="904" y="606" font-size="11" fill="#18202F">built-in: list, read and</text>
+  <text x="904" y="621" font-size="11" fill="#18202F">write files, run a named</text>
+  <text x="904" y="636" font-size="11" fill="#18202F">check, nothing more</text>
+  <text x="904" y="656" font-size="11" fill="#555E70">or an outside builder,</text>
+  <text x="904" y="671" font-size="11" fill="#555E70">checked before and after</text>
+
+  <!-- ===== legend ===== -->
+  <rect x="30" y="726" width="1063" height="40" rx="10" fill="#FFFFFF" stroke="#D5DAE5"/>
+  <text x="44" y="750" font-size="12" font-weight="bold" fill="#14213D">Legend</text>
+  <g font-size="11" fill="#18202F">
+    <rect x="104" y="738" width="26" height="16" rx="4" fill="#FFFFFF" stroke="#8C96AA"/>
+    <text x="136" y="750">component</text>
+    <path d="M214 739 V753 A10 3 0 0 0 234 753 V739" fill="#E4ECFB" stroke="#2D6CDF"/>
+    <ellipse cx="224" cy="739" rx="10" ry="3" fill="#F4F8FF" stroke="#2D6CDF"/>
+    <text x="240" y="750">store</text>
+    <rect x="290" y="738" width="26" height="16" rx="4" fill="#E9ECF2" stroke="#8C96AA"/>
+    <text x="322" y="750">outside service</text>
+    <path d="M418 738 H434 L438 746 L434 754 H418 L414 746 Z" fill="#2F7D74"/>
+    <text x="444" y="750">you approve</text>
+    <rect x="522" y="738" width="26" height="16" rx="4" fill="#FFFFFF" stroke="#8C96AA" stroke-dasharray="3 2"/>
+    <text x="554" y="750">phone apps only</text>
+    <line x1="654" y1="746" x2="684" y2="746" stroke="#14213D" stroke-width="1.6" marker-end="url(#ah)"/>
+    <text x="690" y="750">data flow</text>
+    <line x1="752" y1="746" x2="782" y2="746" stroke="#2D6CDF" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ahBlue)"/>
+    <text x="788" y="750">loop</text>
+    <line x1="826" y1="746" x2="856" y2="746" stroke="#2F7D74" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ahTeal)"/>
+    <text x="862" y="750">after your approval</text>
+    <rect x="976" y="738" width="26" height="16" rx="4" fill="none" stroke="#14213D" stroke-dasharray="4 3"/>
+    <text x="1008" y="750">trust boundary</text>
+  </g>
+</svg>

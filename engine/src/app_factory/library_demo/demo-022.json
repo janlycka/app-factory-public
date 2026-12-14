@@ -1,0 +1,41 @@
+{
+  "id": "demo-022",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Repair job invoice maker",
+  "request": "I do small repair jobs and write invoices by hand. I want a page where I enter the work and parts and it gives me the totals with tax, ready to print.",
+  "spec": "A single-page invoice helper for a one-person repair business. The user fills in their own details once (stored in the browser), the customer's name and address, and line items with description, quantity and unit price. The page calculates line totals, the subtotal, tax at a configurable rate and the grand total, with two decimals. Invoice numbers count up automatically in the form year-number. A print button shows a clean printable layout without the form controls. Past invoices are kept in a list in the browser and can be reopened. No outside requests, no online payment.",
+  "said": [
+    "enter work and parts",
+    "totals with tax",
+    "ready to print"
+  ],
+  "implied": [
+    "own details entered once",
+    "invoice numbers count up",
+    "past invoices kept"
+  ],
+  "criteria": [
+    "two lines of 2 × 10.00 and 1 × 5.00 give a subtotal of 25.00",
+    "tax is applied at the set rate",
+    "the invoice number counts up from the last one",
+    "the print view hides the form controls"
+  ],
+  "corrections": [
+    {
+      "correction": "Put the due date on the invoice, 14 days after the issue date by default.",
+      "reason": "Customers asked when they had to pay."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": "Two columns on screen: the form on the left, a live invoice preview on the right; print shows only the preview.",
+  "files": [
+    "index.html",
+    "app.js",
+    "print.css",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-23T14:40:00Z"
+}

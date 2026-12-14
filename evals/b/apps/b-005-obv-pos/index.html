@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipe scaler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Recipe scaler</h1>
+    <p class="muted">Pancakes, scaled to the number of people you cook for.</p>
+    <form id="scale-form" class="scale">
+      <label for="servings">Servings</label>
+      <div class="row">
+        <input id="servings" type="number" min="1" max="40" step="1" required>
+        <button type="submit" class="primary">Scale recipe</button>
+      </div>
+      <label class="check"><input id="fractions" type="checkbox" checked> Show amounts as fractions</label>
+    </form>
+    <h2>Pancakes for <span id="count">4</span></h2>
+    <p id="hint" class="muted">Enter the number of servings to see the amounts.</p>
+    <ul id="ingredients" class="ingredients"></ul>
+    <h2>Method</h2>
+    <p>Whisk the flour, sugar and salt. Beat in the eggs and milk, then the butter. Cook thin rounds in a hot pan, about a minute a side.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

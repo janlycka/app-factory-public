@@ -1,0 +1,36 @@
+{
+  "id": "demo-012",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "CSV table viewer",
+  "request": "I get CSV exports from the shop system and want to look at them as a table, sort by a column and filter rows, without opening a spreadsheet.",
+  "spec": "A single-page viewer for CSV files. The user opens a local CSV file or drops it on the page; nothing is uploaded. The page detects the separator (comma, semicolon or tab) and whether the first row is a header, and shows the data as a table. Clicking a column header sorts by it, numbers as numbers and text alphabetically; clicking again reverses the order. A filter box above the table keeps only rows containing the typed text in any column. The row count shows matching rows out of all rows. Files up to about 50,000 rows stay responsive. No outside requests.",
+  "said": [
+    "CSV as a table",
+    "sort by a column",
+    "filter rows"
+  ],
+  "implied": [
+    "the file stays on the computer",
+    "separator detected",
+    "large files work"
+  ],
+  "criteria": [
+    "opening a semicolon CSV shows it as a table with the right columns",
+    "clicking a numeric header sorts numerically",
+    "the filter keeps only matching rows",
+    "the row count shows matching out of total"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": "A file picker and drop zone at the top, a filter box and row count under it, the table filling the rest of the page.",
+  "files": [
+    "index.html",
+    "app.js",
+    "csv.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-13T11:00:00Z"
+}

@@ -1,0 +1,22 @@
+# The phone app (Flutter). .dart_tool/, build/ and the plugin lists are
+# ignored by the repository's own .gitignore.
+/coverage/
+.idea/
+*.iml
+.pub-cache/
+.pub/
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Keys and signing: never committed
+.env
+.env.*
+*.env
+secrets.*
+key.properties
+local.properties
+*.jks
+*.keystore
+*.pem
+*.p12

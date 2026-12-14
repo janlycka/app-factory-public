@@ -1,0 +1,40 @@
+{
+  "id": "demo-020",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Recipe portion scaler",
+  "request": "I want to paste a recipe's ingredient list and change the number of servings, and it should recalculate all the amounts.",
+  "spec": "A single-page tool that scales recipe ingredient amounts. The user pastes an ingredient list, one ingredient per line, such as \"200 g flour\" or \"1 1/2 cups milk\", and enters the original number of servings. Changing the target servings recalculates every amount it can read: whole numbers, decimals, fractions and mixed numbers. Results are rounded sensibly: grams to whole numbers, spoons and cups to quarters. Lines without an amount are shown unchanged and marked. The scaled list can be copied as text. No outside requests, no unit conversion.",
+  "said": [
+    "paste an ingredient list",
+    "change the number of servings",
+    "recalculate amounts"
+  ],
+  "implied": [
+    "fractions are understood",
+    "sensible rounding",
+    "lines it cannot read are left alone"
+  ],
+  "criteria": [
+    "200 g flour for 4 servings becomes 100 g for 2",
+    "1 1/2 cups for 2 servings becomes 3 cups for 4",
+    "a line without an amount is shown unchanged",
+    "the scaled list can be copied"
+  ],
+  "corrections": [
+    {
+      "correction": "Show fractions as 3/4, not 0.75, for cups and spoons.",
+      "reason": "Nobody measures 0.75 of a cup."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js",
+    "parse.js"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-21T12:10:00Z"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "demo-005",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Medicine schedule checklist",
+  "request": "My dad takes four different pills at different times. I want a page with today's doses that he can tick off, so we both know what he already took.",
+  "spec": "A single-page daily checklist of medicine doses. The user enters each medicine once with its name, the dose as free text and one or more times of day. The main view lists today's doses in time order, each with a large tick box. Ticking a dose records the time it was ticked and greys the row. Doses whose time has passed without a tick are marked as missed in orange. The list resets each day at midnight; the last seven days of ticks are kept and can be seen in a simple history table. Large text and large touch targets throughout. Data stays in the browser. No outside requests. The page gives no medical advice.",
+  "said": [
+    "four pills at different times",
+    "tick off today's doses",
+    "see what was already taken"
+  ],
+  "implied": [
+    "large text for an older user",
+    "missed doses stand out",
+    "history of recent days"
+  ],
+  "criteria": [
+    "a medicine can be added with a name, dose text and times",
+    "today's doses are listed in time order",
+    "ticking a dose records the time and greys the row",
+    "an unticked dose past its time is marked missed"
+  ],
+  "corrections": [
+    {
+      "correction": "Ask before un-ticking a dose.",
+      "reason": "He tapped one twice by accident and it looked like he had not taken it."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": "A heading with today's date; a single column of dose rows, each with time, medicine name, dose and a large tick box; a history link at the bottom.",
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-06T16:00:00Z"
+}

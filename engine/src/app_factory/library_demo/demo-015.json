@@ -1,0 +1,35 @@
+{
+  "id": "demo-015",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Mood journal",
+  "request": "A small diary where each evening I rate my mood from one to five and write a line about the day, and I can look back at the month.",
+  "spec": "A single-page mood journal. Each day the user picks a mood from 1 to 5, shown as five labelled buttons from \"very low\" to \"very good\", and may write one line of text. One entry per day; saving again replaces that day's entry. A month view shows a calendar where each day is coloured by its mood and tapping a day shows its line. Below the calendar the month's average mood is shown. Entries are stored only in the browser and can be exported as a text file. No outside requests, no sharing.",
+  "said": [
+    "rate mood 1 to 5 each evening",
+    "a line about the day",
+    "look back at the month"
+  ],
+  "implied": [
+    "one entry per day",
+    "the diary is private",
+    "a monthly overview"
+  ],
+  "criteria": [
+    "a mood and a line can be saved for today",
+    "saving twice on one day keeps one entry",
+    "the month calendar colours days by mood",
+    "the month's average is shown"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-16T21:30:00Z"
+}

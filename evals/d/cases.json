@@ -1,0 +1,293 @@
+[
+  {
+    "id": "d-01",
+    "idea": "A tea timer: I choose green or black tea and it counts down and beeps when the tea is ready.",
+    "expected": [
+      "demo-001",
+      "demo-028"
+    ],
+    "note": "Easy: the tea steeping timer is the same app; its own-presets change is the second precedent."
+  },
+  {
+    "id": "d-02",
+    "idea": "An interval timer for my exercises at home, with work and rest periods, a number of rounds and a sound when it switches.",
+    "expected": [
+      "demo-002"
+    ],
+    "note": "Easy: shares interval, work, rest, rounds and sound with the interval workout timer."
+  },
+  {
+    "id": "d-03",
+    "idea": "A study timer with twenty-five minute focus blocks and short breaks that counts the blocks I finish each day.",
+    "expected": [
+      "demo-003"
+    ],
+    "note": "Easy: the study focus timer, nearly word for word."
+  },
+  {
+    "id": "d-04",
+    "idea": "A watering tracker for my houseplants that shows which plants are due for water.",
+    "expected": [
+      "demo-004"
+    ],
+    "note": "Easy: the plant watering tracker."
+  },
+  {
+    "id": "d-05",
+    "idea": "A daily medicine checklist so my mother can tick off each dose of her pills.",
+    "expected": [
+      "demo-005"
+    ],
+    "note": "Easy: the medicine schedule checklist."
+  },
+  {
+    "id": "d-06",
+    "idea": "A shopping list where items go under the shop I buy them at and I can tick them off.",
+    "expected": [
+      "demo-006",
+      "demo-030"
+    ],
+    "note": "Easy: the shopping list by shop; the aisle-order change to it comes second."
+  },
+  {
+    "id": "d-07",
+    "idea": "A packing checklist for trips, starting from a template, that I tick while I pack.",
+    "expected": [
+      "demo-007"
+    ],
+    "note": "Easy: the trip packing checklist."
+  },
+  {
+    "id": "d-08",
+    "idea": "Split the costs of our trip between friends and tell us who owes whom.",
+    "expected": [
+      "demo-008",
+      "demo-029"
+    ],
+    "note": "Easy: the trip cost splitter; its rounding fix is the second precedent."
+  },
+  {
+    "id": "d-09",
+    "idea": "A monthly household budget: spending by category against what we planned.",
+    "expected": [
+      "demo-009"
+    ],
+    "note": "Easy: the household monthly budget."
+  },
+  {
+    "id": "d-10",
+    "idea": "A word counter for essays that turns red when I go over my word limit.",
+    "expected": [
+      "demo-010"
+    ],
+    "note": "Easy: the essay word counter."
+  },
+  {
+    "id": "d-11",
+    "idea": "A daily habit tracker that shows a streak for each habit.",
+    "expected": [
+      "demo-014"
+    ],
+    "note": "Easy: the daily habit tracker."
+  },
+  {
+    "id": "d-12",
+    "idea": "An invoice maker for small repair jobs that adds up work and parts with tax, ready to print.",
+    "expected": [
+      "demo-022"
+    ],
+    "note": "Easy: the repair job invoice maker."
+  },
+  {
+    "id": "d-13",
+    "idea": "A running log where I enter distance and time and see weekly totals and my pace.",
+    "expected": [
+      "demo-024"
+    ],
+    "note": "Easy: the running log with weekly totals."
+  },
+  {
+    "id": "d-14",
+    "idea": "Remind me when my basil and ferns are thirsty; I never remember when I last gave them a drink.",
+    "expected": [
+      "demo-004"
+    ],
+    "note": "Paraphrase: the plant watering tracker, without the words plant, water or tracker."
+  },
+  {
+    "id": "d-15",
+    "idea": "Grandma has tablets in the morning, at lunch and at night. She should be able to tap when she swallowed one so nobody gives her a second.",
+    "expected": [
+      "demo-005"
+    ],
+    "note": "Paraphrase: the medicine schedule checklist in other words (tablets, tap, swallowed)."
+  },
+  {
+    "id": "d-16",
+    "idea": "Four of us rented a cabin and each bought groceries or fuel. Work out what everyone has to pay back so we're even.",
+    "expected": [
+      "demo-008",
+      "demo-029"
+    ],
+    "note": "Paraphrase: the trip cost splitter without trip, cost or split; the rounding fix is a fair second."
+  },
+  {
+    "id": "d-17",
+    "idea": "The cake recipe is for four people and I need it for twelve; change all the quantities for me.",
+    "expected": [
+      "demo-020",
+      "demo-026"
+    ],
+    "note": "Paraphrase: the recipe portion scaler; the kitchen unit converter is the weaker second precedent."
+  },
+  {
+    "id": "d-18",
+    "idea": "My son has to learn 6 times 7 and the rest before his test. Quiz him with random sums and keep his score.",
+    "expected": [
+      "demo-016"
+    ],
+    "note": "Paraphrase: times tables practice."
+  },
+  {
+    "id": "d-19",
+    "idea": "Help me learn German words: I type each word with its meaning, it tests me and brings back the ones I miss.",
+    "expected": [
+      "demo-017"
+    ],
+    "note": "Paraphrase: vocabulary flashcards, said with learn, meaning and tests instead of flashcard and translation."
+  },
+  {
+    "id": "d-20",
+    "idea": "How long until we fly to my sister's in August? Show the days and hours left on one big page.",
+    "expected": [
+      "demo-027"
+    ],
+    "note": "Paraphrase: the countdown to a big day. Minor trap: the tea and interval timers count down minutes, not to a date."
+  },
+  {
+    "id": "d-21",
+    "idea": "On a screen at our bakery's front door, show the hours for each weekday and whether we are open right now.",
+    "expected": [
+      "demo-021"
+    ],
+    "note": "Paraphrase: the cafe opening hours sign, for a bakery."
+  },
+  {
+    "id": "d-22",
+    "idea": "Every night I want to note how I felt and one sentence about it, then see the month coloured by how good the days were.",
+    "expected": [
+      "demo-015"
+    ],
+    "note": "Paraphrase: the mood journal without the words mood or journal."
+  },
+  {
+    "id": "d-23",
+    "idea": "Is my new login secret any good? Tell me what is weak about it, and it must not leave my laptop.",
+    "expected": [
+      "demo-025"
+    ],
+    "note": "Paraphrase: the password strength checker without the word password."
+  },
+  {
+    "id": "d-24",
+    "idea": "Pasta timer: I pick spaghetti, penne or fusilli, it counts down their cooking time and beeps when they are done.",
+    "expected": [
+      "demo-001",
+      "demo-028"
+    ],
+    "note": "Near-neighbour: pick a preset, count down, beep is the tea steeping timer's shape. Trap: demo-027 (countdown to a big day) shares 'countdown'; demo-002 and demo-003 share 'timer'."
+  },
+  {
+    "id": "d-25",
+    "idea": "A sauna timer: fifteen minutes in the heat, ten minutes cooling down, three rounds, with a signal at every change.",
+    "expected": [
+      "demo-002"
+    ],
+    "note": "Near-neighbour: alternating phases and rounds with a sound at each switch is the interval workout timer. Trap: demo-003 (study focus timer) also alternates blocks and breaks; demo-001 is a single countdown."
+  },
+  {
+    "id": "d-26",
+    "idea": "Every Saturday I load the same things for my market stall. I want the list from a template that I tick off while loading the van.",
+    "expected": [
+      "demo-007"
+    ],
+    "note": "Near-neighbour: a reusable template list ticked while loading is the packing checklist. Trap: demo-006 (shopping list by shop), also ticked off but not built from a template."
+  },
+  {
+    "id": "d-27",
+    "idea": "I export my bank statement as a CSV and just want to look at it: sort by amount and filter for rows with rent.",
+    "expected": [
+      "demo-012"
+    ],
+    "note": "Near-neighbour: look, sort, filter is the CSV table viewer. Trap: demo-013 (CSV column cleaner) shares 'CSV export'; demo-009 (budget) shares money and rent."
+  },
+  {
+    "id": "d-28",
+    "idea": "Our contacts file from the old phone has doubled lines, stray spaces and names in capitals. Tidy it and give me a clean CSV back.",
+    "expected": [
+      "demo-013"
+    ],
+    "note": "Near-neighbour: cleaning and saving a CSV is the column cleaner. Trap: demo-012 (CSV table viewer) also opens a CSV but changes nothing."
+  },
+  {
+    "id": "d-29",
+    "idea": "Log my bike rides, kilometres and how long they took, and show the distance per week.",
+    "expected": [
+      "demo-024"
+    ],
+    "note": "Near-neighbour: the running log with weekly totals, for cycling. Trap: demo-014 (daily habit tracker) and demo-023 (water intake counter) track something daily but have no distance or time."
+  },
+  {
+    "id": "d-30",
+    "idea": "Add to my tea timer a white tea at one and a half minutes, and let me name my own teas with their own times.",
+    "expected": [
+      "demo-028",
+      "demo-001"
+    ],
+    "note": "Follow-up: own tea presets is exactly this change; the tea steeping timer is the app it changes."
+  },
+  {
+    "id": "d-31",
+    "idea": "On my shopping list, let me add a quantity to each item, like 2 kg of potatoes.",
+    "expected": [
+      "demo-006",
+      "demo-030"
+    ],
+    "note": "Follow-up: a change to the shopping list by shop; its aisle-order change is the earlier change to the same app."
+  },
+  {
+    "id": "d-32",
+    "idea": "In the trip cost splitter, let an expense be entered in another currency with a rate I type in.",
+    "expected": [
+      "demo-008",
+      "demo-029"
+    ],
+    "note": "Follow-up: a change to the trip cost splitter; the rounding fix touched the same arithmetic."
+  },
+  {
+    "id": "d-33",
+    "idea": "Add a small chart of focus blocks per day for the last week to my study timer.",
+    "expected": [
+      "demo-003"
+    ],
+    "note": "Follow-up: a change to the study focus timer, which already counts blocks per day."
+  },
+  {
+    "id": "d-34",
+    "idea": "A page where I type the names of parents and children and it draws our family tree.",
+    "expected": [],
+    "note": "No fit: nothing in the library draws trees or relationships."
+  },
+  {
+    "id": "d-35",
+    "idea": "Let me sketch my living room's floor plan and drag furniture rectangles around to try layouts.",
+    "expected": [],
+    "note": "No fit: no drawing or layout tool in the library."
+  },
+  {
+    "id": "d-36",
+    "idea": "Show the phase of the moon for any date I pick.",
+    "expected": [],
+    "note": "No fit: no astronomy or calendar calculation; demo-027 (countdown) only shares 'date'."
+  }
+]

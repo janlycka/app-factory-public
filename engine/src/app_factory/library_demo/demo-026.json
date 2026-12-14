@@ -1,0 +1,33 @@
+{
+  "id": "demo-026",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Kitchen unit converter",
+  "request": "I often bake from foreign recipes. Convert cups, ounces and Fahrenheit into grams, millilitres and Celsius.",
+  "spec": "A single-page kitchen unit converter. Three sections: volume (cups, tablespoons, teaspoons, fluid ounces to millilitres), weight (ounces and pounds to grams) and oven temperature (Fahrenheit to Celsius, with gas marks shown alongside). Each section has an input and converts both ways as the user types. A short table of cup weights for common ingredients (flour, sugar, butter, rice) converts cups to grams for those. Results are rounded to sensible precision. No outside requests.",
+  "said": [
+    "cups, ounces, Fahrenheit",
+    "to grams, millilitres, Celsius"
+  ],
+  "implied": [
+    "both directions",
+    "a cup of flour weighs less than a cup of sugar",
+    "oven settings"
+  ],
+  "criteria": [
+    "1 cup converts to about 240 ml",
+    "350 °F converts to about 177 °C",
+    "1 cup of flour shows about 120 g",
+    "typing in the metric field converts back"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-27T10:15:00Z"
+}

@@ -1,0 +1,35 @@
+{
+  // Example OpenCode setup for App Factory's OpenCode builder. See docs/opencode.md.
+  // Copy to ~/.config/opencode/opencode.jsonc (OpenCode's own config, outside every
+  // repository; never put the key in this repository), then `chmod 600` that file.
+  // Change the lines marked CHANGE.
+  //
+  // Why the key is written here: when App Factory starts OpenCode it passes none of its
+  // own environment variables (hard rule 9), so a key kept only in your shell does not
+  // reach OpenCode. If you only ever start OpenCode by hand from a shell, you may write
+  // "{env:LOCAL_MODEL_API_KEY}" instead of the key; App Factory's runs then have no key.
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "local": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Local server",
+      "options": {
+        // CHANGE: your server's OpenAI-compatible address (this one is Ollama's default).
+        "baseURL": "http://127.0.0.1:11434/v1",
+        // CHANGE: your server's key, written as it is. Delete the line if it needs none.
+        "apiKey": "<your key>"
+      },
+      // CHANGE: the model ids your server offers (`curl <baseURL>/models` lists them).
+      // A bigger one for the build and a smaller one, for example "claude-opus" and
+      // "claude-haiku" on a server that names them so.
+      "models": {
+        "<build model id>": { "name": "build model (local)" },
+        "<small model id>": { "name": "small model (local)" }
+      }
+    }
+  },
+  // CHANGE: "local/<model id>" for the build, and the smaller one for titles and summaries,
+  // for example "local/claude-opus" and "local/claude-haiku".
+  "model": "local/<build model id>",
+  "small_model": "local/<small model id>"
+}

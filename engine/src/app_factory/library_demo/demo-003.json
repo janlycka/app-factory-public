@@ -1,0 +1,34 @@
+{
+  "id": "demo-003",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Study focus timer",
+  "request": "I study in blocks of twenty-five minutes with a five minute break. I want a timer that does that and counts how many blocks I finished today.",
+  "spec": "A single-page study timer that alternates focus blocks of 25 minutes with short breaks of 5 minutes, and a long break of 15 minutes after every fourth block. The page shows the current block type, the time left and a count of focus blocks finished today. The count is stored in the browser and resets at midnight local time. A start/pause button and a skip button control the timer. When a block ends the page plays a soft tone and waits for the user to start the next block rather than starting it on its own. No outside requests, no account.",
+  "said": [
+    "25 minutes study, 5 minute break",
+    "count of blocks finished today"
+  ],
+  "implied": [
+    "a longer break now and then",
+    "the count survives a reload",
+    "it does not start the next block by itself"
+  ],
+  "criteria": [
+    "a focus block starts at 25:00",
+    "after a focus block the page offers a 5 minute break",
+    "the fourth break is 15 minutes",
+    "the count of finished blocks survives a reload"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-04T09:30:00Z"
+}

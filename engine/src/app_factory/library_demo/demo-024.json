@@ -1,0 +1,36 @@
+{
+  "id": "demo-024",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Running log with weekly totals",
+  "request": "I want to log my runs, distance and time, and see my weekly distance and my average pace.",
+  "spec": "A single-page running log. Each run is entered with a date, a distance in kilometres and a duration in minutes and seconds, with an optional note. The page lists runs newest first, each with its pace in minutes per kilometre. Above the list a weekly summary shows, for the current week and the previous 7 weeks, the total distance as a small bar chart drawn in the page, and the average pace for each week. Runs can be edited and deleted. Data is stored in the browser with CSV export. No outside requests, no maps, no device sync.",
+  "said": [
+    "log distance and time",
+    "weekly distance",
+    "average pace"
+  ],
+  "implied": [
+    "pace per run",
+    "weeks compared",
+    "runs can be corrected"
+  ],
+  "criteria": [
+    "a 5 km run in 25:00 shows a pace of 5:00 per km",
+    "the current week's total adds all its runs",
+    "the chart shows 8 weeks",
+    "runs can be exported to CSV"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": "A run entry form at the top; the 8-week bar chart below it; the list of runs at the bottom.",
+  "files": [
+    "index.html",
+    "app.js",
+    "chart.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-25T18:30:00Z"
+}

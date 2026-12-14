@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packing list</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Packing list</h1>
+    <p class="muted">Everything to pack for a trip, ticked off as it goes in the bag.</p>
+    <form id="add-form" class="add">
+      <label for="item">Item</label>
+      <div class="row">
+        <input id="item" type="text" required>
+        <button type="submit" class="primary">Add item</button>
+      </div>
+    </form>
+    <h2>To pack</h2>
+    <p id="progress" class="muted"></p>
+    <ul id="items" class="list"></ul>
+    <p id="empty" class="muted">Nothing to pack yet.</p>
+    <h2>Packing tip</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

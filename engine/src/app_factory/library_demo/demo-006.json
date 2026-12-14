@@ -1,0 +1,35 @@
+{
+  "id": "demo-006",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Shopping list by shop",
+  "request": "A shopping list where I can put items under the shop I buy them at, tick them off in the shop, and clear the ticked ones afterwards.",
+  "spec": "A single-page shopping list grouped by shop. The user adds an item by typing its name and choosing a shop from a list they maintain (for example the supermarket, the bakery, the market). Items appear under a heading per shop. Tapping an item ticks it and strikes it through; tapping again unticks it. A \"clear ticked\" button removes all ticked items after a confirmation. Shops with no items are hidden. The list is stored in the browser so it is still there after closing the page. Works on a phone screen. No outside requests.",
+  "said": [
+    "items grouped by shop",
+    "tick off in the shop",
+    "clear ticked items"
+  ],
+  "implied": [
+    "works on a phone",
+    "list survives closing the page",
+    "shops can be added"
+  ],
+  "criteria": [
+    "an item can be added under a chosen shop",
+    "tapping an item strikes it through",
+    "clear ticked removes only ticked items after a confirmation",
+    "the list survives a reload"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": "An input with a shop drop-down and an add button at the top; below, one section per shop with its items; a clear ticked button at the bottom.",
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-07T10:20:00Z"
+}

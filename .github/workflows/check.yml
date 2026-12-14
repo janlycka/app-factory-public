@@ -1,0 +1,54 @@
+name: Scripted checks
+
+"on":
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  FACTORY_MODE: scripted
+
+jobs:
+  engine:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: latest-known
+          require-checksums: true
+          python-version: "3.12"
+      - name: Set up Bubblewrap for the engine guard tests
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends bubblewrap apparmor apparmor-profiles
+          if ! /usr/bin/bwrap --unshare-all --ro-bind / / /bin/true; then
+            sudo apparmor_parser -r /usr/share/apparmor/extra-profiles/bwrap-userns-restrict
+            /usr/bin/bwrap --unshare-all --ro-bind / / /bin/true
+          fi
+      - name: Install the engine and Chromium
+        working-directory: engine
+        run: |
+          uv sync --locked
+          uv run playwright install --with-deps chromium
+
+      # Engine commands from the justfile's `check` recipe. Flutter checks stay local.
+      - name: Check Chromium starts
+        run: >-
+          cd engine && uv run python -c "from playwright.sync_api import sync_playwright as p; b = p().start().chromium.launch(); b.close()" || (echo 'Chromium for Playwright is missing: cd engine && uv run playwright install chromium' && false)
+      - name: Lint the engine
+        run: cd engine && uv run ruff check .
+      - name: Check engine formatting
+        run: cd engine && uv run ruff format --check .
+      - name: Lint and check formatting for Python tools
+        run: |
+          engine/.venv/bin/ruff check --config engine/pyproject.toml tools
+          engine/.venv/bin/ruff format --check --config engine/pyproject.toml tools
+      - name: Check engine types
+        run: cd engine && uv run pyright
+      - name: Run scripted engine tests
+        run: cd engine && uv run pytest -q

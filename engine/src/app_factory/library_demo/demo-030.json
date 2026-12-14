@@ -1,0 +1,39 @@
+{
+  "id": "demo-030",
+  "app_id": null,
+  "kind": "feature",
+  "source": "demo",
+  "title": "Shopping list: order items by aisle",
+  "request": "On the shopping list, let me sort the items within a shop by the order I walk through it, like vegetables first and frozen food last.",
+  "spec": "A change to the existing shopping list by shop. Each shop gets an ordered list of sections (for example vegetables, bread, dairy, frozen) that the user can edit and reorder by dragging or with up and down buttons. When adding an item the user may choose its section; the app remembers the section for that item name next time. Within a shop, items are shown grouped by section in the shop's order, with items without a section at the end. Ticking and clearing work as before. Data stays in the browser.",
+  "said": [
+    "sort items by the order I walk through the shop"
+  ],
+  "implied": [
+    "each shop has its own order",
+    "the app remembers an item's section",
+    "items without a section still show"
+  ],
+  "criteria": [
+    "a shop's sections can be reordered",
+    "items show in the shop's section order",
+    "an item name added again gets its remembered section",
+    "items without a section appear last"
+  ],
+  "corrections": [
+    {
+      "correction": "Up and down buttons as well as dragging.",
+      "reason": "Dragging on the phone kept scrolling the page instead."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js",
+    "sections.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-30T19:35:00Z"
+}

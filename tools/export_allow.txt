@@ -1,0 +1,66 @@
+# Allow-list for tools/export_public.py: hits that may stay in a public copy.
+# Format: `kind value  # why`. A value ending in * is a prefix. Every line needs a reason.
+# The owner's real home folder, his other repositories and his real setup are not listed:
+# they are fixed in the source instead. Only made-up values and openly named things go here.
+
+# Private addresses
+private-ip 192.168.1.20  # the documented placeholder LAN address in hints, docs and tests
+private-ip 10.0.2.2  # the Android emulator's fixed address for its host, from Android's docs
+private-ip 10.0.0.0  # start of an RFC 1918 range, in the private-range check and its docs
+private-ip 172.16.0.0  # start of an RFC 1918 range, in the private-range check and its docs
+private-ip 192.168.0.0  # start of an RFC 1918 range, in the private-range check and its docs
+private-ip 172.16.0.1  # edge of an RFC 1918 range, in range tests
+private-ip 172.31.255.254  # edge of an RFC 1918 range, in range tests
+private-ip 172.31.255.1  # edge of an RFC 1918 range, in range tests
+
+private-ip 192.168.1.50  # made-up LAN address in a test/doc
+private-ip 10.1.2.3  # made-up LAN address in a test/doc
+private-ip 192.168.7.9  # made-up LAN address in a test/doc
+private-ip 192.168.1.5  # made-up LAN address in a test/doc
+private-ip 192.168.1.21  # made-up LAN address in a test/doc
+private-ip 192.168.1.2  # made-up LAN address in a test/doc
+private-ip 192.168.1.10  # made-up LAN address in a test/doc
+private-ip 192.168.001.020  # made-up LAN address in a test/doc
+private-ip 10.0.0.7  # made-up LAN address in a test/doc
+private-ip 10.0.0.5  # made-up LAN address in a test/doc
+private-ip 10.0.0.2  # made-up LAN address in a test/doc
+
+# Home folders: standard install places and plainly fake test homes
+home-path ~/Android  # Android SDK's default place, as Google's docs give it
+home-path ~/development  # Flutter's documented install folder
+home-path ~/flutter  # a common Flutter install folder, searched by flutter_env.py
+home-path ~/Downloads  # the standard downloads folder, where the pitch PDF is saved
+home-path /home/u  # fake home in a desktop test
+home-path /home/x  # fake home in tests
+home-path /home/j  # fake home in a desktop test
+home-path /home/someone  # fake home in an engine test
+home-path /Users/someone  # fake macOS home in a test
+
+# Repositories
+private-repo app-factory  # this repository, the one being published
+private-repo janlycka/app-factory  # this repository, the one being published
+private-repo idea_to_repo  # the owner's app the phone app was ported from; CLAUDE.md and the README name it openly
+private-repo janlycka/secret-thing  # made-up repository planted in the scanner's own test
+
+# E-mail addresses
+email someone@example.com  # example.com is reserved for examples (RFC 2606)
+email t@example.invalid  # .invalid is reserved (RFC 2606)
+email user@api.github.com  # URL with a fake user part, in a host-check test
+
+# Keys: test canaries, made up so a leak would be easy to see
+key ghp-test-token-never-sent-elsewhere-123  # test canary (not a real ghp_ token)
+key wrong-token-wrong-token-wrong-token  # wrong token in a test
+key github_pat_k1_setup_token_0123456789  # test canary
+key github_pat_canary_token_0123456789  # test canary
+key sk-or-v1-canary-openrouter-key  # test canary
+key sk-openai-must-not-leak  # test canary
+key sk-or-v1-never-in-an-answer  # test canary
+key sk-ant-test-never-shown  # test canary
+key sk-proj-test-never-shown  # test canary
+key p6-test-token-0123456789abcdef0123456789  # test canary
+key sk-or-v1-must-stay-with-openrouter  # test canary
+key sk-ant-must-stay-with-anthropic  # test canary
+key sk-proj-must-stay-with-openai  # test canary
+key sk-or-v1-0123456789abcdef0123456789abcdef  # test canary (the scanner's own test)
+key sk-must-not-reach-the-script  # test canary
+key wrong-token-xxxxxxxx  # test canary

@@ -1,0 +1,31 @@
+{
+  "id": "demo-029",
+  "app_id": null,
+  "kind": "fix",
+  "source": "demo",
+  "title": "Trip cost splitter: rounding fix",
+  "request": "The cost splitter is off by a cent sometimes: three people sharing 10.00 shows balances that do not add up to zero. Fix the rounding.",
+  "spec": "A fix to the existing trip cost splitter. When an amount does not divide evenly among the sharers, each share is rounded down to the cent and the leftover cents are given one at a time to sharers in the order they were entered, so the shares always add up exactly to the amount. All arithmetic is done in whole cents, not in decimal fractions. Balances therefore always sum to exactly zero and the settle-up lines leave no one owing a cent. Nothing else in the splitter changes.",
+  "said": [
+    "off by a cent",
+    "10.00 among three does not add up"
+  ],
+  "implied": [
+    "work in whole cents",
+    "balances must sum to zero"
+  ],
+  "criteria": [
+    "10.00 shared by three gives shares of 3.34, 3.33 and 3.33",
+    "the balances always sum to 0.00",
+    "after settling up every balance is 0.00"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "app.js",
+    "settle.js"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-29T09:20:00Z"
+}

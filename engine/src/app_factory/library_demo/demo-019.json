@@ -1,0 +1,37 @@
+{
+  "id": "demo-019",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Memory card matching game",
+  "request": "A memory game for my son: cards face down, turn two over, if they match they stay up. With simple pictures and a counter of moves.",
+  "spec": "A single-page memory game for a young child. A grid of cards lies face down: 12 cards (6 pairs) on easy and 20 cards (10 pairs) on harder. Each card face is a simple shape or animal drawn inside the page, no outside images. Tapping a card turns it; after two cards are turned, a matching pair stays face up and a non-matching pair turns back after one second. A move counter counts pairs of turns. When all pairs are found the page shows the number of moves and a play again button. The card order is shuffled each game. No outside requests.",
+  "said": [
+    "cards face down",
+    "matching pairs stay up",
+    "simple pictures",
+    "a counter of moves"
+  ],
+  "implied": [
+    "a shuffled layout each game",
+    "easy and harder sizes",
+    "a finish screen"
+  ],
+  "criteria": [
+    "easy shows 12 cards face down",
+    "two matching cards stay face up",
+    "two non-matching cards turn back",
+    "finishing shows the move count"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js",
+    "pictures.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-20T17:20:00Z"
+}

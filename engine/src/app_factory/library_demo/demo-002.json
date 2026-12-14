@@ -1,0 +1,39 @@
+{
+  "id": "demo-002",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Interval workout timer",
+  "request": "A timer for my home workouts: thirty seconds of work, ten seconds of rest, eight rounds, with a sound when it switches.",
+  "spec": "A single-page interval timer for home exercise. The user sets work time, rest time and number of rounds; the defaults are 30 seconds of work, 10 seconds of rest and 8 rounds. Start begins the first work period. The screen shows the current phase (work or rest) in a large label with a matching background colour, the seconds left, and the round number as \"round 3 of 8\". A short tone sounds at every switch and a longer one at the end. Pause and reset buttons are always visible. The settings are kept in the browser between visits. No outside requests.",
+  "said": [
+    "30 seconds work, 10 seconds rest, 8 rounds",
+    "a sound when it switches"
+  ],
+  "implied": [
+    "the numbers can be changed",
+    "pause and reset",
+    "the round number is shown"
+  ],
+  "criteria": [
+    "the defaults are 30 s work, 10 s rest, 8 rounds",
+    "the page says work or rest and shows the round number",
+    "a tone plays when the phase switches",
+    "the settings are still there after a reload"
+  ],
+  "corrections": [
+    {
+      "correction": "Make the work and rest colours clearly different, not two shades of blue.",
+      "reason": "Mid-exercise the colour is all you can see from the floor."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": "Settings row at the top (work, rest, rounds); a large phase label and seconds counter filling the middle; start, pause and reset buttons at the bottom.",
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-03T07:15:00Z"
+}

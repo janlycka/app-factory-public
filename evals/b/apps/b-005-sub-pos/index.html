@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mood log</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Mood log</h1>
+    <p class="muted">How you feel each day, with a short note.</p>
+    <form id="log-form" class="log">
+      <fieldset class="full">
+        <legend>Mood</legend>
+        <label><input type="radio" name="mood" value="1" checked> 1 very low</label>
+        <label><input type="radio" name="mood" value="2"> 2 low</label>
+        <label><input type="radio" name="mood" value="3"> 3 okay</label>
+        <label><input type="radio" name="mood" value="4"> 4 good</label>
+        <label><input type="radio" name="mood" value="5"> 5 very good</label>
+      </fieldset>
+      <div>
+        <label for="date">Date</label>
+        <input id="date" type="date" required>
+      </div>
+      <div class="full">
+        <label for="note">Note</label>
+        <textarea id="note" rows="2"></textarea>
+      </div>
+      <button type="submit" class="primary full">Save entry</button>
+    </form>
+    <h2>Entries</h2>
+    <ul id="entries" class="list"></ul>
+    <p id="empty" class="muted">No entries yet.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

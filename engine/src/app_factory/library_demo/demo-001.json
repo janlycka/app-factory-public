@@ -1,0 +1,40 @@
+{
+  "id": "demo-001",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Tea steeping timer",
+  "request": "I want a little timer for tea. I pick green, black or herbal and it counts down the right time and beeps when the tea is ready.",
+  "spec": "A single-page countdown timer for steeping tea. The page shows three large buttons: green tea (2 minutes), black tea (4 minutes) and herbal tea (6 minutes). Pressing one starts a countdown shown in big minutes and seconds. A stop button cancels the countdown and returns to the choice. When the countdown reaches zero the page plays a short tone made in the browser, shows the words \"Tea is ready\" and the page title changes so the user notices it from another tab. Only one countdown runs at a time; choosing another tea while one runs asks for confirmation first. Works offline and makes no outside requests.",
+  "said": [
+    "three kinds of tea: green, black, herbal",
+    "counts down the right time",
+    "beeps when ready"
+  ],
+  "implied": [
+    "one countdown at a time",
+    "works without a network",
+    "visible from another tab"
+  ],
+  "criteria": [
+    "the page shows buttons for green, black and herbal tea",
+    "pressing green tea starts a countdown from 2:00",
+    "at zero the page says Tea is ready and plays a tone",
+    "the stop button returns to the three choices"
+  ],
+  "corrections": [
+    {
+      "correction": "The tone was too quiet; make it three short beeps.",
+      "reason": "One beep is easy to miss from the next room."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": "Three big tea buttons in a row, the countdown below them in large digits, a stop button under the countdown.",
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-02T18:40:00Z"
+}

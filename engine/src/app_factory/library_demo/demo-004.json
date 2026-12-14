@@ -1,0 +1,40 @@
+{
+  "id": "demo-004",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Plant watering tracker",
+  "request": "I keep forgetting which plants I watered. I want a list of my plants and I tap one when I water it, and it shows which ones are due.",
+  "spec": "A single-page tracker for houseplants. The user adds a plant with a name and how often it needs water, in days. Each plant appears as a card showing its name, the date it was last watered and how many days until it is due. A \"watered\" button on the card records today's date. Cards are sorted with overdue plants first and overdue cards have a red border. Plants can be renamed or deleted. All data is kept in the browser's local storage; there is an export to a JSON file and an import from one, so the list can move to another device. No outside requests.",
+  "said": [
+    "a list of plants",
+    "tap one when watered",
+    "shows which are due"
+  ],
+  "implied": [
+    "each plant has its own interval",
+    "overdue plants stand out",
+    "data survives a reload"
+  ],
+  "criteria": [
+    "a plant can be added with a name and an interval in days",
+    "pressing watered sets the last watered date to today",
+    "an overdue plant is listed first with a red border",
+    "the list survives a reload"
+  ],
+  "corrections": [
+    {
+      "correction": "Show 'due in 2 days' rather than the due date.",
+      "reason": "I do not want to count days from a date in my head."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": "An add form at the top (name, every N days); below it a grid of plant cards, each with the name, last watered, days until due and a watered button.",
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-05T19:10:00Z"
+}

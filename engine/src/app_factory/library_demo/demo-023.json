@@ -1,0 +1,35 @@
+{
+  "id": "demo-023",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Water intake counter",
+  "request": "Something simple to count glasses of water during the day, with a goal of eight, one tap per glass.",
+  "spec": "A single-page counter for glasses of water drunk today. A large button adds one glass; a smaller button removes one in case of a mistake. The page shows the count against a daily goal (8 by default, changeable) as a row of glass icons that fill up. The count resets at midnight local time. The last 7 days' totals are shown as small numbers under the main counter. Data is kept in the browser. No outside requests, no reminders.",
+  "said": [
+    "count glasses of water",
+    "goal of eight",
+    "one tap per glass"
+  ],
+  "implied": [
+    "undo a mistake",
+    "resets each day",
+    "recent days visible"
+  ],
+  "criteria": [
+    "one tap on the add button raises the count by one",
+    "the remove button lowers it, not below zero",
+    "the goal can be changed",
+    "the count resets on a new day"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-24T09:00:00Z"
+}

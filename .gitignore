@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+/engine/.venv/
+/evals/ragas/.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and local data: never committed
+.env
+*.env
+/data/
+/engine/data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Parallel builders' worktrees
+/.worktrees/
+
+# Flutter
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/linux/flutter/ephemeral/

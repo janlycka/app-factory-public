@@ -1,0 +1,131 @@
+(function () {
+  "use strict";
+
+  const STORE_KEY = "reading-list.books";
+
+  const form = document.getElementById("add-form");
+  const titleInput = document.getElementById("title");
+  const addedInput = document.getElementById("added");
+  const unreadOnly = document.getElementById("unread-only");
+  const list = document.getElementById("books");
+  const empty = document.getElementById("empty");
+
+  let books = load();
+  let nextId = books.reduce(function (most, book) {
+    return Math.max(most, book.id);
+  }, 0) + 1;
+
+  function load() {
+    try {
+      const raw = localStorage.getItem(STORE_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (err) {
+      return [];
+    }
+  }
+
+  function save() {
+    try {
+      localStorage.setItem(STORE_KEY, JSON.stringify(books));
+    } catch (err) {
+      // storage blocked or full: the list still works until the page closes
+    }
+  }
+
+  function pad(n) {
+    return n < 10 ? "0" + n : String(n);
+  }
+
+  function todayIso() {
+    const d = new Date();
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
+
+  function showDate(value) {
+    return new Date(value + "T00:00:00").toLocaleDateString();
+  }
+
+  function button(label, onClick, className) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = label;
+    if (className) b.className = className;
+    b.addEventListener("click", onClick);
+    return b;
+  }
+
+  function shown() {
+    const sorted = books;
+    if (unreadOnly.checked) {
+      return sorted.filter(function (book) {
+        return !book.read;
+      });
+    }
+    return sorted;
+  }
+
+  function render() {
+    list.textContent = "";
+    shown().forEach(function (book) {
+      list.appendChild(bookRow(book));
+    });
+    empty.hidden = books.length > 0;
+  }
+
+  function bookRow(book) {
+    const row = document.createElement("li");
+    if (book.read) row.className = "read";
+    const text = document.createElement("div");
+    text.className = "grow";
+    const title = document.createElement("span");
+    title.className = "title";
+    title.textContent = book.title;
+    text.appendChild(title);
+    const added = document.createElement("div");
+    added.className = "muted";
+    added.textContent = (book.read ? "Read. Added " : "Added ") + showDate(book.added);
+    text.appendChild(added);
+    row.append(
+      text,
+      button(book.read ? "Mark unread" : "Mark read", function () {
+        book.read = !book.read;
+        save();
+        render();
+      }),
+      button("Remove", function () {
+        books = books.filter(function (other) {
+          return other.id !== book.id;
+        });
+        save();
+        render();
+      })
+    );
+    return row;
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const title = titleInput.value.trim();
+    if (!title) {
+      titleInput.focus();
+      return;
+    }
+    books.push({
+      id: nextId++,
+      title: title,
+      added: addedInput.value || todayIso(),
+      read: false,
+    });
+    save();
+    form.reset();
+    addedInput.value = todayIso();
+    titleInput.focus();
+    render();
+  });
+
+  unreadOnly.addEventListener("change", render);
+
+  addedInput.value = todayIso();
+  render();
+})();

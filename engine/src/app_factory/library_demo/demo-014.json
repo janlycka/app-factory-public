@@ -1,0 +1,34 @@
+{
+  "id": "demo-014",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Daily habit tracker",
+  "request": "I want to track a few habits every day, like reading and a walk, and see a streak for each one.",
+  "spec": "A single-page habit tracker. The user adds habits by name. The main view shows a grid with habits as rows and the last 14 days as columns; tapping a cell marks the habit done for that day and tapping again clears it. Each habit shows its current streak of consecutive days ending today or yesterday, and its longest streak. Habits can be renamed, reordered and archived. Data is stored in the browser, with export and import as JSON. No outside requests, no reminders.",
+  "said": [
+    "a few habits every day",
+    "a streak for each"
+  ],
+  "implied": [
+    "past days can be filled in",
+    "longest streak too",
+    "habits can be removed"
+  ],
+  "criteria": [
+    "a habit can be added by name",
+    "tapping a day's cell marks it done",
+    "three marked days in a row ending today show a streak of 3",
+    "the grid survives a reload"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": "A grid: habit names down the left, the last 14 days across the top, streak numbers on the right; an add habit field below.",
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-15T07:40:00Z"
+}

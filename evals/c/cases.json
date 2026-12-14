@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "s1-tip",
+      "size": 1,
+      "idea": "A tip calculator. I type the bill and the tip percent and it shows the tip and the total with two decimals. Bill field #bill, percent field #percent, results in #tip and #total.",
+      "criteria": [
+        {"says": "The page has a heading", "expect": [{"visible": "h1"}]},
+        {"says": "40 at 15 percent gives a tip of 6.00", "steps": [{"fill": "#bill", "value": "40"}, {"fill": "#percent", "value": "15"}], "expect": [{"text": "#tip", "contains": "6.00"}]},
+        {"says": "40 at 15 percent gives a total of 46.00", "steps": [{"fill": "#bill", "value": "40"}, {"fill": "#percent", "value": "15"}], "expect": [{"text": "#total", "contains": "46.00"}]},
+        {"says": "Changing the percent updates the tip", "steps": [{"fill": "#bill", "value": "100"}, {"fill": "#percent", "value": "20"}], "expect": [{"text": "#tip", "contains": "20.00"}]}
+      ]
+    },
+    {
+      "id": "s1-temp",
+      "size": 1,
+      "idea": "A temperature converter. I type degrees Celsius into #celsius and see Fahrenheit in #fahrenheit straight away, rounded to one decimal.",
+      "criteria": [
+        {"says": "100 C is 212 F", "steps": [{"fill": "#celsius", "value": "100"}], "expect": [{"text": "#fahrenheit", "contains": "212"}]},
+        {"says": "0 C is 32 F", "steps": [{"fill": "#celsius", "value": "0"}], "expect": [{"text": "#fahrenheit", "contains": "32"}]},
+        {"says": "-40 C is -40 F", "steps": [{"fill": "#celsius", "value": "-40"}], "expect": [{"text": "#fahrenheit", "contains": "-40"}]},
+        {"says": "36.6 C is 97.9 F", "steps": [{"fill": "#celsius", "value": "36.6"}], "expect": [{"text": "#fahrenheit", "contains": "97.9"}]}
+      ]
+    },
+    {
+      "id": "s1-words",
+      "size": 1,
+      "idea": "A word counter. I paste text into the box #text and #count shows how many words it has; empty text counts zero.",
+      "criteria": [
+        {"says": "Empty text counts zero", "expect": [{"text": "#count", "contains": "0"}]},
+        {"says": "Three words count three", "steps": [{"fill": "#text", "value": "one two three"}], "expect": [{"text": "#count", "contains": "3"}]},
+        {"says": "Extra spaces do not add words", "steps": [{"fill": "#text", "value": "  one   two  "}], "expect": [{"text": "#count", "contains": "2"}]},
+        {"says": "There is a text box", "expect": [{"visible": "textarea#text"}]}
+      ]
+    },
+    {
+      "id": "s2-todo",
+      "size": 2,
+      "idea": "A to-do list. I type a task into #task and press Enter or click #add to add it to the list #list (one li per task). Each task has a checkbox to mark it done and a delete button with the class delete. #remaining shows how many tasks are not done.",
+      "criteria": [
+        {"says": "Enter adds a task", "steps": [{"fill": "#task", "value": "milk"}, {"press": "#task", "key": "Enter"}], "expect": [{"count": "#list li", "equals": 1}, {"text": "#list li", "contains": "milk"}]},
+        {"says": "Add adds a task and clears the field", "steps": [{"fill": "#task", "value": "bread"}, {"click": "#add"}], "expect": [{"count": "#list li", "equals": 1}, {"text": "#remaining", "contains": "1"}]},
+        {"says": "Ticking a task lowers the remaining count", "steps": [{"fill": "#task", "value": "a"}, {"press": "#task", "key": "Enter"}, {"fill": "#task", "value": "b"}, {"press": "#task", "key": "Enter"}, {"click": "#list li input[type=checkbox]"}], "expect": [{"text": "#remaining", "contains": "1"}, {"count": "#list li input[type=checkbox]:checked", "equals": 1}]},
+        {"says": "Delete removes the task", "steps": [{"fill": "#task", "value": "a"}, {"press": "#task", "key": "Enter"}, {"click": "#list li .delete"}], "expect": [{"count": "#list li", "equals": 0}]},
+        {"says": "A blank task is not added", "steps": [{"fill": "#task", "value": "   "}, {"press": "#task", "key": "Enter"}], "expect": [{"count": "#list li", "equals": 0}]}
+      ]
+    },
+    {
+      "id": "s2-score",
+      "size": 2,
+      "idea": "A scoreboard for two teams. Each team has a score starting at 0 (#score-a, #score-b), a plus button (#plus-a, #plus-b) and a minus button (#minus-a, #minus-b) that never goes below 0. #reset sets both back to 0, and #leader says which team leads or says tie.",
+      "criteria": [
+        {"says": "Both scores start at 0 and it is a tie", "expect": [{"text": "#score-a", "contains": "0"}, {"text": "#score-b", "contains": "0"}, {"text": "#leader", "contains": "tie"}]},
+        {"says": "Plus adds one", "steps": [{"click": "#plus-a"}, {"click": "#plus-a"}], "expect": [{"text": "#score-a", "contains": "2"}]},
+        {"says": "Minus never goes below zero", "steps": [{"click": "#minus-b"}], "expect": [{"text": "#score-b", "contains": "0"}]},
+        {"says": "The leader is named", "steps": [{"click": "#plus-b"}], "expect": [{"text": "#leader", "contains": "B"}]},
+        {"says": "Reset sets both to zero", "steps": [{"click": "#plus-a"}, {"click": "#plus-b"}, {"click": "#plus-b"}, {"click": "#reset"}], "expect": [{"text": "#score-a", "contains": "0"}, {"text": "#score-b", "contains": "0"}]}
+      ]
+    },
+    {
+      "id": "s2-split",
+      "size": 2,
+      "idea": "Split a bill between friends. I type a total into #total, add people by name with #name and #add-person (each person is an li in #people), and #share shows what each person pays with two decimals. A remove button with the class remove takes a person off.",
+      "criteria": [
+        {"says": "Adding a person lists them", "steps": [{"fill": "#name", "value": "Ana"}, {"click": "#add-person"}], "expect": [{"count": "#people li", "equals": 1}, {"text": "#people li", "contains": "Ana"}]},
+        {"says": "60 split three ways is 20.00 each", "steps": [{"fill": "#total", "value": "60"}, {"fill": "#name", "value": "A"}, {"click": "#add-person"}, {"fill": "#name", "value": "B"}, {"click": "#add-person"}, {"fill": "#name", "value": "C"}, {"click": "#add-person"}], "expect": [{"text": "#share", "contains": "20.00"}]},
+        {"says": "Removing a person changes the share", "steps": [{"fill": "#total", "value": "60"}, {"fill": "#name", "value": "A"}, {"click": "#add-person"}, {"fill": "#name", "value": "B"}, {"click": "#add-person"}, {"click": "#people li .remove"}], "expect": [{"count": "#people li", "equals": 1}, {"text": "#share", "contains": "60.00"}]},
+        {"says": "A blank name is not added", "steps": [{"fill": "#name", "value": " "}, {"click": "#add-person"}], "expect": [{"count": "#people li", "equals": 0}]}
+      ]
+    },
+    {
+      "id": "s3-notes",
+      "size": 3,
+      "idea": "A notes app with two views. The list view (#view-list) shows note titles as li items in #notes and a #new button. The editor view (#view-editor) has #title, #body, #save and #back. Saving goes back to the list. Notes are kept in the browser so they survive a reload. Only one view shows at a time.",
+      "criteria": [
+        {"says": "It opens on the list view", "expect": [{"visible": "#view-list"}, {"absent": "#view-editor"}]},
+        {"says": "New opens the editor", "steps": [{"click": "#new"}], "expect": [{"visible": "#view-editor"}, {"absent": "#view-list"}]},
+        {"says": "Saving a note lists its title", "steps": [{"click": "#new"}, {"fill": "#title", "value": "Groceries"}, {"fill": "#body", "value": "milk"}, {"click": "#save"}], "expect": [{"visible": "#view-list"}, {"text": "#notes", "contains": "Groceries"}]},
+        {"says": "A saved note survives a reload", "steps": [{"click": "#new"}, {"fill": "#title", "value": "Trip"}, {"click": "#save"}, {"reload": true}], "expect": [{"text": "#notes", "contains": "Trip"}, {"count": "#notes li", "equals": 1}]},
+        {"says": "Clicking a note opens it in the editor", "steps": [{"click": "#new"}, {"fill": "#title", "value": "Ideas"}, {"fill": "#body", "value": "fly"}, {"click": "#save"}, {"click": "#notes li"}], "expect": [{"visible": "#view-editor"}]},
+        {"says": "Back returns to the list without saving", "steps": [{"click": "#new"}, {"fill": "#title", "value": "Draft"}, {"click": "#back"}], "expect": [{"visible": "#view-list"}, {"count": "#notes li", "equals": 0}]}
+      ]
+    },
+    {
+      "id": "s3-habits",
+      "size": 3,
+      "idea": "A habit tracker with two views switched by #tab-today and #tab-habits. The habits view (#view-habits) lets me add a habit with #habit and #add-habit. The today view (#view-today) lists each habit as an li in #today with a checkbox to mark it done today, and #done-count shows how many are done. Everything is kept in the browser and survives a reload.",
+      "criteria": [
+        {"says": "Adding a habit shows it on the habits view", "steps": [{"click": "#tab-habits"}, {"fill": "#habit", "value": "Read"}, {"click": "#add-habit"}], "expect": [{"visible": "#view-habits"}, {"text": "#view-habits", "contains": "Read"}]},
+        {"says": "The habit appears on the today view", "steps": [{"click": "#tab-habits"}, {"fill": "#habit", "value": "Walk"}, {"click": "#add-habit"}, {"click": "#tab-today"}], "expect": [{"visible": "#view-today"}, {"absent": "#view-habits"}, {"count": "#today li", "equals": 1}]},
+        {"says": "Ticking a habit counts it done", "steps": [{"click": "#tab-habits"}, {"fill": "#habit", "value": "Walk"}, {"click": "#add-habit"}, {"click": "#tab-today"}, {"click": "#today li input[type=checkbox]"}], "expect": [{"text": "#done-count", "contains": "1"}]},
+        {"says": "Habits and ticks survive a reload", "steps": [{"click": "#tab-habits"}, {"fill": "#habit", "value": "Walk"}, {"click": "#add-habit"}, {"click": "#tab-today"}, {"click": "#today li input[type=checkbox]"}, {"reload": true}, {"click": "#tab-today"}], "expect": [{"count": "#today li", "equals": 1}, {"count": "#today li input[type=checkbox]:checked", "equals": 1}]},
+        {"says": "A blank habit is not added", "steps": [{"click": "#tab-habits"}, {"fill": "#habit", "value": "  "}, {"click": "#add-habit"}, {"click": "#tab-today"}], "expect": [{"count": "#today li", "equals": 0}]}
+      ]
+    },
+    {
+      "id": "s3-budget",
+      "size": 3,
+      "idea": "An expense tracker with three views switched by #tab-add, #tab-list and #tab-summary. On the add view (#view-add) I enter an amount (#amount), pick a category (#category, a select with food, travel and other) and press #save. The list view (#view-list) shows every expense as an li in #expenses and the sum in #sum with two decimals. The summary view (#view-summary) shows the total per category in #sum-food, #sum-travel and #sum-other. Expenses survive a reload.",
+      "criteria": [
+        {"says": "The three tabs exist", "expect": [{"visible": "#tab-add"}, {"visible": "#tab-list"}, {"visible": "#tab-summary"}]},
+        {"says": "A saved expense is listed with the sum", "steps": [{"click": "#tab-add"}, {"fill": "#amount", "value": "12.50"}, {"click": "#save"}, {"click": "#tab-list"}], "expect": [{"visible": "#view-list"}, {"count": "#expenses li", "equals": 1}, {"text": "#sum", "contains": "12.50"}]},
+        {"says": "Two expenses add up", "steps": [{"click": "#tab-add"}, {"fill": "#amount", "value": "10"}, {"click": "#save"}, {"fill": "#amount", "value": "5.25"}, {"click": "#save"}, {"click": "#tab-list"}], "expect": [{"text": "#sum", "contains": "15.25"}]},
+        {"says": "Expenses survive a reload", "steps": [{"click": "#tab-add"}, {"fill": "#amount", "value": "7"}, {"click": "#save"}, {"reload": true}, {"click": "#tab-list"}], "expect": [{"count": "#expenses li", "equals": 1}]},
+        {"says": "The summary shows the food total", "steps": [{"click": "#tab-add"}, {"fill": "#amount", "value": "8"}, {"click": "#save"}, {"click": "#tab-summary"}], "expect": [{"visible": "#view-summary"}, {"absent": "#view-add"}, {"text": "#sum-food", "contains": "8.00"}]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "demo-008",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Trip cost splitter",
+  "request": "After a weekend away with friends we need to split costs. Everyone paid for different things; I want it to tell us who owes whom how much.",
+  "spec": "A single-page cost splitter for a group trip. The user enters the names of the people, then adds expenses: what it was, who paid, the amount, and who shared it (everyone by default). The page shows each person's total paid, total share and balance. A settle-up section lists the fewest transfers that bring every balance to zero, as lines like \"A pays B 23.50\". Amounts use two decimals and one currency chosen at the start. Expenses can be edited and deleted. The whole trip can be exported as a text summary to copy into a chat. Data stays in the browser. No outside requests.",
+  "said": [
+    "split costs after a trip",
+    "everyone paid different things",
+    "who owes whom how much"
+  ],
+  "implied": [
+    "not every expense is shared by everyone",
+    "as few transfers as possible",
+    "a summary to share"
+  ],
+  "criteria": [
+    "an expense can be added with payer, amount and sharers",
+    "each person's balance is shown",
+    "the settle-up lines bring all balances to zero",
+    "the text summary can be copied"
+  ],
+  "corrections": [
+    {
+      "correction": "Let an expense be shared by only some people.",
+      "reason": "Not everyone came to the dinner on Saturday."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": "People list on the left; expense form and expense table in the middle; balances and settle-up lines on the right.",
+  "files": [
+    "index.html",
+    "app.js",
+    "settle.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-09T21:05:00Z"
+}

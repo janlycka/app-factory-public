@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1123" height="794" viewBox="0 0 1123 794" font-family="Noto Sans">
+  <defs>
+    <linearGradient id="engineHead" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14213D"/>
+      <stop offset="1" stop-color="#22345C"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26324A"/>
+      <stop offset="1" stop-color="#14213D"/>
+    </linearGradient>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#14213D"/>
+    </marker>
+    <marker id="ahTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2F7D74"/>
+    </marker>
+    <marker id="ahBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2D6CDF"/>
+    </marker>
+  </defs>
+
+  <!-- page -->
+  <rect width="1123" height="794" fill="#F4F6FA"/>
+  <rect width="1123" height="86" fill="#14213D"/>
+  <text x="40" y="50" font-size="30" font-weight="bold" fill="#FFFFFF">App Factory at a glance</text>
+  <text x="40" y="74" font-size="14" fill="#C5CEDF">Say an idea into your phone. Get a small, checked app on your own computer.</text>
+  <text x="1083" y="50" font-size="13" fill="#C5CEDF" text-anchor="end">a local engine · two approvals · rules that learn</text>
+
+  <!-- ===== outside services ===== -->
+  <!-- GitHub ideas repository -->
+  <rect x="88" y="104" width="258" height="86" rx="12" fill="#E9ECF2" stroke="#8C96AA" stroke-width="1.2"/>
+  <g>
+    <rect x="104" y="122" width="34" height="44" rx="4" fill="#FFFFFF" stroke="#14213D" stroke-width="2"/>
+    <rect x="104" y="122" width="9" height="44" rx="2" fill="#14213D"/>
+    <line x1="118" y1="134" x2="132" y2="134" stroke="#8C96AA" stroke-width="2"/>
+    <line x1="118" y1="142" x2="132" y2="142" stroke="#8C96AA" stroke-width="2"/>
+    <line x1="118" y1="150" x2="128" y2="150" stroke="#8C96AA" stroke-width="2"/>
+    <path d="M120 166 v8 l4 -3 l4 3 v-8" fill="#2F7D74"/>
+  </g>
+  <text x="152" y="134" font-size="16" font-weight="bold" fill="#14213D">GitHub</text>
+  <text x="152" y="153" font-size="12" fill="#3A4356">your ideas repository:</text>
+  <text x="152" y="170" font-size="12" fill="#3A4356">ideas.db and one spec per idea</text>
+
+  <!-- Model provider cloud -->
+  <path d="M550 192 H738 C772 192 780 146 750 138 C752 110 714 98 690 110 C676 90 626 90 612 112 C586 102 556 118 562 140 C530 144 522 192 550 192 Z" fill="#E9ECF2" stroke="#8C96AA" stroke-width="1.2"/>
+  <text x="642" y="140" font-size="15" font-weight="bold" fill="#14213D" text-anchor="middle">Model provider</text>
+  <text x="642" y="158" font-size="12" fill="#3A4356" text-anchor="middle">OpenRouter, Anthropic, OpenAI</text>
+  <text x="642" y="175" font-size="12" fill="#3A4356" text-anchor="middle">or your own model server</text>
+
+  <!-- ===== the App Factory outline ===== -->
+  <rect x="40" y="238" width="866" height="326" rx="30" fill="#FFFFFF" fill-opacity="0.55" stroke="#14213D" stroke-width="2.2"/>
+  <rect x="60" y="550" width="150" height="28" rx="14" fill="#14213D"/>
+  <text x="135" y="569" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">App Factory</text>
+
+  <!-- Phone -->
+  <rect x="80" y="266" width="98" height="204" rx="18" fill="#14213D"/>
+  <rect x="88" y="282" width="82" height="174" rx="10" fill="#F4F6FA"/>
+  <rect x="117" y="272" width="24" height="4" rx="2" fill="#3A4A6E"/>
+  <rect x="96" y="292" width="48" height="6" rx="3" fill="#14213D"/>
+  <rect x="96" y="306" width="66" height="50" rx="8" fill="#FFFFFF" stroke="#D5DAE5"/>
+  <rect x="103" y="316" width="50" height="5" rx="2.5" fill="#B9C1D0"/>
+  <rect x="103" y="328" width="42" height="5" rx="2.5" fill="#B9C1D0"/>
+  <rect x="103" y="340" width="30" height="5" rx="2.5" fill="#B9C1D0"/>
+  <rect x="96" y="364" width="66" height="14" rx="7" fill="#E4ECFB"/>
+  <rect x="103" y="369" width="38" height="4" rx="2" fill="#2D6CDF"/>
+  <path d="M101 410 a28 28 0 0 1 0 -24 M157 386 a28 28 0 0 1 0 24" fill="none" stroke="#2D6CDF" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="129" cy="410" r="20" fill="#2D6CDF"/>
+  <rect x="124.5" y="398" width="9" height="15" rx="4.5" fill="#FFFFFF"/>
+  <path d="M120 409 a9 9 0 0 0 18 0 M129 418 v5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="113" y="444" width="32" height="4" rx="2" fill="#C3CAD8"/>
+  <text x="129" y="494" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">Phone app</text>
+  <text x="129" y="511" font-size="12" fill="#3A4356" text-anchor="middle">speak an idea</text>
+
+  <!-- Engine -->
+  <rect x="250" y="262" width="320" height="278" rx="14" fill="#FFFFFF" stroke="#B9C1D0" stroke-width="1.2"/>
+  <path d="M264 262 H556 A14 14 0 0 1 570 276 V298 H250 V276 A14 14 0 0 1 264 262 Z" fill="url(#engineHead)"/>
+  <text x="266" y="286" font-size="16" font-weight="bold" fill="#FFFFFF">Engine</text>
+  <text x="556" y="285" font-size="11" fill="#C5CEDF" text-anchor="end">Python · runs on your computer</text>
+  <!-- stage chips -->
+  <g font-size="11" text-anchor="middle">
+    <rect x="264" y="308" width="48" height="22" rx="11" fill="#EEF1F6"/><text x="288" y="323" fill="#18202F">Intake</text>
+    <rect x="320" y="308" width="46" height="22" rx="11" fill="#EEF1F6"/><text x="343" y="323" fill="#18202F">Shape</text>
+    <rect x="374" y="308" width="54" height="22" rx="11" fill="#EEF1F6"/><text x="401" y="323" fill="#18202F">Layouts</text>
+    <rect x="436" y="308" width="86" height="22" rx="11" fill="#2F7D74"/><text x="479" y="323" fill="#FFFFFF" font-weight="bold">Approve spec</text>
+
+    <rect x="264" y="338" width="40" height="22" rx="11" fill="#EEF1F6"/><text x="284" y="353" fill="#18202F">Plan</text>
+    <rect x="312" y="338" width="44" height="22" rx="11" fill="#EEF1F6"/><text x="334" y="353" fill="#18202F">Tests</text>
+    <rect x="364" y="338" width="44" height="22" rx="11" fill="#E4ECFB" stroke="#2D6CDF"/><text x="386" y="353" fill="#14213D" font-weight="bold">Build</text>
+    <rect x="416" y="338" width="52" height="22" rx="11" fill="#EEF1F6"/><text x="442" y="353" fill="#18202F">Checks</text>
+    <rect x="476" y="338" width="40" height="22" rx="11" fill="#EEF1F6"/><text x="496" y="353" fill="#18202F">Icon</text>
+
+    <rect x="264" y="368" width="54" height="22" rx="11" fill="#EEF1F6"/><text x="291" y="383" fill="#18202F">Review</text>
+    <rect x="326" y="368" width="98" height="22" rx="11" fill="#2F7D74"/><text x="375" y="383" fill="#FFFFFF" font-weight="bold">Approve result</text>
+    <rect x="432" y="368" width="46" height="22" rx="11" fill="#EEF1F6"/><text x="455" y="383" fill="#18202F">Learn</text>
+    <rect x="486" y="368" width="56" height="22" rx="11" fill="#EEF1F6"/><text x="514" y="383" fill="#18202F">Deliver</text>
+  </g>
+  <text x="264" y="408" font-size="11" fill="#555E70">Problems found go back to Build, at most twice.</text>
+  <line x1="264" y1="420" x2="556" y2="420" stroke="#E1E5EE"/>
+  <!-- stores strip -->
+  <g>
+    <ellipse cx="310" cy="436" rx="16" ry="5" fill="#E4ECFB" stroke="#2D6CDF"/>
+    <path d="M294 436 V456 A16 5 0 0 0 326 456 V436" fill="#E4ECFB" stroke="#2D6CDF"/>
+    <ellipse cx="310" cy="436" rx="16" ry="5" fill="#F4F8FF" stroke="#2D6CDF"/>
+    <text x="310" y="480" font-size="12" font-weight="bold" fill="#14213D" text-anchor="middle">Run state</text>
+    <text x="310" y="495" font-size="11" fill="#555E70" text-anchor="middle">saved after</text>
+    <text x="310" y="509" font-size="11" fill="#555E70" text-anchor="middle">every step</text>
+
+    <rect x="398" y="432" width="26" height="30" rx="3" fill="#DDEFEC" stroke="#2F7D74" transform="rotate(-8 411 447)"/>
+    <rect x="398" y="432" width="26" height="30" rx="3" fill="#FFFFFF" stroke="#2F7D74"/>
+    <line x1="403" y1="441" x2="419" y2="441" stroke="#2F7D74" stroke-width="1.5"/>
+    <line x1="403" y1="447" x2="419" y2="447" stroke="#8C96AA" stroke-width="1.5"/>
+    <line x1="403" y1="453" x2="414" y2="453" stroke="#8C96AA" stroke-width="1.5"/>
+    <text x="410" y="480" font-size="12" font-weight="bold" fill="#14213D" text-anchor="middle">Your rules</text>
+    <text x="410" y="495" font-size="11" fill="#555E70" text-anchor="middle">used only when</text>
+    <text x="410" y="509" font-size="11" fill="#555E70" text-anchor="middle">you approved them</text>
+
+    <path d="M494 438 h10 l4 4 h14 v20 h-28 z" fill="#E4ECFB" stroke="#2D6CDF"/>
+    <rect x="490" y="434" width="40" height="32" rx="3" fill="none" stroke="#2D6CDF" stroke-dasharray="3 2"/>
+    <text x="510" y="480" font-size="12" font-weight="bold" fill="#14213D" text-anchor="middle">Workspace</text>
+    <text x="510" y="495" font-size="11" fill="#555E70" text-anchor="middle">the builder’s</text>
+    <text x="510" y="509" font-size="11" fill="#555E70" text-anchor="middle">closed folder</text>
+  </g>
+
+  <!-- Laptop with the desktop app -->
+  <rect x="688" y="280" width="204" height="132" rx="8" fill="url(#screen)"/>
+  <rect x="696" y="288" width="188" height="116" rx="3" fill="#F4F6FA"/>
+  <rect x="696" y="288" width="30" height="116" fill="#14213D"/>
+  <circle cx="711" cy="302" r="5" fill="#2D6CDF"/>
+  <rect x="704" y="316" width="14" height="4" rx="2" fill="#8C96AA"/>
+  <rect x="704" y="328" width="14" height="4" rx="2" fill="#8C96AA"/>
+  <rect x="704" y="340" width="14" height="4" rx="2" fill="#8C96AA"/>
+  <rect x="734" y="294" width="60" height="6" rx="3" fill="#14213D"/>
+  <rect x="734" y="306" width="142" height="56" rx="6" fill="#FFFFFF" stroke="#D5DAE5"/>
+  <rect x="741" y="313" width="38" height="42" rx="3" fill="#E4ECFB" stroke="#2D6CDF"/>
+  <rect x="745" y="318" width="30" height="5" rx="2" fill="#2D6CDF"/>
+  <rect x="745" y="328" width="22" height="4" rx="2" fill="#9DB6E8"/>
+  <rect x="786" y="313" width="38" height="42" rx="3" fill="#F1F3F8" stroke="#D5DAE5"/>
+  <rect x="790" y="318" width="30" height="5" rx="2" fill="#B9C1D0"/>
+  <rect x="831" y="313" width="38" height="42" rx="3" fill="#F1F3F8" stroke="#D5DAE5"/>
+  <rect x="835" y="318" width="30" height="5" rx="2" fill="#B9C1D0"/>
+  <rect x="734" y="372" width="66" height="22" rx="11" fill="#2F7D74"/>
+  <text x="767" y="387" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Approve</text>
+  <rect x="808" y="372" width="64" height="22" rx="11" fill="#FFFFFF" stroke="#8C96AA"/>
+  <text x="840" y="387" font-size="11" fill="#14213D" text-anchor="middle">Correct</text>
+  <path d="M668 412 H912 L900 426 H680 Z" fill="#C9D0DC"/>
+  <rect x="770" y="412" width="40" height="4" rx="2" fill="#AEB7C7"/>
+  <text x="790" y="450" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">Desktop app</text>
+  <text x="790" y="467" font-size="12" fill="#3A4356" text-anchor="middle">approve the spec, the result, the rules</text>
+
+  <!-- The delivered app -->
+  <rect x="935" y="292" width="150" height="120" rx="10" fill="#FFFFFF" stroke="#8C96AA" stroke-width="1.2"/>
+  <path d="M945 292 H1075 A10 10 0 0 1 1085 302 V312 H935 V302 A10 10 0 0 1 945 292 Z" fill="#E9ECF2"/>
+  <circle cx="948" cy="302" r="3" fill="#B9C1D0"/>
+  <circle cx="958" cy="302" r="3" fill="#B9C1D0"/>
+  <circle cx="968" cy="302" r="3" fill="#B9C1D0"/>
+  <rect x="947" y="322" width="70" height="7" rx="3.5" fill="#14213D"/>
+  <rect x="947" y="338" width="11" height="11" rx="2" fill="#2F7D74"/>
+  <path d="M949.5 343.5 l2.5 2.5 l4 -5" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <rect x="964" y="341" width="80" height="5" rx="2.5" fill="#B9C1D0"/>
+  <rect x="947" y="356" width="11" height="11" rx="2" fill="#2F7D74"/>
+  <path d="M949.5 361.5 l2.5 2.5 l4 -5" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <rect x="964" y="359" width="64" height="5" rx="2.5" fill="#B9C1D0"/>
+  <rect x="947" y="374" width="11" height="11" rx="2" fill="none" stroke="#8C96AA"/>
+  <rect x="964" y="377" width="72" height="5" rx="2.5" fill="#B9C1D0"/>
+  <rect x="947" y="393" width="44" height="12" rx="6" fill="#2D6CDF"/>
+  <circle cx="1080" cy="290" r="13" fill="#2F7D74" stroke="#F4F6FA" stroke-width="3"/>
+  <path d="M1074 290 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1010" y="436" font-size="14" font-weight="bold" fill="#14213D" text-anchor="middle">Your new app</text>
+  <text x="1010" y="453" font-size="12" fill="#3A4356" text-anchor="middle">a small web tool,</text>
+  <text x="1010" y="469" font-size="12" fill="#3A4356" text-anchor="middle">or an Android app</text>
+
+  <!-- ===== arrows ===== -->
+  <!-- 1 phone to GitHub -->
+  <line x1="129" y1="264" x2="129" y2="194" stroke="#14213D" stroke-width="2" marker-end="url(#ah)"/>
+  <circle cx="148" cy="214" r="8" fill="#14213D"/><text x="148" y="218" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="160" y="218" font-size="12" fill="#18202F">the idea, as a commit</text>
+  <!-- 2 GitHub to engine, 6 mark done back -->
+  <line x1="300" y1="192" x2="300" y2="260" stroke="#14213D" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="330" y1="260" x2="330" y2="194" stroke="#2F7D74" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ahTeal)"/>
+  <circle cx="348" cy="210" r="8" fill="#14213D"/><text x="348" y="214" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="360" y="214" font-size="12" fill="#18202F">new ideas, read</text>
+  <circle cx="348" cy="230" r="8" fill="#2F7D74"/><text x="348" y="234" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+  <text x="360" y="234" font-size="12" fill="#18202F">marked done, if you agree</text>
+  <!-- 3 engine to model provider -->
+  <line x1="540" y1="260" x2="540" y2="194" stroke="#14213D" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <circle cx="560" cy="210" r="8" fill="#14213D"/><text x="560" y="214" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="572" y="214" font-size="12" fill="#18202F">model calls, one entry point</text>
+  <text x="572" y="231" font-size="12" fill="#555E70">every call’s cost counted</text>
+  <!-- 4 engine and desktop app -->
+  <line x1="572" y1="322" x2="684" y2="322" stroke="#14213D" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="628" y="314" font-size="11" fill="#18202F" text-anchor="middle">live progress</text>
+  <line x1="684" y1="360" x2="572" y2="360" stroke="#2F7D74" stroke-width="2" marker-end="url(#ahTeal)"/>
+  <circle cx="586" cy="380" r="8" fill="#2F7D74"/><text x="586" y="384" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="598" y="384" font-size="11" fill="#18202F">your approvals</text>
+  <g>
+    <rect x="576" y="396" width="9" height="8" rx="1.5" fill="#555E70"/>
+    <path d="M578 396 v-3 a2.5 2.5 0 0 1 5 0 v3" fill="none" stroke="#555E70" stroke-width="1.4"/>
+    <text x="590" y="404" font-size="11" fill="#555E70">127.0.0.1 + token</text>
+  </g>
+  <!-- 5 deliver -->
+  <path d="M572 520 H920 V352 H931" fill="none" stroke="#14213D" stroke-width="2" marker-end="url(#ah)"/>
+  <circle cx="608" cy="506" r="8" fill="#14213D"/><text x="608" y="510" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="620" y="510" font-size="12" fill="#18202F">delivered: the app in its own git folder</text>
+  <text x="596" y="540" font-size="11" fill="#555E70">pushed, published or installed only with its own approval</text>
+
+  <!-- ===== bullets ===== -->
+  <g font-size="12.5" fill="#2B3445">
+    <rect x="40" y="594" width="4" height="170" rx="2" fill="#2D6CDF"/>
+    <rect x="396" y="594" width="4" height="170" rx="2" fill="#2F7D74"/>
+    <rect x="752" y="594" width="4" height="170" rx="2" fill="#14213D"/>
+
+    <text x="56" y="608" font-size="14" font-weight="bold" fill="#14213D">What it is</text>
+    <text x="56" y="626">An idea-to-app factory. You say an idea into your</text>
+    <text x="56" y="643">phone; an engine on your own computer turns it</text>
+    <text x="56" y="660">into a small, working app.</text>
+
+    <text x="56" y="708" font-size="14" font-weight="bold" fill="#14213D">Who it is for</text>
+    <text x="56" y="726">People who build many small apps and keep</text>
+    <text x="56" y="743">making the same corrections. Made for one person</text>
+    <text x="56" y="760">on one computer.</text>
+
+    <text x="412" y="608" font-size="14" font-weight="bold" fill="#14213D">How one pass goes</text>
+    <text x="412" y="626">It writes a spec and rough layouts; you approve. A</text>
+    <text x="412" y="643">coding agent builds in a closed folder. Code checks</text>
+    <text x="412" y="660">it, a review applies your rules, you approve.</text>
+
+    <text x="412" y="708" font-size="14" font-weight="bold" fill="#14213D">It learns your taste</text>
+    <text x="412" y="726">Correct a result and say why. The reason becomes a</text>
+    <text x="412" y="743">rule once you approve it, and every later app is</text>
+    <text x="412" y="760">reviewed against it.</text>
+
+    <text x="768" y="608" font-size="14" font-weight="bold" fill="#14213D">Safe by design</text>
+    <text x="768" y="626">Nothing is built before you approve the spec.</text>
+    <text x="768" y="643">Nothing leaves your computer without its own</text>
+    <text x="768" y="660">approval. Caps on steps, time and cost stop a run</text>
+    <text x="768" y="677">cleanly.</text>
+
+    <text x="768" y="708" font-size="14" font-weight="bold" fill="#14213D">It does not take “done” on trust</text>
+    <text x="768" y="726">Code runs the checks and decides. A build that</text>
+    <text x="768" y="743">loops or stalls is stopped. A stopped run resumes</text>
+    <text x="768" y="760">without paying twice for finished steps.</text>
+  </g>
+</svg>

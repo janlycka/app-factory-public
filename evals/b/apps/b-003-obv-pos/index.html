@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading list</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Reading list</h1>
+    <p class="muted">Books to read, and the ones already read.</p>
+    <form id="add-form" class="add">
+      <div>
+        <label for="title">Title</label>
+        <input id="title" type="text" required>
+      </div>
+      <div>
+        <label for="added">Added on</label>
+        <input id="added" type="date" required>
+      </div>
+      <button type="submit" class="primary full">Add book</button>
+    </form>
+    <h2>Books</h2>
+    <label class="check"><input id="unread-only" type="checkbox"> Show unread books only</label>
+    <ul id="books" class="list"></ul>
+    <p id="empty" class="muted">No books yet.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

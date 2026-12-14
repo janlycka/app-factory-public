@@ -1,0 +1,34 @@
+{
+  "id": "demo-021",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Café opening hours sign",
+  "request": "For my café I want a page I can show on a screen at the door with our opening hours and whether we are open right now.",
+  "spec": "A single page meant to be shown full screen on a display at a café door. It shows the café's name, the opening hours for each day of the week and a large status line: \"Open now, until 18:00\" or \"Closed, opens tomorrow at 7:30\". Today's row in the hours table is highlighted. The hours and name are set in a small settings panel opened with a key press and stored in the browser. The status updates every minute from the device clock. High contrast, readable from two metres. No outside requests.",
+  "said": [
+    "opening hours on a screen at the door",
+    "open right now"
+  ],
+  "implied": [
+    "readable from a distance",
+    "hours can be changed",
+    "updates on its own"
+  ],
+  "criteria": [
+    "the page shows hours for all seven days",
+    "during opening hours the status says Open now with the closing time",
+    "outside hours it says when it opens next",
+    "today's row is highlighted"
+  ],
+  "corrections": [],
+  "rule_id": null,
+  "wireframe": "The café name at the top; a very large status line in the middle; the week's hours in a table below with today highlighted.",
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-22T08:05:00Z"
+}

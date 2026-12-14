@@ -1,0 +1,39 @@
+{
+  "id": "demo-011",
+  "app_id": null,
+  "kind": "new",
+  "source": "demo",
+  "title": "Text message length checker",
+  "request": "When I write text messages for the club, I want to know how many characters it is and how many messages it will be split into.",
+  "spec": "A single-page checker for the length of short text messages. The user types or pastes a message into a text box. The page shows the number of characters and how many message parts it will be sent as, using 160 characters for a single part and 153 per part when split. If the text contains characters outside the basic set (for example accented letters or emoji), the limits switch to 70 and 67 and the page says which characters caused it, highlighted in the text. A copy button copies the message. No outside requests.",
+  "said": [
+    "how many characters",
+    "how many messages it splits into"
+  ],
+  "implied": [
+    "special characters change the limit",
+    "show which characters cause it",
+    "copy the result"
+  ],
+  "criteria": [
+    "160 plain characters show 1 part",
+    "161 plain characters show 2 parts",
+    "an accented letter switches the limit to 70 and is highlighted",
+    "the copy button copies the message text"
+  ],
+  "corrections": [
+    {
+      "correction": "Highlight the characters that switch the limit, do not only say it happened.",
+      "reason": "I could not find the one accented letter in a long message."
+    }
+  ],
+  "rule_id": null,
+  "wireframe": null,
+  "files": [
+    "index.html",
+    "app.js",
+    "style.css"
+  ],
+  "commit": null,
+  "delivered_at": "2026-11-12T17:50:00Z"
+}
